@@ -1,0 +1,28 @@
+[
+  {
+    "signal_id": "hb_20260324_0330_001",
+    "timestamp": "2026-03-24T03:30:09Z",
+    "symbol": "MSFT",
+    "action": "SELL",
+    "order_type": "MARKET",
+    "quantity": 0.25,
+    "direction": "SHORT",
+    "reason": "SL_NEAR: -4.23% unrealized, 77bp from -5% hard stop. Execute immediately at market open.",
+    "urgency": "HIGH",
+    "confidence": 95,
+    "source": "heartbeat"
+  },
+  {
+    "signal_id": "hb_20260324_0330_002",
+    "timestamp": "2026-03-24T03:30:09Z",
+    "symbol": "NFLX",
+    "action": "MONITOR",
+    "order_type": "WATCH",
+    "quantity": 0.062644,
+    "direction": "SHORT",
+    "reason": "Position -2.13%. Pending order exists at $96.08. At market open: verify order, if broken → market sell. If filled → monitor. 37bp from -2.5% watch threshold.",
+    "urgency": "MEDIUM",
+    "confidence": 80,
+    "source": "heartbeat"
+  }
+]

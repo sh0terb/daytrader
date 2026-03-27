@@ -1,0 +1,40 @@
+{
+  "trades": [
+    {
+      "timestamp": "2025-03-24T08:00:00Z",
+      "action": "BUY",
+      "token": "SOL",
+      "amount": 0.2667,
+      "price_usd": 150,
+      "cost_usd": 40,
+      "reason": "Strong ecosystem, high utility, leading altcoin for this cycle"
+    },
+    {
+      "timestamp": "2025-03-24T08:05:00Z",
+      "action": "BUY",
+      "token": "WIF",
+      "amount": 16.67,
+      "price_usd": 1.20,
+      "cost_usd": 20,
+      "reason": "Meme coin momentum play on Solana, strong community"
+    },
+    {
+      "timestamp": "2025-03-24T08:10:00Z",
+      "action": "BUY",
+      "token": "BONK",
+      "amount": 750000,
+      "price_usd": 0.00002,
+      "cost_usd": 15,
+      "reason": "Solana ecosystem meme, high beta play"
+    },
+    {
+      "timestamp": "2025-03-24T08:15:00Z",
+      "action": "BUY",
+      "token": "PEPE",
+      "amount": 1875000,
+      "price_usd": 0.000008,
+      "cost_usd": 15,
+      "reason": "Ethereum meme with strong volume, breakout potential"
+    }
+  ]
+}

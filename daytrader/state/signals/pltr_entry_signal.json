@@ -1,0 +1,21 @@
+{
+  "symbol": "PLTR",
+  "signal_type": "ENTRY",
+  "direction": "LONG",
+  "confidence": 0.85,
+  "entry_price_target": 128.00,
+  "stop_loss": 122.00,
+  "take_profit_1": 138.00,
+  "take_profit_2": 150.00,
+  "position_size_pct": 0.05,
+  "rationale": "Palantir in strong uptrend. AI/defense contracts fueling growth. Government revenue visibility strong.",
+  "confluence_factors": [
+    "Strong earnings beat recent",
+    "AI integration accelerating",
+    "Government contract wins",
+    "Retail momentum building"
+  ],
+  "timestamp": "2025-07-14T10:30:00Z",
+  "status": "ACTIVE",
+  "expires": "2025-07-15T10:30:00Z"
+}

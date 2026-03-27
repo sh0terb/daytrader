@@ -1,0 +1,110 @@
+version: '3.8'
+
+services:
+  daytrader:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: daytrader-app
+    ports:
+      - "8081:8080"
+      - "8441:8443"
+      - "9990:9990"
+    environment:
+      - DAYTRADER_DB_TYPE=${DAYTRADER_DB_TYPE:-derby}
+      - DAYTRADER_POPULATE_DB=${DAYTRADER_POPULATE_DB:-true}
+      - DAYTRADER_POOL_SIZE=${DAYTRADER_POOL_SIZE:-50}
+      - POSTGRES_HOST=${POSTGRES_HOST:-postgres}
+      - POSTGRES_PORT=${POSTGRES_PORT:-5432}
+      - POSTGRES_USER=${POSTGRES_USER:-daytrader}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:-daytrader123}
+      - POSTGRES_DB=${POSTGRES_DB:-daytrader}
+    volumes:
+      - daytrader-data:/opt/jboss/wildfly/standalone/data
+      - ./config/standalone.xml:/opt/jboss/wildfly/standalone/configuration/standalone.xml:ro
+    depends_on:
+      derby:
+        condition: service_healthy
+    networks:
+      - daytrader-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/daytrader"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 90s
+    command: >
+      sh -c "/opt/jboss/wildfly/bin/standalone.sh -b 0.0.0.0 -bmanagement 0.0.0.0"
+
+  # Derby database (default)
+  derby:
+    build:
+      context: ./derby
+      dockerfile: Dockerfile
+    container_name: daytrader-derby
+    ports:
+      - "1527:1527"
+    environment:
+      - DERBY_DATABASE_NAME=daytrader
+      - DERBY_USER=daytrader
+      - DERBY_PASSWORD=daytrader
+    volumes:
+      - derby-data:/var/lib/derby
+    networks:
+      - daytrader-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "nc -z localhost 1527 || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Optional: PostgreSQL database (alternative to Derby)
+  postgres:
+    image: postgres:15-alpine
+    container_name: daytrader-postgres
+    environment:
+      - POSTGRES_DB=daytrader
+      - POSTGRES_USER=daytrader
+      - POSTGRES_PASSWORD=daytrader123
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./sql/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    networks:
+      - daytrader-network
+    restart: unless-stopped
+    profiles:
+      - postgres
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U daytrader -d daytrader"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Optional: Adminer for database management
+  adminer:
+    image: adminer:latest
+    container_name: daytrader-adminer
+    ports:
+      - "8081:8080"
+    networks:
+      - daytrader-network
+    restart: unless-stopped
+    profiles:
+      - postgres
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  daytrader-data:
+    driver: local
+  derby-data:
+    driver: local
+  postgres-data:
+    driver: local
+
+networks:
+  daytrader-network:
+    driver: bridge

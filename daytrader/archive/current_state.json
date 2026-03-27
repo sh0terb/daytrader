@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-03-12T14:00:00Z",
+  "equity": 102.39,
+  "circuit_breaker": "GREEN",
+  "positions": {
+    "SOL": {"entry": 140.32, "qty": 0.02, "value": 2.79, "pnl": -0.02, "momentum_15m": 0.15, "momentum_1h": 0.32},
+    "BTC": {"entry": 82834.54, "qty": 0.0005, "value": 4.14, "pnl": 0.01, "momentum_15m": 0.12, "momentum_1h": 0.21},
+    "XRP": {"entry": 2.4189, "qty": 10, "value": 2.40, "pnl": -0.02, "momentum_15m": -0.18, "momentum_1h": -0.45}
+  },
+  "total_deployed": 9.33,
+  "deploy_pct": 9.1,
+  "watchlist": ["BTC", "ETH", "SOL", "XRP", "DOGE", "ADA", "AVAX", "LINK"],
+  "signals": {
+    "exits": [],
+    "entries": []
+  }
+}

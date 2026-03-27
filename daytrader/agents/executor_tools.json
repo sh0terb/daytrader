@@ -1,0 +1,438 @@
+{
+  "agent_id": "executor",
+  "agent_name": "Executor Agent",
+  "description": "Trade execution and risk management for day trading",
+  "version": "1.0.0",
+  "tools": [
+    {
+      "name": "check_circuit_breakers",
+      "description": "Check all circuit breakers against current metrics",
+      "module": "utils.circuit_breaker",
+      "function": "check_circuit_breakers",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "metrics": {
+            "type": "object",
+            "description": "Current trading metrics",
+            "properties": {
+              "daily_pnl": {"type": "number"},
+              "drawdown_percent": {"type": "number"},
+              "vix": {"type": "number"},
+              "consecutive_losses": {"type": "integer"},
+              "open_positions": {"type": "integer"},
+              "account_value": {"type": "number"}
+            }
+          }
+        },
+        "required": ["metrics"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Dict with can_trade, status, and events"
+      }
+    },
+    {
+      "name": "get_circuit_breaker_status",
+      "description": "Get status of all circuit breakers",
+      "module": "utils.circuit_breaker",
+      "function": "get_circuit_breaker_status",
+      "parameters": {
+        "type": "object",
+        "properties": {}
+      },
+      "returns": {
+        "type": "object",
+        "description": "Dict with status of each circuit breaker"
+      }
+    },
+    {
+      "name": "reset_circuit_breaker",
+      "description": "Reset a specific circuit breaker",
+      "module": "utils.circuit_breaker",
+      "function": "reset_circuit_breaker",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "breaker_type": {
+            "type": "string",
+            "enum": ["daily_loss", "drawdown", "volatility", "consecutive_loss", "position_limit", "market_wide", "correlation"],
+            "description": "Type of breaker to reset"
+          }
+        },
+        "required": ["breaker_type"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Event dict for the reset"
+      }
+    },
+    {
+      "name": "check_position_size",
+      "description": "Check if a position size is allowed",
+      "module": "utils.position_enforcer",
+      "function": "check_position_size",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {"type": "string", "description": "Stock symbol"},
+          "shares": {"type": "integer", "description": "Number of shares"},
+          "price": {"type": "number", "description": "Current price"},
+          "account_value": {"type": "number", "description": "Account value"},
+          "positions": {"type": "array", "description": "Current positions"},
+          "sector": {"type": "string", "description": "Stock sector"}
+        },
+        "required": ["symbol", "shares", "price", "account_value"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Dict with approval status"
+      }
+    },
+    {
+      "name": "get_approved_position_size",
+      "description": "Get approved position size based on rules",
+      "module": "utils.position_enforcer",
+      "function": "get_approved_position_size",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {"type": "string", "description": "Stock symbol"},
+          "price": {"type": "number", "description": "Current price"},
+          "account_value": {"type": "number", "description": "Account value"},
+          "stop_loss": {"type": "number", "description": "Stop loss price"},
+          "risk_percent": {"type": "number", "default": 1.0, "description": "Risk percentage"}
+        },
+        "required": ["symbol", "price", "account_value"]
+      },
+      "returns": {
+        "type": "integer",
+        "description": "Approved number of shares"
+      }
+    },
+    {
+      "name": "submit_market_order",
+      "description": "Submit a market order",
+      "module": "utils.alpaca_orders",
+      "function": "submit_market_order",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {"type": "string", "description": "Stock symbol"},
+          "side": {"type": "string", "enum": ["buy", "sell"], "description": "Order side"},
+          "qty": {"type": "integer", "description": "Number of shares"}
+        },
+        "required": ["symbol", "side", "qty"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Order result"
+      }
+    },
+    {
+      "name": "submit_limit_order",
+      "description": "Submit a limit order",
+      "module": "utils.alpaca_orders",
+      "function": "submit_limit_order",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {"type": "string", "description": "Stock symbol"},
+          "side": {"type": "string", "enum": ["buy", "sell"], "description": "Order side"},
+          "qty": {"type": "integer", "description": "Number of shares"},
+          "limit_price": {"type": "number", "description": "Limit price"},
+          "tif": {"type": "string", "enum": ["day", "gtc"], "default": "day", "description": "Time in force"}
+        },
+        "required": ["symbol", "side", "qty", "limit_price"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Order result"
+      }
+    },
+    {
+      "name": "submit_bracket_order",
+      "description": "Submit a bracket order with take profit and stop loss",
+      "module": "utils.alpaca_orders",
+      "function": "submit_bracket_order",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {"type": "string", "description": "Stock symbol"},
+          "qty": {"type": "integer", "description": "Number of shares"},
+          "entry_price": {"type": "number", "description": "Entry price"},
+          "take_profit": {"type": "number", "description": "Take profit price"},
+          "stop_loss": {"type": "number", "description": "Stop loss price"}
+        },
+        "required": ["symbol", "qty", "entry_price", "take_profit", "stop_loss"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Order result"
+      }
+    },
+    {
+      "name": "cancel_order",
+      "description": "Cancel an order",
+      "module": "utils.alpaca_orders",
+      "function": "cancel_order",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "order_id": {"type": "string", "description": "Order ID to cancel"}
+        },
+        "required": ["order_id"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Cancellation result"
+      }
+    },
+    {
+      "name": "get_order_status",
+      "description": "Get order status",
+      "module": "utils.alpaca_orders",
+      "function": "get_order_status",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "order_id": {"type": "string", "description": "Order ID"}
+        },
+        "required": ["order_id"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Order details"
+      }
+    },
+    {
+      "name": "send_trade_notification",
+      "description": "Send a trade notification to Discord",
+      "module": "utils.discord_trade_notifier",
+      "function": "send_trade_notification",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "notification_type": {
+            "type": "string",
+            "enum": ["trade_opened", "trade_closed", "trade_modified", "position_update", "pnl_alert", "circuit_breaker", "daily_recap", "risk_warning", "system_alert"],
+            "description": "Type of notification"
+          }
+        },
+        "required": ["notification_type"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Dict with success status"
+      }
+    },
+    {
+      "name": "generate_daily_recap",
+      "description": "Generate daily trading recap",
+      "module": "utils.recap_generator",
+      "function": "generate_daily_recap",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "date": {"type": "string", "description": "Date (YYYY-MM-DD) or null for today"}
+        }
+      },
+      "returns": {
+        "type": "object",
+        "description": "Dict with recap data"
+      }
+    },
+    {
+      "name": "generate_weekly_recap",
+      "description": "Generate weekly performance recap",
+      "module": "utils.recap_generator",
+      "function": "generate_weekly_recap",
+      "parameters": {
+        "type": "object",
+        "properties": {}
+      },
+      "returns": {
+        "type": "object",
+        "description": "Dict with performance metrics"
+      }
+    },
+    {
+      "name": "log_trade",
+      "description": "Log a trade",
+      "module": "utils.trade_logger",
+      "function": "log_trade",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {"type": "string", "description": "Stock symbol"},
+          "side": {"type": "string", "enum": ["buy", "sell"], "description": "Trade side"},
+          "qty": {"type": "integer", "description": "Number of shares"},
+          "price": {"type": "number", "description": "Price"},
+          "strategy": {"type": "string", "description": "Strategy name"},
+          "notes": {"type": "string", "description": "Trade notes"}
+        },
+        "required": ["symbol", "side", "qty", "price"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Dict with trade ID"
+      }
+    },
+    {
+      "name": "close_trade",
+      "description": "Close a trade",
+      "module": "utils.trade_logger",
+      "function": "close_trade",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "trade_id": {"type": "integer", "description": "Trade ID"},
+          "exit_price": {"type": "number", "description": "Exit price"},
+          "fees": {"type": "number", "default": 0, "description": "Trading fees"}
+        },
+        "required": ["trade_id", "exit_price"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Dict with trade details"
+      }
+    },
+    {
+      "name": "get_daily_pnl",
+      "description": "Get daily P&L",
+      "module": "utils.trade_logger",
+      "function": "get_daily_pnl",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "date": {"type": "string", "description": "Date (YYYY-MM-DD) or null for today"}
+        }
+      },
+      "returns": {
+        "type": "object",
+        "description": "Dict with P&L data"
+      }
+    },
+    {
+      "name": "get_trade_history",
+      "description": "Get trade history",
+      "module": "utils.trade_logger",
+      "function": "get_trade_history",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "days": {"type": "integer", "default": 30, "description": "Days to look back"},
+          "symbol": {"type": "string", "description": "Filter by symbol"}
+        }
+      },
+      "returns": {
+        "type": "array",
+        "description": "List of trade dicts"
+      }
+    },
+    {
+      "name": "submit_crypto_order",
+      "description": "Submit a crypto order with manual stop monitoring. Crypto does NOT support STOP orders on Alpaca - this uses manual price monitoring instead.",
+      "module": "utils.alpaca_orders",
+      "function": "submit_crypto_order",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {"type": "string", "description": "Crypto symbol (e.g., BTC/USD, ETH/USD)"},
+          "side": {"type": "string", "enum": ["buy", "sell"], "description": "Order side (cash accounts: sell requires existing position)"},
+          "qty": {"type": "number", "description": "Quantity to trade"},
+          "take_profit": {"type": "number", "description": "Take profit price (optional)"},
+          "stop_loss": {"type": "number", "description": "Stop loss price - will use manual monitoring since Alpaca doesn't support STOP orders for crypto"},
+          "account_type": {"type": "string", "enum": ["cash", "margin"], "default": "cash", "description": "Account type (cash accounts cannot short sell)"}
+        },
+        "required": ["symbol", "side", "qty"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Order result with entry order, take-profit order, and stop monitor info"
+      }
+    },
+    {
+      "name": "check_cash_account_sell",
+      "description": "Check if a SELL order is valid for a cash account. Cash accounts cannot short sell.",
+      "module": "utils.alpaca_orders",
+      "function": "check_cash_account_sell",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {"type": "string", "description": "Trading symbol"},
+          "side": {"type": "string", "enum": ["buy", "sell"], "description": "Order side"},
+          "current_positions": {"type": "object", "description": "Dict of current positions {symbol: qty}"}
+        },
+        "required": ["symbol", "side"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Dict with is_valid and error_message"
+      }
+    },
+    {
+      "name": "get_crypto_symbols",
+      "description": "Get list of supported crypto symbols",
+      "module": "utils.alpaca_orders",
+      "function": "get_crypto_symbols",
+      "parameters": {
+        "type": "object",
+        "properties": {}
+      },
+      "returns": {
+        "type": "array",
+        "description": "List of crypto symbol strings"
+      }
+    }
+  ],
+  "workflow": {
+    "execute_trade": {
+      "trigger": "on_demand",
+      "steps": [
+        {"tool": "check_circuit_breakers", "params": {"metrics": "$current_metrics"}},
+        {"tool": "check_position_size", "params": {"symbol": "$symbol", "shares": "$shares", "price": "$price"}},
+        {"tool": "submit_bracket_order", "params": {"symbol": "$symbol", "qty": "$approved_shares"}},
+        {"tool": "log_trade", "params": {"symbol": "$symbol", "side": "$side", "qty": "$approved_shares"}},
+        {"tool": "send_trade_notification", "params": {"notification_type": "trade_opened"}}
+      ]
+    },
+    "close_trade": {
+      "trigger": "on_demand",
+      "steps": [
+        {"tool": "submit_market_order", "params": {"symbol": "$symbol", "side": "sell", "qty": "$qty"}},
+        {"tool": "close_trade", "params": {"trade_id": "$trade_id", "exit_price": "$exit_price"}},
+        {"tool": "send_trade_notification", "params": {"notification_type": "trade_closed"}}
+      ]
+    },
+    "risk_check": {
+      "trigger": "scheduled",
+      "schedule": "every 5 minutes during market hours",
+      "steps": [
+        {"tool": "check_circuit_breakers", "params": {"metrics": "$current_metrics"}},
+        {"tool": "get_circuit_breaker_status", "params": {}},
+        {"tool": "get_daily_pnl", "params": {}}
+      ]
+    },
+    "end_of_day": {
+      "trigger": "scheduled",
+      "schedule": "16:05 EST",
+      "steps": [
+        {"tool": "generate_daily_recap", "params": {}},
+        {"tool": "send_trade_notification", "params": {"notification_type": "daily_recap"}}
+      ]
+    }
+  },
+  "error_handling": {
+    "retry_count": 3,
+    "retry_delay_seconds": 5,
+    "fallback_behavior": "alert_and_halt",
+    "notification_on_failure": true
+  },
+  "output_channels": {
+    "trades": "discord:daytrader-trades",
+    "alerts": "discord:daytrader-alerts",
+    "reports": "discord:daytrader-reports",
+    "status": "discord:daytrader-status"
+  }
+}

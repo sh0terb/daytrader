@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-03-26T19:50:00-04:00",
+  "signals": [
+    {
+      "symbol": "NFLX",
+      "action": "SELL",
+      "type": "STOP_LOSS",
+      "qty": 2,
+      "reason": "Stop loss threshold breached at -4.57%",
+      "current_price": 881.75,
+      "avg_entry": 923.93,
+      "unrealized_plpc": -0.0457,
+      "confidence": 100,
+      "status": "EXECUTED",
+      "execution_time": "2026-03-26T19:50:05Z",
+      "timestamp": "2026-03-26T19:50:00-04:00"
+    }
+  ]
+}

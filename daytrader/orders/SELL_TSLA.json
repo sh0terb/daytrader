@@ -1,0 +1,7 @@
+{
+  "order_id": "SELL_TSLA_001",
+  "symbol": "TSLA",
+  "side": "SELL",
+  "quantity": "ALL",
+  "reason": "Underperforming position at -26.5% loss, exit to reallocate capital"
+}

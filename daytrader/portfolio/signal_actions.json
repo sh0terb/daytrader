@@ -1,0 +1,65 @@
+{
+  "timestamp": "2025-03-28T16:00:00Z",
+  "actions": [
+    {
+      "symbol": "BTC",
+      "action": "BUY",
+      "quantity": 0.00072,
+      "price": 69200.0,
+      "total_amount": 49.82,
+      "confidence": 0.85,
+      "priority": 1,
+      "strategy": "crypto_momentum",
+      "reasoning": "Bitcoin showing strong momentum with high confidence (0.85). Allocating $50 as primary crypto position."
+    },
+    {
+      "symbol": "ETH",
+      "action": "ADD_TO_POSITION",
+      "quantity": 0.0149,
+      "price": 2405.0,
+      "total_amount": 35.84,
+      "confidence": 0.82,
+      "priority": 1,
+      "strategy": "crypto_momentum",
+      "reasoning": "Ethereum already held, adding to position with high confidence (0.82). Good momentum continuation expected."
+    },
+    {
+      "symbol": "LINK",
+      "action": "BUY",
+      "quantity": 1.85,
+      "price": 16.2,
+      "total_amount": 29.97,
+      "confidence": 0.76,
+      "priority": 1,
+      "strategy": "crypto_infrastructure",
+      "reasoning": "Chainlink showing strong oracle demand signals. Priority 1 crypto play with good confidence (0.76)."
+    },
+    {
+      "symbol": "IWM",
+      "action": "BUY",
+      "quantity": 0.083,
+      "price": 240.8,
+      "total_amount": 19.99,
+      "confidence": 0.75,
+      "priority": 2,
+      "strategy": "small_cap_rotation",
+      "reasoning": "Russell 2000 ETF showing rotation into small caps. Highest confidence Priority 2 signal, good diversification."
+    }
+  ],
+  "summary": {
+    "total_actions": 4,
+    "total_capital_deployed": 135.62,
+    "remaining_cash": 0.22,
+    "crypto_positions": 3,
+    "traditional_positions": 1,
+    "avg_confidence": 0.795
+  },
+  "constraints_verified": {
+    "max_positions": 7,
+    "current_positions": 3,
+    "available_slots": 4,
+    "available_cash": 135.84,
+    "cash_utilized": 135.62,
+    "within_constraints": true
+  }
+}

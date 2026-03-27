@@ -1,0 +1,69 @@
+{
+  "generated_at": "2025-01-27T04:20:00Z",
+  "signals": [
+    {
+      "ticker": "TSLA",
+      "action": "SELL",
+      "strength": "STRONG",
+      "reasoning": "MA200 trending below with negative news coverage (recalls, layoffs, Musk controversy, tariff concerns)",
+      "ma200_trend": "below",
+      "news_sentiment": "negative"
+    },
+    {
+      "ticker": "NVDA",
+      "action": "SELL",
+      "strength": "MODERATE",
+      "reasoning": "MA200 trending below with mixed news (AI boom offset by valuation concerns, DeepSeek disruption)",
+      "ma200_trend": "below",
+      "news_sentiment": "mixed"
+    },
+    {
+      "ticker": "AMD",
+      "action": "SELL",
+      "strength": "MODERATE",
+      "reasoning": "MA200 trending below with mixed news (strong earnings vs China export restrictions concerns)",
+      "ma200_trend": "below",
+      "news_sentiment": "mixed"
+    },
+    {
+      "ticker": "INTC",
+      "action": "HOLD",
+      "strength": "NEUTRAL",
+      "reasoning": "MA200 trending above but negative news (losses, restructuring plans create uncertainty)",
+      "ma200_trend": "above",
+      "news_sentiment": "negative"
+    },
+    {
+      "ticker": "META",
+      "action": "BUY",
+      "strength": "STRONG",
+      "reasoning": "MA200 trending above with positive news (AI integration success, strong earnings, ad revenue growth)",
+      "ma200_trend": "above",
+      "news_sentiment": "positive"
+    },
+    {
+      "ticker": "AMZN",
+      "action": "SELL",
+      "strength": "MODERATE",
+      "reasoning": "MA200 trending below with mixed news (cloud growth vs competitive pressures, macro concerns)",
+      "ma200_trend": "below",
+      "news_sentiment": "mixed"
+    },
+    {
+      "ticker": "NFLX",
+      "action": "SELL",
+      "strength": "MODERATE",
+      "reasoning": "MA200 trending below with mixed-to-negative news (subscriber losses, password crackdown concerns)",
+      "ma200_trend": "below",
+      "news_sentiment": "mixed"
+    }
+  ],
+  "summary": {
+    "buy_signals": 1,
+    "sell_signals": 5,
+    "hold_signals": 1,
+    "bullish_tickers": ["META"],
+    "bearish_tickers": ["TSLA", "NVDA", "AMD", "AMZN", "NFLX"],
+    "neutral_tickers": ["INTC"]
+  }
+}

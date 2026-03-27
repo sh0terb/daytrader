@@ -1,0 +1,20 @@
+[
+  {
+    "underlying": "TSLA",
+    "direction": "CALL",
+    "confidence": 70,
+    "strategy": "BUY CALL — slightly OTM weekly",
+    "rationale": "Bullish momentum + news catalyst. ATM strike, 1-2 DTE for gamma exposure",
+    "timestamp": "2026-03-18T14:15:00-04:00",
+    "status": "NEW"
+  },
+  {
+    "underlying": "GME",
+    "direction": "CALL",
+    "confidence": 75,
+    "strategy": "BUY CALL — slightly OTM weekly",
+    "rationale": "Strong momentum + meme revival catalyst. ATM strike, 1-2 DTE for max leverage",
+    "timestamp": "2026-03-18T14:15:00-04:00",
+    "status": "NEW"
+  }
+]

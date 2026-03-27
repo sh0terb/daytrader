@@ -1,0 +1,127 @@
+{
+  "timestamp": "2026-03-17T11:30:00Z",
+  "opportunities": [
+    {
+      "symbol": "SKYUSD",
+      "rank": 1,
+      "price": 0.0768,
+      "change_24h": 0.91,
+      "momentum_15m": 0.29,
+      "momentum_1h": 1.78,
+      "confidence": 78,
+      "rationale": "EXCEPTIONAL 1h momentum 1.78% - highest in watchlist",
+      "status": "WATCH"
+    },
+    {
+      "symbol": "RENDERUSD",
+      "rank": 2,
+      "price": 1.94,
+      "change_24h": -2.9,
+      "momentum_15m": 0.70,
+      "momentum_1h": 0.43,
+      "confidence": 70,
+      "rationale": "Strong 15m momentum 0.7% despite daily decline - reversal",
+      "status": "WATCH"
+    },
+    {
+      "symbol": "CRVUSD",
+      "rank": 3,
+      "price": 0.256,
+      "change_24h": 0.44,
+      "momentum_15m": 0.31,
+      "momentum_1h": 0.98,
+      "confidence": 68,
+      "rationale": "CRV DeFi play with 1h momentum 0.98%",
+      "status": "WATCH"
+    },
+    {
+      "symbol": "BTCUSD",
+      "rank": 4,
+      "price": 75322.10,
+      "change_24h": 1.2,
+      "momentum_15m": 0.40,
+      "momentum_1h": 0.81,
+      "confidence": 72,
+      "rationale": "BTC leading market with $75K+ breakout momentum",
+      "status": "WATCH"
+    },
+    {
+      "symbol": "ETHUSD",
+      "rank": 5,
+      "price": 2356.60,
+      "change_24h": 0.8,
+      "momentum_15m": 0.23,
+      "momentum_1h": 0.59,
+      "confidence": 65,
+      "rationale": "ETH momentum recovering, Tom Lee bottom signal noted",
+      "status": "WATCH"
+    },
+    {
+      "symbol": "GRTUSD",
+      "rank": 6,
+      "price": 0.0281,
+      "change_24h": 0.15,
+      "momentum_15m": 0.28,
+      "momentum_1h": 0.45,
+      "confidence": 63,
+      "rationale": "GRT AI indexing narrative momentum",
+      "status": "WATCH"
+    },
+    {
+      "symbol": "ONDOUSD",
+      "rank": 7,
+      "price": 0.29,
+      "change_24h": -2.49,
+      "momentum_15m": 0.26,
+      "momentum_1h": 0.46,
+      "confidence": 62,
+      "rationale": "RWA narrative, reversal from daily loss",
+      "status": "WATCH"
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "rank": 8,
+      "price": 122.84,
+      "change_24h": 0.42,
+      "momentum_15m": 0.22,
+      "momentum_1h": 0.60,
+      "confidence": 61,
+      "rationale": "DeFi lending leader with momentum",
+      "status": "WATCH"
+    },
+    {
+      "symbol": "DOGEUSD",
+      "rank": 9,
+      "price": 0.1032,
+      "change_24h": -2.55,
+      "momentum_15m": 0.29,
+      "momentum_1h": 0.43,
+      "confidence": 65,
+      "rationale": "Whale accumulation news + memecoin momentum",
+      "status": "WATCH"
+    }
+  ],
+  "top_picks": [
+    {
+      "symbol": "SKYUSD",
+      "confidence": 78,
+      "entry_type": "MOMENTUM_SCALP"
+    },
+    {
+      "symbol": "RENDERUSD",
+      "confidence": 70,
+      "entry_type": "MOMENTUM_REVERSAL"
+    },
+    {
+      "symbol": "BTCUSD",
+      "confidence": 72,
+      "entry_type": "MOMENTUM_BREAKOUT"
+    }
+  ],
+  "momentum_analysis": {
+    "highest_1h": "SKYUSD at 1.78%",
+    "highest_15m": "RENDERUSD at 0.70%",
+    "breakout_candidates": ["BTCUSD", "ETHUSD"],
+    "reversal_candidates": ["RENDERUSD", "ONDOUSD", "DOGEUSD"]
+  }
+}

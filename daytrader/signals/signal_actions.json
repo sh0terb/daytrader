@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-03-28T16:00:00Z",
+  "heartbeat_id": "hb_1743187200",
+  "circuit_breaker": "green",
+  "market_status": "OPEN",
+  "decisions": [
+    {
+      "action": "CLOSE_POSITION",
+      "symbol": "NFLX",
+      "reason": "Stop loss hit: -3.0% unrealized loss. Entry at $95.068, current at $92.22. Cutting loss to preserve capital.",
+      "urgency": "HIGH",
+      "execution": "market",
+      "quantity": 0.062644,
+      "unrealized_pnl": -0.17841,
+      "unrealized_pnl_pct": -3.0
+    }
+  ],
+  "notes": "NFLX position from signal file trading_signals_20260326_080000.json showing -3% loss. Portfolio state shows different NFLX position (5 shares at $50). Executing SELL for the fractional position per signal file. Data inconsistency detected - portfolio may need reconciliation.",
+  "data_quality_issues": [
+    "Signal file shows NFLX: 0.062644 shares @ $95.068, current $92.22 (-3% loss)",
+    "Portfolio shows NFLX: 5 shares @ $50, current $50 (0% loss)",
+    "Inconsistent position data between signal file and portfolio state"
+  ]
+}

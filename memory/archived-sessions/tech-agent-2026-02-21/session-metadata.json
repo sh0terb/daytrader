@@ -1,0 +1,824 @@
+{
+  "agent:tech-agent:discord:channel:1472125584371879967": {
+    "chatType": "channel",
+    "channel": "discord",
+    "groupId": "1472125584371879967",
+    "groupChannel": "#tech-infra",
+    "space": "1465473118138142966",
+    "displayName": "discord:1465473118138142966#tech-infra",
+    "origin": {
+      "label": "Guild #tech-infra channel id:1472125584371879967",
+      "provider": "discord",
+      "surface": "discord",
+      "chatType": "channel",
+      "from": "discord:channel:1472125584371879967",
+      "to": "channel:1472125584371879967",
+      "accountId": "default"
+    },
+    "sessionId": "a5ce0d01-15e2-41a1-a631-0552c3363762",
+    "updatedAt": 1771630401070,
+    "deliveryContext": {
+      "channel": "discord",
+      "to": "channel:1472125584371879967",
+      "accountId": "default"
+    },
+    "lastChannel": "discord",
+    "systemSent": true,
+    "abortedLastRun": false,
+    "lastTo": "channel:1472125584371879967",
+    "lastAccountId": "default",
+    "sessionFile": "/home/sh0ter/.openclaw/agents/tech-agent/sessions/a5ce0d01-15e2-41a1-a631-0552c3363762.jsonl",
+    "compactionCount": 0,
+    "skillsSnapshot": {
+      "prompt": "\n\nThe following skills provide specialized instructions for specific tasks.\nUse the read tool to load a skill's file when the task matches its description.\nWhen a skill file references a relative path, resolve it against the skill directory (parent of SKILL.md / dirname of the path) and use that absolute path in tool commands.\n\n<available_skills>\n  <skill>\n    <name>gemini</name>\n    <description>Gemini CLI for one-shot Q&amp;A, summaries, and generation.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gemini/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>gifgrep</name>\n    <description>Search GIF providers with CLI/TUI, download results, and extract stills/sheets.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gifgrep/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>github</name>\n    <description>Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues, PRs, CI runs, and advanced queries.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/github/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>gog</name>\n    <description>Google Workspace CLI for Gmail, Calendar, Drive, Contacts, Sheets, and Docs.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gog/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>goplaces</name>\n    <description>Query Google Places API (New) via the goplaces CLI for text search, place details, resolve, and reviews. Use for human-friendly place lookup or JSON output for scripts.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/goplaces/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>healthcheck</name>\n    <description>Host security hardening and risk-tolerance configuration for OpenClaw deployments. Use when a user asks for security audits, firewall/SSH/update hardening, risk posture, exposure review, OpenClaw cron scheduling for periodic checks, or version status checks on a machine running OpenClaw (laptop, workstation, Pi, VPS).</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/healthcheck/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>mcporter</name>\n    <description>Use the mcporter CLI to list, configure, auth, and call MCP servers/tools directly (HTTP or stdio), including ad-hoc servers, config edits, and CLI/type generation.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/mcporter/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>nano-banana-pro</name>\n    <description>Generate or edit images via Gemini 3 Pro Image (Nano Banana Pro).</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/nano-banana-pro/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>nano-pdf</name>\n    <description>Edit PDFs with natural-language instructions using the nano-pdf CLI.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/nano-pdf/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>sag</name>\n    <description>ElevenLabs text-to-speech with mac-style say UX.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/sag/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>skill-creator</name>\n    <description>Create or update AgentSkills. Use when designing, structuring, or packaging skills with scripts, references, and assets.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/skill-creator/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>tmux</name>\n    <description>Remote-control tmux sessions for interactive CLIs by sending keystrokes and scraping pane output.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/tmux/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>video-frames</name>\n    <description>Extract frames or short clips from videos using ffmpeg.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/video-frames/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>weather</name>\n    <description>Get current weather and forecasts (no API key required).</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/weather/SKILL.md</location>\n  </skill>\n</available_skills>",
+      "skills": [
+        {
+          "name": "gemini"
+        },
+        {
+          "name": "gifgrep"
+        },
+        {
+          "name": "github"
+        },
+        {
+          "name": "gog"
+        },
+        {
+          "name": "goplaces",
+          "primaryEnv": "GOOGLE_PLACES_API_KEY"
+        },
+        {
+          "name": "healthcheck"
+        },
+        {
+          "name": "mcporter"
+        },
+        {
+          "name": "nano-banana-pro",
+          "primaryEnv": "GEMINI_API_KEY"
+        },
+        {
+          "name": "nano-pdf"
+        },
+        {
+          "name": "sag",
+          "primaryEnv": "ELEVENLABS_API_KEY"
+        },
+        {
+          "name": "skill-creator"
+        },
+        {
+          "name": "tmux"
+        },
+        {
+          "name": "video-frames"
+        },
+        {
+          "name": "weather"
+        }
+      ],
+      "resolvedSkills": [
+        {
+          "name": "gemini",
+          "description": "Gemini CLI for one-shot Q&A, summaries, and generation.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gemini/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gemini",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "gifgrep",
+          "description": "Search GIF providers with CLI/TUI, download results, and extract stills/sheets.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gifgrep/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gifgrep",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "github",
+          "description": "Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues, PRs, CI runs, and advanced queries.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/github/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/github",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "gog",
+          "description": "Google Workspace CLI for Gmail, Calendar, Drive, Contacts, Sheets, and Docs.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gog/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gog",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "goplaces",
+          "description": "Query Google Places API (New) via the goplaces CLI for text search, place details, resolve, and reviews. Use for human-friendly place lookup or JSON output for scripts.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/goplaces/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/goplaces",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "healthcheck",
+          "description": "Host security hardening and risk-tolerance configuration for OpenClaw deployments. Use when a user asks for security audits, firewall/SSH/update hardening, risk posture, exposure review, OpenClaw cron scheduling for periodic checks, or version status checks on a machine running OpenClaw (laptop, workstation, Pi, VPS).",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/healthcheck/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/healthcheck",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "mcporter",
+          "description": "Use the mcporter CLI to list, configure, auth, and call MCP servers/tools directly (HTTP or stdio), including ad-hoc servers, config edits, and CLI/type generation.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/mcporter/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/mcporter",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "nano-banana-pro",
+          "description": "Generate or edit images via Gemini 3 Pro Image (Nano Banana Pro).",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/nano-banana-pro/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/nano-banana-pro",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "nano-pdf",
+          "description": "Edit PDFs with natural-language instructions using the nano-pdf CLI.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/nano-pdf/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/nano-pdf",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "sag",
+          "description": "ElevenLabs text-to-speech with mac-style say UX.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/sag/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/sag",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "skill-creator",
+          "description": "Create or update AgentSkills. Use when designing, structuring, or packaging skills with scripts, references, and assets.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/skill-creator/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/skill-creator",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "tmux",
+          "description": "Remote-control tmux sessions for interactive CLIs by sending keystrokes and scraping pane output.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/tmux/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/tmux",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "video-frames",
+          "description": "Extract frames or short clips from videos using ffmpeg.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/video-frames/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/video-frames",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "weather",
+          "description": "Get current weather and forecasts (no API key required).",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/weather/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/weather",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        }
+      ],
+      "version": 0
+    },
+    "modelProvider": "janus_gateway",
+    "model": "kimi-k2.5:cloud",
+    "contextTokens": 128000,
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1771630387899,
+      "sessionId": "a5ce0d01-15e2-41a1-a631-0552c3363762",
+      "sessionKey": "agent:tech-agent:discord:channel:1472125584371879967",
+      "provider": "janus_gateway",
+      "model": "kimi-k2.5:cloud",
+      "workspaceDir": "/home/sh0ter/.openclaw/workspace",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 150000,
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 39995,
+        "projectContextChars": 28168,
+        "nonProjectContextChars": 11827
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/sh0ter/.openclaw/workspace/AGENTS.md",
+          "missing": false,
+          "rawChars": 7804,
+          "injectedChars": 7804,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/sh0ter/.openclaw/workspace/SOUL.md",
+          "missing": false,
+          "rawChars": 1664,
+          "injectedChars": 1664,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/sh0ter/.openclaw/workspace/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/sh0ter/.openclaw/workspace/IDENTITY.md",
+          "missing": false,
+          "rawChars": 11994,
+          "injectedChars": 11994,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/sh0ter/.openclaw/workspace/USER.md",
+          "missing": false,
+          "rawChars": 837,
+          "injectedChars": 837,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/sh0ter/.openclaw/workspace/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 167,
+          "injectedChars": 167,
+          "truncated": false
+        },
+        {
+          "name": "BOOTSTRAP.md",
+          "path": "/home/sh0ter/.openclaw/workspace/BOOTSTRAP.md",
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 68,
+          "truncated": false
+        },
+        {
+          "name": "MEMORY.md",
+          "path": "/home/sh0ter/.openclaw/workspace/MEMORY.md",
+          "missing": false,
+          "rawChars": 4182,
+          "injectedChars": 4182,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 4618,
+        "entries": [
+          {
+            "name": "gemini",
+            "blockChars": 248
+          },
+          {
+            "name": "gifgrep",
+            "blockChars": 270
+          },
+          {
+            "name": "github",
+            "blockChars": 325
+          },
+          {
+            "name": "gog",
+            "blockChars": 259
+          },
+          {
+            "name": "goplaces",
+            "blockChars": 361
+          },
+          {
+            "name": "healthcheck",
+            "blockChars": 518
+          },
+          {
+            "name": "mcporter",
+            "blockChars": 357
+          },
+          {
+            "name": "nano-banana-pro",
+            "blockChars": 272
+          },
+          {
+            "name": "nano-pdf",
+            "blockChars": 261
+          },
+          {
+            "name": "sag",
+            "blockChars": 231
+          },
+          {
+            "name": "skill-creator",
+            "blockChars": 323
+          },
+          {
+            "name": "tmux",
+            "blockChars": 282
+          },
+          {
+            "name": "video-frames",
+            "blockChars": 256
+          },
+          {
+            "name": "weather",
+            "blockChars": 247
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 715,
+        "schemaChars": 8208,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "schemaChars": 392,
+            "propertiesCount": 4
+          },
+          {
+            "name": "edit",
+            "summaryChars": 129,
+            "schemaChars": 591,
+            "propertiesCount": 6
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "schemaChars": 313,
+            "propertiesCount": 3
+          },
+          {
+            "name": "exec",
+            "summaryChars": 181,
+            "schemaChars": 1086,
+            "propertiesCount": 12
+          },
+          {
+            "name": "browser",
+            "summaryChars": 1251,
+            "schemaChars": 1897,
+            "propertiesCount": 28
+          },
+          {
+            "name": "canvas",
+            "summaryChars": 106,
+            "schemaChars": 661,
+            "propertiesCount": 18
+          },
+          {
+            "name": "nodes",
+            "summaryChars": 101,
+            "schemaChars": 1479,
+            "propertiesCount": 33
+          },
+          {
+            "name": "cron",
+            "summaryChars": 2689,
+            "schemaChars": 662,
+            "propertiesCount": 13
+          },
+          {
+            "name": "web_search",
+            "summaryChars": 175,
+            "schemaChars": 753,
+            "propertiesCount": 6
+          },
+          {
+            "name": "web_fetch",
+            "summaryChars": 129,
+            "schemaChars": 374,
+            "propertiesCount": 3
+          }
+        ]
+      }
+    }
+  },
+  "agent:tech-agent:discord:channel:1472125582757331094": {
+    "chatType": "channel",
+    "channel": "discord",
+    "groupId": "1472125582757331094",
+    "groupChannel": "#tech-dev",
+    "space": "1465473118138142966",
+    "displayName": "discord:1465473118138142966#tech-dev",
+    "origin": {
+      "label": "Guild #tech-dev channel id:1472125582757331094",
+      "provider": "discord",
+      "surface": "discord",
+      "chatType": "channel",
+      "from": "discord:channel:1472125582757331094",
+      "to": "channel:1472125582757331094",
+      "accountId": "default"
+    },
+    "sessionId": "e23b3923-b15d-4f04-b444-1a76cc0a58b5",
+    "updatedAt": 1771635448564,
+    "deliveryContext": {
+      "channel": "discord",
+      "to": "channel:1472125582757331094",
+      "accountId": "default"
+    },
+    "lastChannel": "discord",
+    "systemSent": true,
+    "abortedLastRun": false,
+    "lastTo": "channel:1472125582757331094",
+    "lastAccountId": "default",
+    "sessionFile": "/home/sh0ter/.openclaw/agents/tech-agent/sessions/e23b3923-b15d-4f04-b444-1a76cc0a58b5.jsonl",
+    "compactionCount": 0,
+    "skillsSnapshot": {
+      "prompt": "\n\nThe following skills provide specialized instructions for specific tasks.\nUse the read tool to load a skill's file when the task matches its description.\nWhen a skill file references a relative path, resolve it against the skill directory (parent of SKILL.md / dirname of the path) and use that absolute path in tool commands.\n\n<available_skills>\n  <skill>\n    <name>gemini</name>\n    <description>Gemini CLI for one-shot Q&amp;A, summaries, and generation.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gemini/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>gifgrep</name>\n    <description>Search GIF providers with CLI/TUI, download results, and extract stills/sheets.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gifgrep/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>github</name>\n    <description>Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues, PRs, CI runs, and advanced queries.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/github/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>gog</name>\n    <description>Google Workspace CLI for Gmail, Calendar, Drive, Contacts, Sheets, and Docs.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gog/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>goplaces</name>\n    <description>Query Google Places API (New) via the goplaces CLI for text search, place details, resolve, and reviews. Use for human-friendly place lookup or JSON output for scripts.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/goplaces/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>healthcheck</name>\n    <description>Host security hardening and risk-tolerance configuration for OpenClaw deployments. Use when a user asks for security audits, firewall/SSH/update hardening, risk posture, exposure review, OpenClaw cron scheduling for periodic checks, or version status checks on a machine running OpenClaw (laptop, workstation, Pi, VPS).</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/healthcheck/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>mcporter</name>\n    <description>Use the mcporter CLI to list, configure, auth, and call MCP servers/tools directly (HTTP or stdio), including ad-hoc servers, config edits, and CLI/type generation.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/mcporter/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>nano-banana-pro</name>\n    <description>Generate or edit images via Gemini 3 Pro Image (Nano Banana Pro).</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/nano-banana-pro/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>nano-pdf</name>\n    <description>Edit PDFs with natural-language instructions using the nano-pdf CLI.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/nano-pdf/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>sag</name>\n    <description>ElevenLabs text-to-speech with mac-style say UX.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/sag/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>skill-creator</name>\n    <description>Create or update AgentSkills. Use when designing, structuring, or packaging skills with scripts, references, and assets.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/skill-creator/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>tmux</name>\n    <description>Remote-control tmux sessions for interactive CLIs by sending keystrokes and scraping pane output.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/tmux/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>video-frames</name>\n    <description>Extract frames or short clips from videos using ffmpeg.</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/video-frames/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>weather</name>\n    <description>Get current weather and forecasts (no API key required).</description>\n    <location>/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/weather/SKILL.md</location>\n  </skill>\n</available_skills>",
+      "skills": [
+        {
+          "name": "gemini"
+        },
+        {
+          "name": "gifgrep"
+        },
+        {
+          "name": "github"
+        },
+        {
+          "name": "gog"
+        },
+        {
+          "name": "goplaces",
+          "primaryEnv": "GOOGLE_PLACES_API_KEY"
+        },
+        {
+          "name": "healthcheck"
+        },
+        {
+          "name": "mcporter"
+        },
+        {
+          "name": "nano-banana-pro",
+          "primaryEnv": "GEMINI_API_KEY"
+        },
+        {
+          "name": "nano-pdf"
+        },
+        {
+          "name": "sag",
+          "primaryEnv": "ELEVENLABS_API_KEY"
+        },
+        {
+          "name": "skill-creator"
+        },
+        {
+          "name": "tmux"
+        },
+        {
+          "name": "video-frames"
+        },
+        {
+          "name": "weather"
+        }
+      ],
+      "resolvedSkills": [
+        {
+          "name": "gemini",
+          "description": "Gemini CLI for one-shot Q&A, summaries, and generation.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gemini/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gemini",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "gifgrep",
+          "description": "Search GIF providers with CLI/TUI, download results, and extract stills/sheets.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gifgrep/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gifgrep",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "github",
+          "description": "Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues, PRs, CI runs, and advanced queries.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/github/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/github",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "gog",
+          "description": "Google Workspace CLI for Gmail, Calendar, Drive, Contacts, Sheets, and Docs.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gog/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gog",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "goplaces",
+          "description": "Query Google Places API (New) via the goplaces CLI for text search, place details, resolve, and reviews. Use for human-friendly place lookup or JSON output for scripts.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/goplaces/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/goplaces",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "healthcheck",
+          "description": "Host security hardening and risk-tolerance configuration for OpenClaw deployments. Use when a user asks for security audits, firewall/SSH/update hardening, risk posture, exposure review, OpenClaw cron scheduling for periodic checks, or version status checks on a machine running OpenClaw (laptop, workstation, Pi, VPS).",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/healthcheck/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/healthcheck",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "mcporter",
+          "description": "Use the mcporter CLI to list, configure, auth, and call MCP servers/tools directly (HTTP or stdio), including ad-hoc servers, config edits, and CLI/type generation.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/mcporter/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/mcporter",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "nano-banana-pro",
+          "description": "Generate or edit images via Gemini 3 Pro Image (Nano Banana Pro).",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/nano-banana-pro/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/nano-banana-pro",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "nano-pdf",
+          "description": "Edit PDFs with natural-language instructions using the nano-pdf CLI.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/nano-pdf/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/nano-pdf",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "sag",
+          "description": "ElevenLabs text-to-speech with mac-style say UX.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/sag/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/sag",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "skill-creator",
+          "description": "Create or update AgentSkills. Use when designing, structuring, or packaging skills with scripts, references, and assets.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/skill-creator/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/skill-creator",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "tmux",
+          "description": "Remote-control tmux sessions for interactive CLIs by sending keystrokes and scraping pane output.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/tmux/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/tmux",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "video-frames",
+          "description": "Extract frames or short clips from videos using ffmpeg.",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/video-frames/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/video-frames",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        },
+        {
+          "name": "weather",
+          "description": "Get current weather and forecasts (no API key required).",
+          "filePath": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/weather/SKILL.md",
+          "baseDir": "/home/sh0ter/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/weather",
+          "source": "openclaw-bundled",
+          "disableModelInvocation": false
+        }
+      ],
+      "version": 0
+    },
+    "modelProvider": "janus_gateway",
+    "model": "kimi-k2.5:cloud",
+    "contextTokens": 128000,
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1771635437985,
+      "sessionId": "e23b3923-b15d-4f04-b444-1a76cc0a58b5",
+      "sessionKey": "agent:tech-agent:discord:channel:1472125582757331094",
+      "provider": "janus_gateway",
+      "model": "kimi-k2.5:cloud",
+      "workspaceDir": "/home/sh0ter/.openclaw/workspace",
+      "bootstrapMaxChars": 20000,
+      "bootstrapTotalMaxChars": 150000,
+      "sandbox": {
+        "mode": "off",
+        "sandboxed": false
+      },
+      "systemPrompt": {
+        "chars": 39610,
+        "projectContextChars": 28168,
+        "nonProjectContextChars": 11442
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/sh0ter/.openclaw/workspace/AGENTS.md",
+          "missing": false,
+          "rawChars": 7804,
+          "injectedChars": 7804,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/sh0ter/.openclaw/workspace/SOUL.md",
+          "missing": false,
+          "rawChars": 1664,
+          "injectedChars": 1664,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/sh0ter/.openclaw/workspace/TOOLS.md",
+          "missing": false,
+          "rawChars": 850,
+          "injectedChars": 850,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/sh0ter/.openclaw/workspace/IDENTITY.md",
+          "missing": false,
+          "rawChars": 11994,
+          "injectedChars": 11994,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/sh0ter/.openclaw/workspace/USER.md",
+          "missing": false,
+          "rawChars": 837,
+          "injectedChars": 837,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/sh0ter/.openclaw/workspace/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 167,
+          "injectedChars": 167,
+          "truncated": false
+        },
+        {
+          "name": "BOOTSTRAP.md",
+          "path": "/home/sh0ter/.openclaw/workspace/BOOTSTRAP.md",
+          "missing": true,
+          "rawChars": 0,
+          "injectedChars": 68,
+          "truncated": false
+        },
+        {
+          "name": "MEMORY.md",
+          "path": "/home/sh0ter/.openclaw/workspace/MEMORY.md",
+          "missing": false,
+          "rawChars": 4182,
+          "injectedChars": 4182,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 4618,
+        "entries": [
+          {
+            "name": "gemini",
+            "blockChars": 248
+          },
+          {
+            "name": "gifgrep",
+            "blockChars": 270
+          },
+          {
+            "name": "github",
+            "blockChars": 325
+          },
+          {
+            "name": "gog",
+            "blockChars": 259
+          },
+          {
+            "name": "goplaces",
+            "blockChars": 361
+          },
+          {
+            "name": "healthcheck",
+            "blockChars": 518
+          },
+          {
+            "name": "mcporter",
+            "blockChars": 357
+          },
+          {
+            "name": "nano-banana-pro",
+            "blockChars": 272
+          },
+          {
+            "name": "nano-pdf",
+            "blockChars": 261
+          },
+          {
+            "name": "sag",
+            "blockChars": 231
+          },
+          {
+            "name": "skill-creator",
+            "blockChars": 323
+          },
+          {
+            "name": "tmux",
+            "blockChars": 282
+          },
+          {
+            "name": "video-frames",
+            "blockChars": 256
+          },
+          {
+            "name": "weather",
+            "blockChars": 247
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 396,
+        "schemaChars": 7546,
+        "entries": [
+          {
+            "name": "read",
+            "summaryChars": 298,
+            "schemaChars": 392,
+            "propertiesCount": 4
+          },
+          {
+            "name": "edit",
+            "summaryChars": 129,
+            "schemaChars": 591,
+            "propertiesCount": 6
+          },
+          {
+            "name": "write",
+            "summaryChars": 127,
+            "schemaChars": 313,
+            "propertiesCount": 3
+          },
+          {
+            "name": "exec",
+            "summaryChars": 181,
+            "schemaChars": 1086,
+            "propertiesCount": 12
+          },
+          {
+            "name": "browser",
+            "summaryChars": 1251,
+            "schemaChars": 1897,
+            "propertiesCount": 28
+          },
+          {
+            "name": "canvas",
+            "summaryChars": 106,
+            "schemaChars": 661,
+            "propertiesCount": 18
+          },
+          {
+            "name": "nodes",
+            "summaryChars": 101,
+            "schemaChars": 1479,
+            "propertiesCount": 33
+          },
+          {
+            "name": "web_search",
+            "summaryChars": 175,
+            "schemaChars": 753,
+            "propertiesCount": 6
+          },
+          {
+            "name": "web_fetch",
+            "summaryChars": 129,
+            "schemaChars": 374,
+            "propertiesCount": 3
+          }
+        ]
+      }
+    },
+    "inputTokens": 64519,
+    "outputTokens": 407,
+    "totalTokens": 64519,
+    "totalTokensFresh": true
+  }
+}

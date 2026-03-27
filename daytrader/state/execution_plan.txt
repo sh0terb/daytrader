@@ -1,0 +1,213 @@
+# Day Trading Execution Plan
+# Date: March 26, 2026
+# Status: ACTIVE - EXECUTING RISK MANAGEMENT
+# Time: 07:25 UTC
+
+# PORTFOLIO STATE
+# Equity: $843.46
+# Cash: $87.44
+# Buying Power: $87.44
+# Positions: 7/5 (OVER LIMIT)
+# Circuit Breaker: GREEN
+
+# MARKET STATUS
+# Crypto: OVERNIGHT (24/7 trading)
+# Stocks: CLOSED
+
+# ========================================
+# PRIORITY 1: IMMEDIATE RISK MANAGEMENT
+# ========================================
+
+# CRITICAL: DOGEUSD beyond stop loss (-4.2%)
+# Position must be exited immediately
+ORDER doegusd_exit_market:
+  symbol = "DOGEUSD"
+  side = "SELL"
+  quantity = 530.525
+  order_type = "MARKET"
+  time_in_force = "GTC"
+  reason = "STOP LOSS - Position at -4.2%, beyond 2% risk limit"
+  estimated_value = 49.03
+  estimated_loss = -2.16
+
+# WARNING: NFLX approaching stop loss (-3.1%)
+# Position should be exited to reduce risk
+ORDER nflx_exit_market:
+  symbol = "NFLX"
+  side = "SELL" 
+  quantity = 0.062644
+  order_type = "MARKET"
+  time_in_force = "GTC"
+  reason = "RISK REDUCTION - Position at -3.1%, near 2% stop limit"
+  estimated_value = 5.84
+  estimated_loss = -0.19
+
+# Expected after exits:
+# - Positions: 5/5 (within limit)
+# - Buying Power: ~$137
+# - Reduced risk exposure
+
+# ========================================
+# PRIORITY 2: NEW OPPORTUNITIES
+# ========================================
+
+# RENDERUSD showing strong signal (77% confidence)
+# Multi-timeframe confluence, good setup
+# BUT: Only execute if sufficient buying power after exits
+CONDITIONAL_ORDER renderusd_long:
+  symbol = "RENDERUSD"
+  side = "BUY"
+  quantity = TBD  # Calculate based on available buying power
+  order_type = "MARKET"
+  time_in_force = "GTC"
+  confidence = 77
+  condition = "AFTER_DOGEUSD_NFLX_EXIT_AND_BUYING_POWER > $50"
+  stop_loss_percent = 2
+  take_profit_percent = 4
+  position_size = 50-75  # Conservative size due to low equity
+  reason = "High confidence long signal, multi-timeframe confluence"
+
+# TSLA showing momentum (72% confidence)
+# DUPLICATE SIGNALS - confirmed by multiple timeframes
+# BUT: Stock market is CLOSED - cannot execute
+# Will re-evaluate when market opens
+WATCHLIST tsla_long:
+  symbol = "TSLA"
+  side = "BUY"
+  confidence = 72
+  status = "PENDING_MARKET_OPEN"
+  reason = "Strong 15m momentum, but stock market currently closed"
+  action = "Re-evaluate after market opens"
+
+# RENDERUSD scalp opportunity
+# Short-term momentum play
+# Lower priority than main swing trades
+SCALP_POTENTIAL renderusd_short_scalp:
+  symbol = "RENDERUSD"
+  side = "SELL" (SHORT)
+  confidence = 61
+  momentum = -0.65%
+  status = "LOW_PRIORITY"
+  reason = "Short-term scalp, lower confidence, focus on swing trades first"
+
+# ========================================
+# MONITORING: HOLD POSITIONS
+# ========================================
+
+# These positions are within acceptable risk parameters
+# Monitor for stop loss or take profit triggers
+
+MONITOR ethusd_position:
+  symbol = "ETHUSD"
+  quantity = 0.051
+  current_pnl = -2.4%
+  stop_loss = -2%
+  take_profit = 4%
+  action = "HOLD - Within risk parameters"
+
+MONITOR solusd_position:
+  symbol = "SOLUSD"
+  quantity = 1.48
+  current_pnl = -1.3%
+  stop_loss = -2%
+  take_profit = 4%
+  action = "HOLD - Within risk parameters"
+
+MONITOR ltcusd_position:
+  symbol = "LTCUSD"
+  quantity = 2.17
+  current_pnl = -0.1%
+  stop_loss = -2%
+  take_profit = 4%
+  action = "HOLD - Near breakeven, watch closely"
+
+MONITOR qqq_position:
+  symbol = "QQQ"
+  quantity = 0.29
+  current_pnl = -0.7%
+  stop_loss = -2%
+  take_profit = 4%
+  action = "HOLD - Within risk parameters"
+
+MONITOR spy_position:
+  symbol = "SPY"
+  quantity = 0.26
+  current_pnl = -0.4%
+  stop_loss = -2%
+  take_profit = 4%
+  action = "HOLD - Within risk parameters"
+
+# ========================================
+# RISK MANAGEMENT PARAMETERS
+# ========================================
+
+RISK_PARAMS:
+  max_positions = 5
+  current_positions = 7
+  risk_per_trade = 1% ($8.43 based on $843 equity)
+  stop_loss_percent = 2%
+  take_profit_percent = 4%
+  trailing_stop_percent = 1.5%
+  max_hold_time = 120 minutes
+
+POSITION_SIZING:
+  default_size = 50-75  # Reduced due to low equity
+  min_size = 10
+  max_size = 100
+  sizing_method = "EQUAL_WEIGHT"
+  confidence_adjustment = true
+
+# ========================================
+# EXECUTION SEQUENCE
+# ========================================
+
+STEP_1:
+  action = "EXIT_DOGEUSD_MARKET"
+  priority = "CRITICAL"
+  estimated_time = "IMMEDIATE"
+  
+STEP_2:
+  action = "EXIT_NFLX_MARKET"
+  priority = "HIGH"
+  estimated_time = "IMMEDIATE"
+  
+STEP_3:
+  action = "VERIFY_POSITION_COUNT"
+  target = "5 positions"
+  priority = "HIGH"
+  
+STEP_4:
+  action = "CHECK_BUYING_POWER"
+  condition = "IF buying_power > $50"
+  priority = "MEDIUM"
+  
+STEP_5:
+  action = "ENTER_RENDERUSD_LONG"
+  condition = "IF_STEP_4_TRUE_AND_SIGNAL_STILL_VALID"
+  priority = "MEDIUM"
+  
+STEP_6:
+  action = "MONITOR_ALL_POSITIONS"
+  priority = "ONGOING"
+  
+# ========================================
+# NOTES & WARNINGS
+# ========================================
+
+WARNINGS:
+  - "DOGEUSD at -4.2% is BEYOND 2% stop loss - IMMEDIATE EXIT REQUIRED"
+  - "NFLX at -3.1% is close to stop loss - exit recommended"
+  - "Currently at 7/5 positions - OVER LIMIT"
+  - "Low buying power ($87.44) - trade selectively"
+  - "Stock market closed - cannot trade TSLA"
+
+NOTES:
+  - Focus on risk management first
+  - Only take high-quality setups
+  - Conservative position sizing due to low equity
+  - Re-evaluate when stock market opens
+  - Avoid overtrading
+
+# ========================================
+# END OF PLAN
+# ========================================

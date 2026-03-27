@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-03-23T12:55:00+00:00",
+  "total_realized_losses": -65.353468,
+  "losses_by_symbol": {
+    "F260327C00010500": {
+      "realized_pnl": -49.0,
+      "loss_percentage": 38.89,
+      "reason": "CATASTROPHIC_LOSS"
+    },
+    "MSFT": {
+      "realized_pnl": -5.12,
+      "loss_percentage": 5.14,
+      "reason": "STOP_LOSS"
+    },
+    "SMCI": {
+      "realized_pnl": -11.03,
+      "loss_percentage": 13.44,
+      "reason": "STOP_LOSS"
+    },
+    "NFLX": {
+      "realized_pnl": -0.203468,
+      "loss_percentage": 4.72,
+      "reason": "STOP_LOSS_APPROACHING"
+    }
+  },
+  "summary": {
+    "total_positions_closed": 4,
+    "options_losses": -49.0,
+    "stock_losses": -16.353468,
+    "largest_single_loss": {
+      "symbol": "F260327C00010500",
+      "amount": -49.0,
+      "percentage": 38.89
+    }
+  },
+  "notes": "F26 option closed at -$49 loss. MANUAL EXECUTION - signal_executor.py cannot route options."
+}

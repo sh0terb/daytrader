@@ -1,0 +1,10 @@
+{
+  "trading_enabled": true,
+  "paper_trading": true,
+  "trading_hours_only": true,
+  "circuit_breaker_enabled": true,
+  "max_daily_loss": 100,
+  "max_positions": 5,
+  "system_status": "active",
+  "last_updated": "2026-03-22T09:00:00Z"
+}

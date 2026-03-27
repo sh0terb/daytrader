@@ -1,0 +1,302 @@
+{
+  "generated_at": "2026-03-16T20:54:14.650122",
+  "signals": [
+    {
+      "symbol": "BTCUSD",
+      "timestamp": "2026-03-16T20:54:14.648804",
+      "current_price": 52494.81,
+      "signal": "BUY",
+      "strength": 65,
+      "trend": "BULLISH",
+      "indicators": {
+        "rsi": 60.22,
+        "macd": {
+          "macd": 771.1462,
+          "signal": 154.2292,
+          "histogram": 616.917
+        },
+        "bollinger_bands": {
+          "upper": 54959.73,
+          "middle": 51035.18,
+          "lower": 47110.62
+        },
+        "support_resistance": {
+          "support": 49488.65,
+          "resistance": 54082.88
+        },
+        "sma_20": 51035.18,
+        "sma_50": 50395.7
+      },
+      "reasons": [
+        "MACD bullish crossover"
+      ],
+      "trade_setup": {
+        "entry": 52494.81,
+        "target": 54082.88,
+        "stop_loss": 48498.88,
+        "risk_reward_ratio": 0.4
+      }
+    },
+    {
+      "symbol": "ETHUSD",
+      "timestamp": "2026-03-16T20:54:14.649037",
+      "current_price": 2254.89,
+      "signal": "BUY",
+      "strength": 85,
+      "trend": "BEARISH",
+      "indicators": {
+        "rsi": 21.21,
+        "macd": {
+          "macd": -157.2435,
+          "signal": -31.4487,
+          "histogram": -125.7948
+        },
+        "bollinger_bands": {
+          "upper": 3123.6,
+          "middle": 2607.51,
+          "lower": 2091.42
+        },
+        "support_resistance": {
+          "support": 2187.4,
+          "resistance": 2942.34
+        },
+        "sma_20": 2607.51,
+        "sma_50": 2746.97
+      },
+      "reasons": [
+        "RSI oversold",
+        "MACD bearish crossover"
+      ],
+      "trade_setup": {
+        "entry": 2254.89,
+        "target": 2942.34,
+        "stop_loss": 2143.65,
+        "risk_reward_ratio": 6.18
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "timestamp": "2026-03-16T20:54:14.649233",
+      "current_price": 160.11,
+      "signal": "SELL",
+      "strength": 75,
+      "trend": "BEARISH",
+      "indicators": {
+        "rsi": 45.76,
+        "macd": {
+          "macd": -2.9067,
+          "signal": -0.5813,
+          "histogram": -2.3254
+        },
+        "bollinger_bands": {
+          "upper": 172.46,
+          "middle": 163.53,
+          "lower": 154.6
+        },
+        "support_resistance": {
+          "support": 158.27,
+          "resistance": 167.88
+        },
+        "sma_20": 163.53,
+        "sma_50": 169.17
+      },
+      "reasons": [
+        "MACD bearish crossover",
+        "Near support level"
+      ],
+      "trade_setup": {
+        "entry": 160.11,
+        "target": 158.27,
+        "stop_loss": 171.24,
+        "risk_reward_ratio": 0.17
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "timestamp": "2026-03-16T20:54:14.649427",
+      "current_price": 165.29,
+      "signal": "SELL",
+      "strength": 65,
+      "trend": "NEUTRAL",
+      "indicators": {
+        "rsi": 46.27,
+        "macd": {
+          "macd": -0.5837,
+          "signal": -0.1167,
+          "histogram": -0.4669
+        },
+        "bollinger_bands": {
+          "upper": 178.43,
+          "middle": 166.88,
+          "lower": 155.34
+        },
+        "support_resistance": {
+          "support": 155.42,
+          "resistance": 174.56
+        },
+        "sma_20": 166.88,
+        "sma_50": 162.53
+      },
+      "reasons": [
+        "MACD bearish crossover"
+      ],
+      "trade_setup": {
+        "entry": 165.29,
+        "target": 155.42,
+        "stop_loss": 178.05,
+        "risk_reward_ratio": 0.77
+      }
+    },
+    {
+      "symbol": "TSLA",
+      "timestamp": "2026-03-16T20:54:14.649617",
+      "current_price": 314.66,
+      "signal": "BUY",
+      "strength": 65,
+      "trend": "BULLISH",
+      "indicators": {
+        "rsi": 59.69,
+        "macd": {
+          "macd": 4.1724,
+          "signal": 0.8345,
+          "histogram": 3.3379
+        },
+        "bollinger_bands": {
+          "upper": 322.72,
+          "middle": 305.32,
+          "lower": 287.91
+        },
+        "support_resistance": {
+          "support": 288.46,
+          "resistance": 324.79
+        },
+        "sma_20": 305.32,
+        "sma_50": 295.51
+      },
+      "reasons": [
+        "MACD bullish crossover"
+      ],
+      "trade_setup": {
+        "entry": 314.66,
+        "target": 324.79,
+        "stop_loss": 282.69,
+        "risk_reward_ratio": 0.32
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "timestamp": "2026-03-16T20:54:14.649787",
+      "current_price": 349.31,
+      "signal": "SELL",
+      "strength": 75,
+      "trend": "NEUTRAL",
+      "indicators": {
+        "rsi": 58.95,
+        "macd": {
+          "macd": -1.2101,
+          "signal": -0.242,
+          "histogram": -0.9681
+        },
+        "bollinger_bands": {
+          "upper": 350.79,
+          "middle": 331.41,
+          "lower": 312.03
+        },
+        "support_resistance": {
+          "support": 313.85,
+          "resistance": 341.99
+        },
+        "sma_20": 331.41,
+        "sma_50": 345.0
+      },
+      "reasons": [
+        "MACD bearish crossover",
+        "Near resistance level"
+      ],
+      "trade_setup": {
+        "entry": 349.31,
+        "target": 313.85,
+        "stop_loss": 348.83,
+        "risk_reward_ratio": 74.41
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "timestamp": "2026-03-16T20:54:14.649919",
+      "current_price": 169.59,
+      "signal": "BUY",
+      "strength": 65,
+      "trend": "BULLISH",
+      "indicators": {
+        "rsi": 57.71,
+        "macd": {
+          "macd": 1.8369,
+          "signal": 0.3674,
+          "histogram": 1.4695
+        },
+        "bollinger_bands": {
+          "upper": 174.11,
+          "middle": 164.84,
+          "lower": 155.57
+        },
+        "support_resistance": {
+          "support": 157.77,
+          "resistance": 173.63
+        },
+        "sma_20": 164.84,
+        "sma_50": 164.55
+      },
+      "reasons": [
+        "MACD bullish crossover"
+      ],
+      "trade_setup": {
+        "entry": 169.59,
+        "target": 173.63,
+        "stop_loss": 154.61,
+        "risk_reward_ratio": 0.27
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "timestamp": "2026-03-16T20:54:14.650067",
+      "current_price": 550.63,
+      "signal": "BUY",
+      "strength": 65,
+      "trend": "BULLISH",
+      "indicators": {
+        "rsi": 37.09,
+        "macd": {
+          "macd": 0.392,
+          "signal": 0.0784,
+          "histogram": 0.3136
+        },
+        "bollinger_bands": {
+          "upper": 613.66,
+          "middle": 544.27,
+          "lower": 474.89
+        },
+        "support_resistance": {
+          "support": 487.16,
+          "resistance": 609.23
+        },
+        "sma_20": 544.27,
+        "sma_50": 517.76
+      },
+      "reasons": [
+        "MACD bullish crossover"
+      ],
+      "trade_setup": {
+        "entry": 550.63,
+        "target": 609.23,
+        "stop_loss": 477.42,
+        "risk_reward_ratio": 0.8
+      }
+    }
+  ],
+  "summary": {
+    "total": 8,
+    "buy": 5,
+    "sell": 3,
+    "hold": 0
+  }
+}

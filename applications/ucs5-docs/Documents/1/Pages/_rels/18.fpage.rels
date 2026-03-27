@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+<Relationship Target="/Documents/1/Metadata/Page1_PT.xml" Id="R0" Type="http://schemas.microsoft.com/xps/2005/06/printticket"/>
+<Relationship Target="/Resources/_D1.dict" Id="R1" Type="http://schemas.microsoft.com/xps/2005/06/required-resource"/>
+</Relationships>

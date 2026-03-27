@@ -1,0 +1,105 @@
+{
+  "timestamp": "2026-03-24T14:20:00.000000",
+  "signals": [
+    {
+      "signal_id": "SIG-QQQ-LONG-202603241420",
+      "instrument": "QQQ",
+      "direction": "LONG",
+      "type": "ENTRY",
+      "confidence": 75,
+      "status": "READY_TO_EXECUTE",
+      "entry_price": 584.10,
+      "target_price": 595.00,
+      "stop_loss": 580.00,
+      "position_size": 0.11,
+      "reason": "QQQ trading below pre-market entry range ($588-590) from morning briefing. Iran ceasefire talks progressing reduces macro risk. Better entry point with 75% confidence. Target: $595 (R1 resistance). Stop: $580 (below key support).",
+      "technical_indicators": {
+        "momentum_15m": "flat",
+        "momentum_1h": "flat",
+        "current_pnl": -0.84,
+        "support_level": 580,
+        "resistance_level": 595
+      },
+      "catalysts": [
+        "Iran peace talks reduce macro risk",
+        "Tech sector bounce likely",
+        "Trading below morning briefing entry range = discount"
+      ],
+      "risk_metrics": {
+        "max_loss_usd": 0.45,
+        "risk_reward_ratio": 2.75
+      }
+    },
+    {
+      "signal_id": "SIG-SPY-LONG-202603241420",
+      "instrument": "SPY",
+      "direction": "LONG",
+      "type": "ENTRY",
+      "confidence": 72,
+      "status": "READY_TO_EXECUTE",
+      "entry_price": 652.64,
+      "target_price": 660.00,
+      "stop_loss": 648.00,
+      "position_size": 0.10,
+      "reason": "SPY showing mild weakness (-0.62%) but market mood is 'cautiously bullish' on Iran ceasefire progress. Broad market ETF provides diversified exposure. Entry at current level offers good risk/reward. Target: $660 (round number resistance). Stop: $648 (below support).",
+      "technical_indicators": {
+        "momentum_15m": "flat",
+        "momentum_1h": "flat",
+        "current_pnl": -0.62,
+        "support_level": 648,
+        "resistance_level": 660
+      },
+      "catalysts": [
+        "Iran peace talks boost risk assets",
+        "Broad market participation in relief rally",
+        "Discount entry after overnight weakness"
+      ],
+      "risk_metrics": {
+        "max_loss_usd": 0.46,
+        "risk_reward_ratio": 1.8
+      }
+    },
+    {
+      "signal_id": "SIG-MSFT-MONITOR-202603241420",
+      "instrument": "MSFT",
+      "direction": "HOLD",
+      "type": "MONITOR",
+      "confidence": 70,
+      "status": "WATCHLIST",
+      "entry_price": 372.99,
+      "target_price": 385.00,
+      "stop_loss": 365.00,
+      "position_size": 0.0,
+      "reason": "MSFT down -6.42% on OpenAI dependency concerns. Current position at -6% loss. Morning briefing flagged 'near-term headwinds'. NOT entering new position - monitoring for potential recovery or further weakness. Wait for stabilization before considering entry.",
+      "technical_indicators": {
+        "momentum_15m": "flat",
+        "momentum_1h": "flat",
+        "current_pnl": -6.42,
+        "support_level": 365,
+        "resistance_level": 385
+      },
+      "catalysts": [
+        "OpenAI dependency warning creating headwinds",
+        "Oversold bounce possible but timing unclear",
+        "Wait for capitulation or positive catalyst"
+      ],
+      "risk_metrics": {
+        "max_loss_usd": 0,
+        "risk_reward_ratio": 0
+      }
+    }
+  ],
+  "market_context": {
+    "market_status": "OPEN",
+    "circuit_breaker": "GREEN",
+    "cash_available": 64.26,
+    "market_mood": "Cautiously Bullish",
+    "primary_catalyst": "Iran ceasefire talks progressing"
+  },
+  "execution_notes": [
+    "QQQ and SPY signals ready for immediate execution",
+    "Position sizes calculated for $64.26 cash available",
+    "MSFT on watchlist only - do not enter new position",
+    "All signals require 70%+ confidence threshold as requested"
+  ]
+}

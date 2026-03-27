@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-03-26T15:20:00Z",
+  "triggers": [],
+  "portfolio_constraints": {
+    "max_positions": 10,
+    "current_positions": 6,
+    "available_slots": 4,
+    "cash_available": 135.84,
+    "max_risk_per_trade": 0.025,
+    "target_cash_reserve": 0.15
+  },
+  "execution_strategy": {
+    "primary_focus": "crypto",
+    "rationale": "Higher conviction and better risk/reward in crypto signals. BTC and ETH showing institutional accumulation. Stocks mixed with pre-market weakness.",
+    "max_new_positions": 4,
+    "position_sizing": "Conservative due to limited buying power ($135.84). Focus on highest conviction signals first.",
+    "rebalance_existing": true
+  },
+  "notes": "Prioritize BTC, LINK, and ADA for new positions. ETH and SOL already held - consider adding if conviction remains. IWM is best stock opportunity. Limit stock exposure due to pre-market weakness in SPY/QQQ.",
+  "watcher_alive": true,
+  "started_at": "2026-03-27T03:40:26.732403+00:00",
+  "last_updated": "2026-03-27T03:40:29.127665+00:00"
+}

@@ -1,0 +1,7 @@
+{
+  "status": "error",
+  "error": "web_search quota exhausted (429 RESOURCE_EXHAUSTED)",
+  "timestamp": "2026-03-14T09:25:00Z",
+  "message": "Price data with 24h changes unavailable. Will retry on next cycle.",
+  "positions_cached": ["ARBUSD", "CVX", "DOGEUSD", "DOTUSD", "ETHUSD", "SOLUSD", "SUIUSD", "TONUSD", "USDT", "XRPUSD"]
+}

@@ -1,0 +1,8 @@
+{
+  "timestamp": "2025-03-27T14:00:00Z",
+  "status": "IDLE",
+  "last_action": "Heartbeat check - No stop-losses triggered, no new entries in DEFEND_ONLY mode",
+  "open_positions": 7,
+  "cash_available": 87.44,
+  "next_task": "Monitor NFLX approaching -4% stop loss"
+}

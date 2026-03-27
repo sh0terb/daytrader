@@ -1,0 +1,52 @@
+🏗️ **ACP Task:** `acp-1774234404`
+📋 **Request:** Add ACP task pipeline tracker to Talon Operations view. Backend: read JSON state files from /app/memory/acp-tasks/*.json, add GET /api/dashboard/acp-tasks route returning all task states sorted by updated_at desc. Frontend: create AcpTaskTracker React component showing pipeline stage badges (awaiting_approval, approved, executing, qa_review, qa_passed, completed, failed) with expandable work unit progress, wire as new Pipeline tab in Operations view. Match existing Talon neon/dark theme.
+🌿 **Branch:** `acp-feat-add-acp-task-pipeline-tracker`
+🔧 **Repo:** `/home/sh0ter/talon`
+
+---
+
+## Summary
+This implementation will add a full-stack ACP task pipeline tracker to the Talon Operations view to visualize ongoing automated tasks. It introduces a backend API endpoint that dynamically reads and parses JSON state files from the local filesystem, and a new React frontend component that displays these tasks using neon/dark-themed stage badges and expandable work unit progress indicators under a new "Pipeline" tab.
+
+## Files to Modify
+
+*   `src/views/OperationsView.tsx` (or equivalent Operations page component)
+    *   **Change:** Import the new `AcpTaskTracker` component. Add a new "Pipeline" tab to the existing tab navigation/routing structure and map it to render the tracker.
+*   `src/routes/api.ts` (or equivalent backend routing file)
+    *   **Change:** Register the new `GET /api/dashboard/acp-tasks` route and wire it to the corresponding controller/handler.
+*   `tailwind.config.js` / `src/styles/theme.ts` (depending on the styling solution)
+    *   **Change:** Register specific neon/dark theme color variables for the new pipeline stages (`awaiting_approval`, `approved`, `executing`, `qa_review`, `qa_passed`, `completed`, `failed`) to ensure consistent styling.
+
+## New Files
+
+*   `src/controllers/acpTaskController.ts` (or `src/api/dashboard/acp-tasks/route.ts` if using Next.js App Router)
+    *   **Purpose:** Backend handler logic to securely read all files matching `/app/memory/acp-tasks/*.json` using the Node `fs` module, parse their contents, filter out invalid data, sort the array by `updated_at` descending, and return the JSON payload.
+*   `src/components/operations/AcpTaskTracker.tsx`
+    *   **Purpose:** The primary React component. It will fetch data from the new API endpoint and render the list of tasks. Includes the logic for expanding individual rows to show nested work unit progress.
+*   `src/components/operations/PipelineBadge.tsx`
+    *   **Purpose:** A reusable UI component for rendering the pipeline stage badges with the appropriate Talon neon/dark styling based on the status prop.
+*   `src/types/acpTask.ts`
+    *   **Purpose:** TypeScript interfaces defining the shape of the ACP task JSON state (e.g., `id`, `status`, `updated_at`, `work_units`) to ensure type safety across frontend and backend.
+
+## Dependencies
+
+*   **Standard Node.js Modules:** `fs/promises` and `path` for asynchronous file system operations (no new installation required).
+*   **Existing UI Libraries:** Assuming the project already uses a styling solution (like Tailwind CSS or styled-components) and an icon library (like `lucide-react` or `framer-motion`), no new external dependencies are strictly necessary. 
+
+## Risk Assessment
+
+**Level:** Medium
+**Rationale:** While the frontend integration is low-risk, the backend reads directly from the filesystem (`/app/memory/acp-tasks/*.json`). If this directory accumulates a massive number of files, reading and parsing them synchronously or on every request could lead to memory bloat and API latency. Additionally, concurrent writes to these JSON files by other processes could result in partial reads or JSON parsing errors if file locks are not handled or if the reads happen during a write operation.
+
+## Suggested Test Cases
+
+1.  **Backend Data Processing:** Create mock JSON files in a test directory (some valid, some with missing `updated_at` fields). Verify `GET /api/dashboard/acp-tasks` successfully parses them and returns them in the correct descending chronological order.
+2.  **Backend Fault Tolerance:** Introduce a malformed/corrupted JSON file into the target directory. Verify the API endpoint catches the `SyntaxError`, logs it, safely ignores the corrupted file, and returns the remaining valid tasks without returning a 500 error.
+3.  **Frontend State Mapping:** Mock the API response with all possible pipeline stages. Verify the `PipelineBadge` component applies the correct neon color classes for each state (e.g., red for `failed`, neon green for `completed`, pulsing amber for `executing`).
+4.  **Frontend Interactions:** Click on a rendered task item in the `AcpTaskTracker`. Verify the row expands smoothly to reveal the nested work units and their individual progress bars/states.
+5.  **Empty State Handling:** Clear the target directory. Verify the API returns an empty array and the frontend gracefully displays a matching "No active pipeline tasks" neon-styled empty state.
+
+---
+✅ Reply `!approve acp-1774234404` to execute  |  ❌ Reply `!reject acp-1774234404` to cancel
+
+✅ Task `acp-1774234404` approved. Starting execution...

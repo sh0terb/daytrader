@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-03-12T09:42:01Z",
+  "status": "NO_OP",
+  "message": "No urgent triggers. BTCUSD BUY signal skipped (confidence 55% < 60% threshold). Circuit breaker GREEN, crypto market OPEN.",
+  "action_taken": null,
+  "account_summary": {
+    "equity": 98.64,
+    "cash": 59.08,
+    "buying_power": 59.08,
+    "daily_pnl_pct": -1.00
+  },
+  "positions": 5,
+  "circuit_breaker": "GREEN",
+  "pending_signals": {
+    "crypto": 1,
+    "stock": 0
+  },
+  "signal_details": [
+    {
+      "symbol": "BTCUSD",
+      "action": "BUY",
+      "confidence": 55,
+      "status": "SKIPPED",
+      "reason": "Confidence below 60% threshold"
+    }
+  ],
+  "triggers_status": {
+    "active": 4,
+    "triggered": 0,
+    "expired": 0
+  }
+}

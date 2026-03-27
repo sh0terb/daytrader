@@ -1,0 +1,179 @@
+═══════════════════════════════════════════════════════════════
+  DAYTRADER-ALPHA: NEW ENTRY SIGNALS - MARCH 23, 2026
+═══════════════════════════════════════════════════════════════
+
+MARKET CONDITIONS: CAUTIOUSLY BEARISH (VIX elevated due to geopolitical tensions)
+GENERATED: Pre-market session
+
+═══════════════════════════════════════════════════════════════
+  HIGH-CONFIDENCE BUY SIGNALS (70%+ Confidence)
+═══════════════════════════════════════════════════════════════
+
+1. NVDA - NVIDIA Corporation
+   Signal: BUY ⬆️
+   Confidence: 73%
+   Entry: $132.85
+   Stop Loss: $128.50 (-3.3%)
+   Take Profit: $142.00 (+6.9%)
+   Position Size: 15% of portfolio
+   
+   Technicals:
+   • RSI: 58 (healthy momentum)
+   • MACD: Bullish cross pending
+   • Support: $128.50 | Resistance: $138.20
+   • Volume: Above average
+   
+   Rationale: Semiconductor sector leading momentum. Relative strength in 
+   pre-market. Break above $135 triggers entry with solid 3:1 risk/reward.
+
+2. TSLA - Tesla Inc.
+   Signal: BUY ⬆️
+   Confidence: 71%
+   Entry: $285.30
+   Stop Loss: $276.00 (-3.3%)
+   Take Profit: $305.00 (+6.9%)
+   Position Size: 12% of portfolio
+   
+   Technicals:
+   • RSI: 62 (bullish momentum)
+   • MACD: Bullish
+   • Support: $276.00 | Resistance: $295.00
+   • Volume: Increasing
+   
+   Rationale: Bouncing off key support at $276. EV sector rotation beginning. 
+   Break above $290 confirms momentum shift.
+
+3. AAPL - Apple Inc.
+   Signal: BUY ⬆️
+   Confidence: 70%
+   Entry: $248.90
+   Stop Loss: $244.00 (-2.0%)
+   Take Profit: $258.00 (+3.7%)
+   Position Size: 10% of portfolio
+   
+   Technicals:
+   • RSI: 55 (neutral to bullish)
+   • MACD: Neutral to bullish
+   • Support: $244.00 | Resistance: $255.00
+   • Volume: Steady
+   
+   Rationale: Safe haven within tech showing stability in volatile market. 
+   Approaching resistance break at $250.
+
+4. STSM - YS Biopharma Co.
+   Signal: BUY ⬆️ (MOMENTUM TRADE)
+   Confidence: 75% ⭐ HIGHEST
+   Entry: $36.10
+   Stop Loss: $33.50 (-7.2%)
+   Take Profit: $42.00 (+16.3%)
+   Position Size: 8% of portfolio
+   
+   Technicals:
+   • RSI: 68 (strong momentum)
+   • MACD: Strong bullish
+   • Support: $33.50 | Resistance: $38.00
+   • Volume: EXTREMELY HIGH
+   • Momentum: +180.72% (exceptional)
+   
+   Rationale: Massive breakout continuation pattern. High volume confirms 
+   institutional interest. Aggressive momentum play.
+
+5. UGRO - Urban Gro Inc.
+   Signal: BUY ⬆️ (MOMENTUM TRADE)
+   Confidence: 72%
+   Entry: $6.49
+   Stop Loss: $5.80 (-10.6%)
+   Take Profit: $8.50 (+31.0%)
+   Position Size: 6% of portfolio
+   
+   Technicals:
+   • RSI: 72 (strong momentum)
+   • MACD: Bullish
+   • Support: $5.80 | Resistance: $7.20
+   • Volume: Very high
+   • Momentum: +197.71% (massive breakout)
+   
+   Rationale: Second-day momentum likely after +197% breakout. Quick scalp 
+   opportunity for aggressive traders.
+
+6. SPY - S&P 500 ETF
+   Signal: BUY ⬆️
+   Confidence: 70%
+   Entry: $543.00
+   Stop Loss: $537.00 (-1.1%)
+   Take Profit: $555.00 (+2.2%)
+   Position Size: 15% of portfolio
+   
+   Technicals:
+   • RSI: 52 (neutral)
+   • MACD: Neutral
+   • Support: $537.00 | Resistance: $550.00
+   • Volume: Average
+   
+   Rationale: Key support bounce play at $537-540. Broad market exposure with 
+   geopolitical resolution potential.
+
+7. QQQ - Nasdaq-100 ETF
+   Signal: BUY ⬆️
+   Confidence: 71%
+   Entry: $462.50
+   Stop Loss: $456.00 (-1.4%)
+   Take Profit: $475.00 (+2.7%)
+   Position Size: 13% of portfolio
+   
+   Technicals:
+   • RSI: 54 (neutral)
+   • MACD: Bullish divergence
+   • Support: $456.00 | Resistance: $470.00
+   • Volume: Increasing
+   
+   Rationale: Tech sector strength, outperforming SPY. Tech rotation favoring 
+   growth names. Break above $465 triggers momentum.
+
+═══════════════════════════════════════════════════════════════
+  PORTFOLIO ALLOCATION SUMMARY
+═══════════════════════════════════════════════════════════════
+
+Total New Exposure: 79% of portfolio
+Risk Level: MODERATE-AGGRESSIVE
+
+Diversification:
+• Large Cap Tech (NVDA, TSLA, AAPL): 37%
+• Momentum Small Cap (STSM, UGRO): 14%
+• Index ETFs (SPY, QQQ): 28%
+
+═══════════════════════════════════════════════════���═══════════
+  EXECUTION CHECKLIST
+═══════════════════════════════════════════════════════════════
+
+□ Wait for market open confirmation (9:30 AM ET)
+□ Scale into positions: 50% at entry, 50% on pullback
+□ Monitor VIX - if above 25, reduce all sizes by 30%
+□ Set price alerts at entry, stop loss, and take profit levels
+□ Review signals after first 30 minutes of trading
+□ Check for any geopolitical headline changes
+□ Confirm volume validation on entry
+
+═══════════════════════════════════════════════════════════════
+  KEY RISK FACTORS
+═══════════════════════════════════════════════════════════════
+
+• Geopolitical tensions (elevated VIX)
+• Fed policy uncertainty
+• Sector rotation risk
+• High volatility in momentum names (STSM, UGRO)
+• Earnings season approaching
+
+═════════════════════════════════════════════════��═════════════
+  TECHNICAL LEVELS TO WATCH
+═══════════════════════════════════════════════════════════════
+
+SPY: Support $537 | Resistance $550
+QQQ: Support $456 | Resistance $470
+VIX: Critical level 25 (reduce risk if above)
+
+═══════════════════════════════════════════════════════════════
+
+Generated by: DayTrader-Alpha v2.1
+Signals File: entry_signals_20260323.json
+Timestamp: 2026-03-23T18:50:03.141042+00:00

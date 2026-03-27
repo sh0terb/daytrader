@@ -1,0 +1,133 @@
+# Quantitative Trading Signals - March 16, 2026
+## FOMC Week Strategy: Cautious Bullishness with Volatility Management
+
+### Market Context
+- **FOMC Meeting**: 2-day meeting begins tomorrow, volatility expected
+- **Current Bias**: Cautiously bullish with reduced position sizes
+- **Key Theme**: Tech leadership (NVDA, AI names) continues, bonds under pressure
+- **Risk Management**: Reduce position sizes by 25% due to FOMC uncertainty
+
+---
+
+## High Conviction Signals (Confidence 8-9)
+
+### 1. NVDA - LONG (Confidence: 9/10) ⭐ TOP PICK
+- **Entry**: $126.85 | **Stop**: $124.50 | **Target**: $131.50
+- **Risk/Reward**: 1:1.8
+- **Rationale**: AI leader exceptional strength, leading tech rally, tight risk management
+- **Position Size**: Up to 15% of portfolio (reduce to 11% for FOMC)
+
+### 2. SPY - LONG (Confidence: 8/10)
+- **Entry**: $564.50 | **Stop**: $561.20 | **Target**: $569.80
+- **Risk/Reward**: 1:1.6
+- **Rationale**: Bullish momentum continues, holding above 564.10 pivot, FOMC premium building
+- **Position Size**: 10-12% (reduce to 8-9% for FOMC)
+
+### 3. TLT - SHORT (Confidence: 8/10)
+- **Entry**: $86.60 | **Stop**: $87.40 | **Target**: $85.20
+- **Risk/Reward**: 1:1.8
+- **Rationale**: Bonds under pressure, hawkish FOMC expectations, failed rally at resistance
+- **Position Size**: 8-10% (reduce to 6-7.5% for FOMC)
+
+---
+
+## Moderate Conviction Signals (Confidence 6-7)
+
+### 4. QQQ - LONG (Confidence: 7/10)
+- **Entry**: $505.80 | **Stop**: $502.50 | **Target**: $511.20
+- **Tech exposure with NVDA leadership**
+
+### 5. IWM - LONG (Confidence: 7/10)
+- **Entry**: $233.90 | **Stop**: $231.80 | **Target**: $237.50
+- **Small-cap strength vs large caps**
+
+### 6. AAPL - LONG (Confidence: 7/10)
+- **Entry**: $236.50 | **Stop**: $234.20 | **Target**: $240.00
+- **Mega cap defensive characteristics for FOMC week**
+
+### 7. MSFT - LONG (Confidence: 7/10)
+- **Entry**: $455.20 | **Stop**: $452.00 | **Target**: $461.50
+- **Cloud/AI exposure, consistent performer**
+
+### 8. AMD - LONG (Confidence: 7/10)
+- **Entry**: $128.20 | **Stop**: $125.50 | **Target**: $133.80
+- **Semiconductor momentum, NVDA sympathy play**
+
+---
+
+## Lower Conviction / Speculative (Confidence 5)
+
+### 9-10. Crypto Exposure (Confidence: 5/10)
+- **BITO LONG**: $28.75 entry, targeting $31.50
+- **BITI SHORT**: $18.60 entry, targeting $16.80 (inverse BTC play)
+- **Rationale**: Crypto volatility expected, risk-on sentiment, but unpredictable
+- **Position Size**: Maximum 5% each, consider skipping if risk-averse
+
+### 11. UUP (Dollar) SHORT (Confidence: 5/10)
+- **Entry**: $28.90 | **Stop**: $29.30 | **Target**: $28.20
+- **Dovish FOMC hedge, inverse GLD correlation**
+
+---
+
+## Portfolio Construction Recommendations
+
+### For Current Portfolio (83% cash, crypto-heavy):
+1. **Add equity exposure** - Target 40-50% invested by EOD
+2. **Prioritize**: NVDA, SPY, TLT short (highest conviction)
+3. **Add tech**: QQQ, AAPL, MSFT for sector balance
+4. **Consider**: IWM for small-cap diversification
+5. **Skip for now**: Crypto signals (already have BTC/ETH/SOL exposure)
+6. **Hedge**: GLD long or UUP short for FOMC protection
+
+### Position Sizing Framework:
+- **High Conviction (8-9)**: 8-12% normal, 6-9% FOMC-adjusted
+- **Moderate Conviction (6-7)**: 5-8% normal, 4-6% FOMC-adjusted  
+- **Low Conviction (5)**: 2-5% normal, 1.5-3.5% FOMC-adjusted
+
+### Risk Management:
+- **Max Portfolio Risk**: 2% daily
+- **FOMC Caution**: Reduce all sizes by 25%
+- **Stop Discipline**: Honor all stops, no exceptions during FOMC week
+- **Profit Taking**: Consider taking partial profits at 50% of target during FOMC week
+
+---
+
+## Execution Notes
+
+### Pre-market Checklist:
+- [ ] Check futures (ES, NQ) for gap risk
+- [ ] Verify VIX levels (concern if >16)
+- [ ] Confirm no overnight news changing thesis
+- [ ] Set alerts at entry, stop, and target levels
+
+### During Market:
+- [ ] Scale into positions over first 30 minutes (avoid opening orders)
+- [ ] Monitor NVDA as tech sector leader
+- [ ] Watch TLT for bond market signals
+- [ ] Track SPY 564.10 pivot level - exit if broken decisively
+
+### FOMC Specific:
+- **Tuesday**: Reduce risk by 50% before 2pm ET
+- **Wednesday**: FOMC decision - consider flat or minimal exposure
+- **Thursday**: Re-assess based on Powell's comments and market reaction
+
+---
+
+## Expected Outcomes
+
+**Base Case (50% probability)**: Markets grind higher into FOMC, tech leads. Most long signals hit targets or partial targets.
+
+**Bull Case (25% probability)**: Strong rally on dovish expectations. NVDA leads to new highs. All signals profitable.
+
+**Bear Case (25% probability)**: FOMC hawkish surprise or pre-positioning selloff. Stops hit on longs, TLT short profits.
+
+---
+
+## Signal Updates
+Signals valid for today (March 16, 2026) only. Refresh tomorrow based on:
+- FOMC positioning changes
+- Technical level adjustments
+- Momentum shifts
+- New market information
+
+*Generated by Quantitative Signal Engine | FOMC Week Protocol Active*

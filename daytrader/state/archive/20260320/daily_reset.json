@@ -1,0 +1,12 @@
+{
+  "date": "2025-03-18",
+  "reset_time": "2025-03-18T09:30:00-05:00",
+  "market_session": "regular",
+  "daily_high_water_mark": 0,
+  "starting_equity": 83.90,
+  "trades_today": 0,
+  "signals_generated": true,
+  "discord_posted": true,
+  "next_reset": "2025-03-19T09:30:00-05:00",
+  "notes": "Daily reset completed. Stock signals generated and posted to #stock-signals. No open positions to carry over."
+}

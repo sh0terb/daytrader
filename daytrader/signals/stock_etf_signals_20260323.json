@@ -1,0 +1,190 @@
+{
+  "timestamp": "2026-03-23T09:00:00Z",
+  "session": "morning",
+  "signal_type": "stock_etf_signals",
+  "market_regime": "mixed_volatility",
+  "signals": [
+    {
+      "symbol": "SPY",
+      "signal": "LONG",
+      "confidence": 75,
+      "entry_price": 425.50,
+      "stop_loss": 423.00,
+      "take_profit": 430.00,
+      "position_size": "25% of buying power",
+      "timeframe": "15m",
+      "technicals": {
+        "momentum": "Bullish reversal forming",
+        "rsi": 52,
+        "macd": "Bullish crossover imminent",
+        "support": 425.00,
+        "resistance": 435.00,
+        "key_level": 420.00,
+        "volume": "Above average"
+      },
+      "rationale": "Bouncing off support at $425. MACD showing bullish divergence. Volume increasing on green candles. Break above $426.50 confirms momentum."
+    },
+    {
+      "symbol": "QQQ",
+      "signal": "LONG",
+      "confidence": 72,
+      "entry_price": 348.00,
+      "stop_loss": 345.50,
+      "take_profit": 354.00,
+      "position_size": "25% of buying power",
+      "timeframe": "15m",
+      "technicals": {
+        "momentum": "Consolidation breakout",
+        "rsi": 54,
+        "macd": "Flat, awaiting signal",
+        "support": 345.00,
+        "resistance": 358.00,
+        "key_level": 340.00,
+        "volume": "Moderate"
+      },
+      "rationale": "Holding above key support at $345. Tech sector showing relative strength. Break above $350 triggers momentum move to $354+."
+    },
+    {
+      "symbol": "IWM",
+      "signal": "LONG",
+      "confidence": 70,
+      "entry_price": 198.50,
+      "stop_loss": 196.00,
+      "take_profit": 204.00,
+      "position_size": "20% of buying power",
+      "timeframe": "1h",
+      "technicals": {
+        "momentum": "Small cap rotation beginning",
+        "rsi": 48,
+        "macd": "Turning bullish",
+        "support": 195.00,
+        "resistance": 205.00,
+        "volume": "Increasing"
+      },
+      "rationale": "Russell 2000 showing early signs of rotation. Leading indicators positive. Break above $200 psychological level targets $204+."
+    },
+    {
+      "symbol": "MSFT",
+      "signal": "SHORT",
+      "confidence": 78,
+      "entry_price": 402.00,
+      "stop_loss": 408.00,
+      "take_profit": 392.00,
+      "position_size": "15% of buying power",
+      "timeframe": "15m",
+      "technicals": {
+        "momentum": "Strong bearish",
+        "rsi": 38,
+        "macd": "Bearish crossover confirmed",
+        "support": 395.00,
+        "resistance": 410.00,
+        "volume": "High on selling"
+      },
+      "rationale": "Current position down -3.92%. Momentum strongly bearish. Breaking below $400 psychological level. High volume selling pressure continues."
+    },
+    {
+      "symbol": "NFLX",
+      "signal": "SHORT",
+      "confidence": 71,
+      "entry_price": 682.00,
+      "stop_loss": 690.00,
+      "take_profit": 665.00,
+      "position_size": "15% of buying power",
+      "timeframe": "15m",
+      "technicals": {
+        "momentum": "Bearish continuation",
+        "rsi": 42,
+        "macd": "Bearish momentum",
+        "support": 670.00,
+        "resistance": 695.00,
+        "volume": "Above average"
+      },
+      "rationale": "Current position down -1.24%. Breaking below support trendline. Streaming sector facing headwinds. Targeting $665 support."
+    },
+    {
+      "symbol": "BITI",
+      "signal": "LONG",
+      "confidence": 80,
+      "entry_price": 12.85,
+      "stop_loss": 12.30,
+      "take_profit": 14.50,
+      "position_size": "30% of buying power",
+      "timeframe": "1h",
+      "technicals": {
+        "momentum": "Strong bullish on crypto weakness",
+        "rsi": 58,
+        "macd": "Bullish crossover",
+        "support": 12.50,
+        "resistance": 13.80,
+        "volume": "Surging"
+      },
+      "rationale": "Inverse Bitcoin ETF. Crypto market showing weakness in briefing. Perfect hedge for existing crypto longs. Break above $13 triggers squeeze."
+    },
+    {
+      "symbol": "TSLA",
+      "signal": "LONG",
+      "confidence": 73,
+      "entry_price": 178.50,
+      "stop_loss": 175.00,
+      "take_profit": 186.00,
+      "position_size": "20% of buying power",
+      "timeframe": "15m",
+      "technicals": {
+        "momentum": "Bullish reversal pattern",
+        "rsi": 51,
+        "macd": "Bullish divergence forming",
+        "support": 175.00,
+        "resistance": 185.00,
+        "volume": "Building"
+      },
+      "rationale": "Bouncing off $175 support. EV sector rotation beginning. Relative strength vs market. Break above $180 confirms move to $186."
+    },
+    {
+      "symbol": "VIXY",
+      "signal": "LONG",
+      "confidence": 76,
+      "entry_price": 47.20,
+      "stop_loss": 45.50,
+      "take_profit": 52.00,
+      "position_size": "25% of buying power",
+      "timeframe": "1h",
+      "technicals": {
+        "momentum": "Volatility expansion beginning",
+        "rsi": 55,
+        "macd": "Bullish momentum",
+        "support": 46.00,
+        "resistance": 50.00,
+        "volume": "Rising"
+      },
+      "rationale": "Volatility ETF. Market showing mixed signals. Crypto volatility spilling over. VIX basing for move higher. Hedge for portfolio."
+    }
+  ],
+  "portfolio_allocation": {
+    "total_buying_power": 64.31,
+    "recommended_allocation": {
+      "long_positions": 70,
+      "short_positions": 30,
+      "hedge_positions": 25
+    }
+  },
+  "risk_management": {
+    "max_position_size": "30% of buying power",
+    "max_portfolio_risk": "2% of equity",
+    "circuit_breaker_status": "GREEN",
+    "correlation_warning": "MSFT and NFLX both tech - consider reducing overlap"
+  },
+  "market_context": {
+    "spY_levels": {
+      "resistance": 435,
+      "support": 425,
+      "key_level": 420
+    },
+    "qqq_levels": {
+      "resistance": 358,
+      "support": 345,
+      "key_level": 340
+    },
+    "crypto_volatility": "High - hedge recommended",
+    "sector_rotation": "Small caps and EV showing early strength"
+  }
+}

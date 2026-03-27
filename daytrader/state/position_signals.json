@@ -1,0 +1,204 @@
+{
+  "timestamp": "2026-03-26T15:55:02.298296+00:00",
+  "signals": [
+    {
+      "signal_id": "SIG-MSFT260327C00432500-SL-20260326115502",
+      "instrument": "MSFT260327C00432500",
+      "direction": "EXIT_STOP_LOSS",
+      "confidence": 95,
+      "status": "EXECUTE_NOW",
+      "reason": "Stop loss hit: -100.0% loss",
+      "position": {
+        "symbol": "MSFT260327C00432500",
+        "qty": 4.0,
+        "avg_price": 0.01,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": -4.0,
+        "unrealized_pnl_pct": -100.0,
+        "cost_basis": 4.0
+      }
+    },
+    {
+      "signal_id": "SIG-SPY260327C00679000-SL-20260326115502",
+      "instrument": "SPY260327C00679000",
+      "direction": "EXIT_STOP_LOSS",
+      "confidence": 95,
+      "status": "EXECUTE_NOW",
+      "reason": "Stop loss hit: -50.0% loss",
+      "position": {
+        "symbol": "SPY260327C00679000",
+        "qty": 1.0,
+        "avg_price": 0.02,
+        "current_price": 0.01,
+        "market_value": 1.0,
+        "unrealized_pnl": -1.0,
+        "unrealized_pnl_pct": -50.0,
+        "cost_basis": 2.0
+      }
+    }
+  ],
+  "tp_targets": {},
+  "positions": {
+    "BTCUSD": {
+      "status": "FLAT",
+      "action": "HOLD",
+      "pnl_pct": 0.12,
+      "stop_distance": null,
+      "position": {
+        "symbol": "BTCUSD",
+        "qty": 0.000722884,
+        "avg_price": 68990.777,
+        "current_price": 69073.4,
+        "market_value": 49.932056,
+        "unrealized_pnl": 0.059727,
+        "unrealized_pnl_pct": 0.12,
+        "cost_basis": 49.872329
+      }
+    },
+    "ETHUSD": {
+      "status": "FLAT",
+      "action": "HOLD",
+      "pnl_pct": 0.28500000000000003,
+      "stop_distance": null,
+      "position": {
+        "symbol": "ETHUSD",
+        "qty": 0.024110571,
+        "avg_price": 2066.214664939,
+        "current_price": 2072.1,
+        "market_value": 49.959514,
+        "unrealized_pnl": 0.141899,
+        "unrealized_pnl_pct": 0.28500000000000003,
+        "cost_basis": 49.817615
+      }
+    },
+    "LTCUSD": {
+      "status": "SMALL_LOSS",
+      "action": "MONITOR",
+      "pnl_pct": -2.091,
+      "stop_distance": null,
+      "position": {
+        "symbol": "LTCUSD",
+        "qty": 2.1707595,
+        "avg_price": 55.949736991,
+        "current_price": 54.78,
+        "market_value": 118.914205,
+        "unrealized_pnl": -2.539218,
+        "unrealized_pnl_pct": -2.091,
+        "cost_basis": 121.453423
+      }
+    },
+    "MSFT260327C00432500": {
+      "status": "STOP_LOSS",
+      "action": "EXIT_NOW",
+      "pnl_pct": -100.0,
+      "stop_distance": null,
+      "position": {
+        "symbol": "MSFT260327C00432500",
+        "qty": 4.0,
+        "avg_price": 0.01,
+        "current_price": 0.0,
+        "market_value": 0.0,
+        "unrealized_pnl": -4.0,
+        "unrealized_pnl_pct": -100.0,
+        "cost_basis": 4.0
+      }
+    },
+    "NFLX": {
+      "status": "SMALL_LOSS",
+      "action": "MONITOR",
+      "pnl_pct": -2.3120000000000003,
+      "stop_distance": null,
+      "position": {
+        "symbol": "NFLX",
+        "qty": 0.062644,
+        "avg_price": 95.068,
+        "current_price": 92.87,
+        "market_value": 5.817748,
+        "unrealized_pnl": -0.137692,
+        "unrealized_pnl_pct": -2.3120000000000003,
+        "cost_basis": 5.95544
+      }
+    },
+    "QQQ": {
+      "status": "SMALL_LOSS",
+      "action": "MONITOR",
+      "pnl_pct": -1.282,
+      "stop_distance": null,
+      "position": {
+        "symbol": "QQQ",
+        "qty": 0.288355,
+        "avg_price": 589.046718,
+        "current_price": 581.495,
+        "market_value": 167.676991,
+        "unrealized_pnl": -2.177575,
+        "unrealized_pnl_pct": -1.282,
+        "cost_basis": 169.854566
+      }
+    },
+    "SOLUSD": {
+      "status": "SMALL_LOSS",
+      "action": "MONITOR",
+      "pnl_pct": -1.78,
+      "stop_distance": null,
+      "position": {
+        "symbol": "SOLUSD",
+        "qty": 2.047345118,
+        "avg_price": 89.329933743,
+        "current_price": 87.74,
+        "market_value": 179.634061,
+        "unrealized_pnl": -3.255143,
+        "unrealized_pnl_pct": -1.78,
+        "cost_basis": 182.889204
+      }
+    },
+    "SPY": {
+      "status": "SMALL_LOSS",
+      "action": "MONITOR",
+      "pnl_pct": -0.728,
+      "stop_distance": null,
+      "position": {
+        "symbol": "SPY",
+        "qty": 0.258666,
+        "avg_price": 656.651608,
+        "current_price": 651.87,
+        "market_value": 168.616605,
+        "unrealized_pnl": -1.23684,
+        "unrealized_pnl_pct": -0.728,
+        "cost_basis": 169.853445
+      }
+    },
+    "SPY260327C00679000": {
+      "status": "STOP_LOSS",
+      "action": "EXIT_NOW",
+      "pnl_pct": -50.0,
+      "stop_distance": null,
+      "position": {
+        "symbol": "SPY260327C00679000",
+        "qty": 1.0,
+        "avg_price": 0.02,
+        "current_price": 0.01,
+        "market_value": 1.0,
+        "unrealized_pnl": -1.0,
+        "unrealized_pnl_pct": -50.0,
+        "cost_basis": 2.0
+      }
+    },
+    "XRPUSD": {
+      "status": "FLAT",
+      "action": "HOLD",
+      "pnl_pct": 0.22100000000000003,
+      "stop_distance": null,
+      "position": {
+        "symbol": "XRPUSD",
+        "qty": 36.6096465,
+        "avg_price": 1.36,
+        "current_price": 1.363,
+        "market_value": 49.898948,
+        "unrealized_pnl": 0.109829,
+        "unrealized_pnl_pct": 0.22100000000000003,
+        "cost_basis": 49.789119
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "timestamp": "2025-01-11T15:15:00Z",
+  "sell_signals": [
+    {
+      "symbol": "PLTR",
+      "action": "SELL",
+      "quantity": 120,
+      "reason": "Weak momentum + Stop loss: -1.56% P&L",
+      "current_price": 35.88,
+      "pl_percent": -1.56,
+      "momentum": "weak",
+      "priority": "high"
+    },
+    {
+      "symbol": "NIO",
+      "action": "SELL",
+      "quantity": 150,
+      "reason": "Weak momentum + Significant loss: -6.73% P&L",
+      "current_price": 4.85,
+      "pl_percent": -6.73,
+      "momentum": "weak",
+      "priority": "high"
+    },
+    {
+      "symbol": "JD",
+      "action": "SELL",
+      "quantity": 100,
+      "reason": "Weak momentum + Small loss: -0.78% P&L",
+      "current_price": 41.85,
+      "pl_percent": -0.78,
+      "momentum": "weak",
+      "priority": "medium"
+    },
+    {
+      "symbol": "BABA",
+      "action": "SELL",
+      "quantity": 50,
+      "reason": "Weak momentum despite +6.97% gain - Take profits",
+      "current_price": 88.50,
+      "pl_percent": 6.97,
+      "momentum": "weak",
+      "priority": "medium"
+    }
+  ],
+  "buy_signals": [],
+  "capital_preservation": {
+    "cash": 15270.50,
+    "portfolio_value": 49729.50,
+    "deployed_capital": 34459.00,
+    "deployment_rate": 69.3,
+    "status": "CRITICAL - EXCEEDS 50% LIMIT",
+    "circuit_breaker": "ACTIVE - NO NEW POSITIONS",
+    "max_per_trade": 4972.95
+  },
+  "notes": [
+    "CRITICAL: Portfolio deployment at 69.3% exceeds 50% limit",
+    "Circuit breaker ACTIVE - No new positions allowed",
+    "Priority: Reduce positions to free up capital",
+    "Focus on selling weak momentum positions with losses",
+    "WMT and EWY showing strong performance - keep",
+    "U showing moderate momentum - keep for now"
+  ]
+}

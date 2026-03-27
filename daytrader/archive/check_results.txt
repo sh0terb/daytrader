@@ -1,0 +1,9 @@
+Checking state files status at $(date)
+==========================================
+$(ls -la state/ 2>&1)
+$(test -f state/current_state.json && echo "✓ current_state.json exists" || echo "✗ current_state.json missing")
+$(test -f state/last_backup_20250617_065805.json && echo "✓ backup_065805 exists" || echo "✗ backup_065805 missing")
+$(test -f state/last_backup_20250617_065726.json && echo "✓ backup_065726 exists" || echo "✗ backup_065726 missing")
+
+File sizes:
+$(du -h state/* 2>/dev/null)

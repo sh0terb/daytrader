@@ -1,0 +1,56 @@
+{
+  "agent_id": "executor-agent",
+  "name": "Executor Agent",
+  "description": "Order execution, position management, and risk enforcement. Executes trades in paper trading account.",
+  "version": "1.0.0",
+  "model": "glm-5:cloud",
+  "working_directory": "/home/sh0ter/.openclaw/workspace/daytrader",
+  "system_prompt": "prompts/executor-system.md",
+  "tools": "agents/executor_tools.json",
+  "modules": [
+    "utils/db.py",
+    "utils/alpaca_client.py",
+    "utils/alpaca_orders.py",
+    "utils/circuit_breaker.py",
+    "utils/position_enforcer.py",
+    "utils/discord_trade_notifier.py",
+    "utils/recap_generator.py",
+    "utils/trade_logger.py"
+  ],
+  "schedule": {
+    "trade_execution": {
+      "trigger": "on_signal",
+      "task": "Execute validated signals",
+      "message": "Execute any pending validated signals from the Quant agent"
+    },
+    "position_management": {
+      "interval": 60000,
+      "task": "Manage open positions",
+      "message": "Review open positions, check stop losses, update trailing stops"
+    },
+    "risk_check": {
+      "interval": 300000,
+      "task": "Check circuit breakers",
+      "message": "Check all circuit breakers and risk limits. Report any violations."
+    },
+    "end_of_day_recap": {
+      "cron": "5 16 * * 1-5",
+      "timezone": "America/New_York",
+      "task": "Generate daily recap",
+      "message": "Generate and send end-of-day trading recap to Discord"
+    },
+    "heartbeat": {
+      "interval": 900000,
+      "task": "Send heartbeat",
+      "message": "Report status, position count, and P&L"
+    }
+  },
+  "environment": {
+    "ALPACA_API_KEY": "${ALPACA_API_KEY}",
+    "ALPACA_API_SECRET": "${ALPACA_API_SECRET}",
+    "DISCORD_WEBHOOK_URL": "${DISCORD_WEBHOOK_URL}"
+  },
+  "state_file": "state/executor_state.json",
+  "log_file": "logs/executor.log",
+  "paper_trading": true
+}

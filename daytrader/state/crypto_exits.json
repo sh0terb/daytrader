@@ -1,0 +1,44 @@
+[
+  {
+    "signal_id": "exit_arbusd_trim_001",
+    "type": "EXIT",
+    "symbol": "ARBUSD",
+    "direction": "SELL",
+    "quantity": 354.34,
+    "percentage": 30,
+    "reason": "Position size 13.1% exceeds 10% portfolio limit. Trimming to rebalance risk.",
+    "confidence": 85,
+    "timestamp": "2026-03-28T00:00:00Z",
+    "status": "PENDING",
+    "order_type": "MARKET",
+    "portfolio_limit_check": "PASS"
+  },
+  {
+    "signal_id": "exit_dotusd_trim_002",
+    "type": "EXIT",
+    "symbol": "DOTUSD",
+    "direction": "SELL",
+    "quantity": 2.34,
+    "percentage": 10,
+    "reason": "Minor trim to free up capital for better opportunities. Positive 1h momentum but negative 15m.",
+    "confidence": 60,
+    "timestamp": "2026-03-28T00:00:00Z",
+    "status": "PENDING",
+    "order_type": "MARKET",
+    "portfolio_limit_check": "PASS"
+  },
+  {
+    "signal_id": "exit_ltcusd_trim_003",
+    "type": "EXIT",
+    "symbol": "LTCUSD",
+    "direction": "SELL",
+    "quantity": 0.19,
+    "percentage": 15,
+    "reason": "Trimming to reduce concentration and realize some profits. Negative 15m momentum.",
+    "confidence": 65,
+    "timestamp": "2026-03-28T00:00:00Z",
+    "status": "PENDING",
+    "order_type": "MARKET",
+    "portfolio_limit_check": "PASS"
+  }
+]

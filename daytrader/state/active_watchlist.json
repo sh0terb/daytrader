@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-03-27T19:20:02.638648+00:00",
+  "market_open": false,
+  "crypto": {
+    "symbols": [
+      "BTC/USD",
+      "ETH/USD",
+      "SOL/USD",
+      "DOT/USD",
+      "ARB/USD",
+      "DOGE/USD"
+    ],
+    "count": 6,
+    "movers": {
+      "gainers": [],
+      "losers": []
+    }
+  },
+  "stocks": {
+    "symbols": [
+      "SPY",
+      "QQQ",
+      "NVDA",
+      "TSLA",
+      "AAPL"
+    ],
+    "count": 5,
+    "movers": {
+      "gainers": [],
+      "losers": []
+    }
+  }
+}

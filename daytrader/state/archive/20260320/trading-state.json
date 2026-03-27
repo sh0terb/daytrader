@@ -1,0 +1,7 @@
+{
+  "balance": { "usd": 0, "btc": 0 },
+  "lastTrade": null,
+  "lastTradeTime": null,
+  "openPosition": null,
+  "trades": []
+}

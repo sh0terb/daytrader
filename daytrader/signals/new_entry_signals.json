@@ -1,0 +1,98 @@
+{
+  "timestamp": "2026-03-27T09:00:00Z",
+  "market_mode": "DEFEND_ONLY",
+  "portfolio_state": {
+    "cash_available": 83.90,
+    "cash_percentage": 83,
+    "current_positions": ["BTC", "ETH", "SOL"],
+    "stock_allocation": 0
+  },
+  "entry_signals": [
+    {
+      "symbol": "QQQ",
+      "type": "ETF",
+      "direction": "LONG",
+      "signal_strength": "MODERATE",
+      "entry_price": 450.00,
+      "current_premarket": 452.50,
+      "premarket_change": -0.57,
+      "strategy": "BUY_ON_WEAKNESS",
+      "rationale": "Tech ETF pulling back to key support level at $450. Pre-market weakness despite positive geopolitical news (Trump extending Iran strike pause) creates potential entry. Cautious bullish bias on tech per morning briefing.",
+      "position_size": "SMALL",
+      "max_position_dollar": 40.00,
+      "stop_loss": 445.00,
+      "take_profit": 465.00,
+      "risk_reward_ratio": "1:3",
+      "timeframe": "intraday_to_2days",
+      "defend_mode_constraints": {
+        "max_position_size": 40.00,
+        "tight_stop_required": true,
+        "profit_target_max": 3.5
+      }
+    },
+    {
+      "symbol": "SPY",
+      "type": "ETF",
+      "direction": "LONG",
+      "signal_strength": "WEAK",
+      "entry_price": 252.50,
+      "current_premarket": 252.89,
+      "premarket_change": -0.5,
+      "strategy": "BOUNCE_PLAY",
+      "rationale": "S&P 500 testing support at $252.50. Market showing broad weakness but at defined support level. Lower conviction due to overall market caution.",
+      "position_size": "MINIMAL",
+      "max_position_dollar": 25.00,
+      "stop_loss": 250.00,
+      "take_profit": 258.00,
+      "risk_reward_ratio": "1:2",
+      "timeframe": "intraday",
+      "defend_mode_constraints": {
+        "max_position_size": 25.00,
+        "tight_stop_required": true,
+        "profit_target_max": 2.0
+      }
+    },
+    {
+      "symbol": "NFLX",
+      "type": "STOCK",
+      "direction": "SHORT",
+      "signal_strength": "MODERATE",
+      "entry_price": 91.50,
+      "current_premarket": 91.46,
+      "premarket_change": -0.89,
+      "strategy": "MOMENTUM_SHORT",
+      "rationale": "Stock showing weakness below key $92.20 level mentioned in morning briefing as 'at risk'. Pre-market continues decline. Hedge against long tech positions.",
+      "position_size": "SMALL",
+      "max_position_dollar": 30.00,
+      "stop_loss": 93.00,
+      "take_profit": 88.00,
+      "risk_reward_ratio": "1:2.5",
+      "timeframe": "1_to_3_days",
+      "defend_mode_constraints": {
+        "max_position_size": 30.00,
+        "tight_stop_required": true,
+        "profit_target_max": 3.0
+      }
+    }
+  ],
+  "watchlist_updates": {
+    "TSLA": {
+      "status": "WATCH_ONLY",
+      "premarket_price": 369.66,
+      "premarket_change": -0.66,
+      "notes": "Weakness in pre-market but no clear setup. Monitor for bounce at $365 or break below $368 for potential short."
+    },
+    "NVDA": {
+      "status": "WATCH_ONLY",
+      "notes": "No clear pre-market data. Key tech stock to watch. Look for entries above $140 or below $135 for momentum plays."
+    }
+  },
+  "risk_management": {
+    "total_risk_per_day": 2.0,
+    "max_positions_active": 2,
+    "position_sizing_note": "Given DEFEND_ONLY mode and limited cash ($83.90), maximum of 2 positions with total exposure not exceeding $70",
+    "market_conditions": "Pre-market weakness across indices. Trump extended Iran strike pause to April 6, but markets not responding positively. Cautious stance warranted.",
+    "correlation_warning": "QQQ and SPY are highly correlated. Do not take both positions simultaneously. Choose best setup.",
+    "priority_ranking": ["QQQ", "NFLX", "SPY"]
+  }
+}

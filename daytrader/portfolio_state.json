@@ -1,0 +1,102 @@
+{
+  "timestamp": "2026-03-27T03:47:41.404894Z",
+  "cash_balance": -83512.36427408771,
+  "total_portfolio_value": 55078.24265397979,
+  "positions": [
+    {
+      "symbol": "TSLA",
+      "shares": 25,
+      "avg_cost_basis": 242.1,
+      "current_price": 243.64496054702033,
+      "market_value": 6091.124013675509,
+      "unrealized_pl": 38.62401367550845,
+      "unrealized_pl_percent": 0.6381497509377687
+    },
+    {
+      "symbol": "NVDA",
+      "shares": 30,
+      "avg_cost_basis": 465.75,
+      "current_price": 477.13006000901066,
+      "market_value": 14313.90180027032,
+      "unrealized_pl": 341.4018002703199,
+      "unrealized_pl_percent": 2.4433837915213448
+    },
+    {
+      "symbol": "NVDA",
+      "shares": 31,
+      "avg_cost_basis": 477.7776660255887,
+      "current_price": 477.7776660255887,
+      "market_value": 14811.107646793249,
+      "unrealized_pl": 0.0,
+      "unrealized_pl_percent": 0.0
+    },
+    {
+      "symbol": "MSFT",
+      "shares": 39,
+      "avg_cost_basis": 379.1952155583602,
+      "current_price": 377.4885258361135,
+      "market_value": 14722.052507608427,
+      "unrealized_pl": -66.56089916761994,
+      "unrealized_pl_percent": -0.4500820823209981
+    },
+    {
+      "symbol": "NVDA",
+      "shares": 31,
+      "avg_cost_basis": 478.79264200860655,
+      "current_price": 478.79264200860655,
+      "market_value": 14842.571902266804,
+      "unrealized_pl": 0.0,
+      "unrealized_pl_percent": 0.0
+    },
+    {
+      "symbol": "MSFT",
+      "shares": 39,
+      "avg_cost_basis": 378.9113594582602,
+      "current_price": 378.9113594582602,
+      "market_value": 14777.54301887215,
+      "unrealized_pl": 0.0,
+      "unrealized_pl_percent": 0.0
+    },
+    {
+      "symbol": "NVDA",
+      "shares": 31,
+      "avg_cost_basis": 477.260692711562,
+      "current_price": 477.260692711562,
+      "market_value": 14795.081474058423,
+      "unrealized_pl": 0.0,
+      "unrealized_pl_percent": 0.0
+    },
+    {
+      "symbol": "MSFT",
+      "shares": 39,
+      "avg_cost_basis": 377.5420563239706,
+      "current_price": 377.5420563239706,
+      "market_value": 14724.140196634853,
+      "unrealized_pl": 0.0,
+      "unrealized_pl_percent": 0.0
+    },
+    {
+      "symbol": "NVDA",
+      "shares": 31,
+      "avg_cost_basis": 477.13006000901066,
+      "current_price": 477.13006000901066,
+      "market_value": 14791.03186027933,
+      "unrealized_pl": 0.0,
+      "unrealized_pl_percent": 0.0
+    },
+    {
+      "symbol": "MSFT",
+      "shares": 39,
+      "avg_cost_basis": 377.4885258361135,
+      "current_price": 377.4885258361135,
+      "market_value": 14722.052507608427,
+      "unrealized_pl": 0.0,
+      "unrealized_pl_percent": 0.0
+    }
+  ],
+  "day_trades_used": 1,
+  "max_day_trades_allowed": 3,
+  "buying_power": 50000.0,
+  "initial_margin": 12500.0,
+  "maintenance_margin": 10000.0
+}

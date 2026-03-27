@@ -1,0 +1,113 @@
+{
+  "timestamp": "2026-03-17T11:30:00Z",
+  "crypto_catalysts": [
+    {
+      "asset": "BTC",
+      "headline": "Bitcoin Tops $75,000, Ethereum, XRP, Dogecoin Also Surge",
+      "impact": "BULLISH",
+      "confidence": 80,
+      "source": "Benzinga",
+      "symbols": ["BTCUSD", "ETHUSD", "XRPUSD", "DOGEUSD"],
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/03/51287610/bitcoin-tops-75000-ethereum-xrp-dogecoin-also-surge"
+    },
+    {
+      "asset": "ETH",
+      "headline": "Tom Lee Highlights Ethereum Bottom Signal From Trader Known For 'Patience And Discipline'",
+      "impact": "BULLISH",
+      "confidence": 72,
+      "source": "Benzinga",
+      "symbols": ["ETHUSD"],
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/03/51287854/tom-lee-highlights-ethereum-bottom-signal-from-trader-known-for-patience-and-discipline-as-eth-surges-past-key-support"
+    },
+    {
+      "asset": "DOGE",
+      "headline": "Dogecoin Pops 9% In A Week As Trader Spotlights 470 Million DOGE Purchase By Whales",
+      "impact": "BULLISH",
+      "confidence": 68,
+      "source": "Benzinga",
+      "symbols": ["DOGEUSD"],
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/03/51288366/dogecoin-pops-9-in-a-week-as-trader-spotlights-470-million-doge-purchase-by-whales-shiba-themed-memecoin-tweets-not-a-phase"
+    },
+    {
+      "asset": "SHIB",
+      "headline": "Shiba Inu Rallies 5% After A 53 Million SHIB Token Burn",
+      "impact": "BULLISH",
+      "confidence": 65,
+      "source": "Benzinga",
+      "symbols": ["SHIBUSD"],
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/03/51280249/shiba-inu-rallies-5-after-a-53-million-shib-token-burn-what-is-going-on"
+    },
+    {
+      "asset": "BTC",
+      "headline": "Has AI Killed Bitcoin? Debate Erupts As Data Centers Outbid Miners For Power",
+      "impact": "NEUTRAL",
+      "confidence": 50,
+      "source": "Benzinga",
+      "symbols": ["BTCUSD", "MARA"],
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/03/51288984/has-ai-killed-bitcoin-debate-erupts-as-crypto-influencer-says-data-centers-outbid-miners-for-power"
+    }
+  ],
+  "stock_catalysts": [
+    {
+      "asset": "NVDA",
+      "headline": "Intel Launches Faster Chips For Laptops And Gamers Will Love It",
+      "impact": "NEUTRAL",
+      "confidence": 55,
+      "source": "Benzinga",
+      "symbols": ["INTC", "NVDA"],
+      "url": "https://www.benzinga.com/markets/tech/26/03/51290992/intel-launches-faster-chips-for-laptops-and-gamers-will-love-it"
+    },
+    {
+      "asset": "DAL",
+      "headline": "Delta Air Lines Raised Revenue Guidance On Accelerated March Demand Trends",
+      "impact": "BULLISH",
+      "confidence": 65,
+      "source": "Benzinga",
+      "symbols": ["DAL"],
+      "url": "https://www.benzinga.com/news/26/03/51290859/delta-air-lines-raised-revenue-guidance-on-accelerated-march-demand-trends-expects-q1-earnings-within-initial-guidance-range"
+    },
+    {
+      "asset": "MRK",
+      "headline": "Merck To Present New Clinical Data On HPV Vaccines",
+      "impact": "BULLISH",
+      "confidence": 60,
+      "source": "Benzinga",
+      "symbols": ["MRK"],
+      "url": "https://www.benzinga.com/news/26/03/51290946/merck-to-present-new-clinical-real-world-data-reaffirming-long-term-effectiveness-of-9-valent-hp-va"
+    },
+    {
+      "asset": "PFE",
+      "headline": "Pfizer Reports Primary Endpoint Met In Phase 2 Study Showing 40% Reduction In Risk Of Disease Progression",
+      "impact": "BULLISH",
+      "confidence": 72,
+      "source": "Benzinga",
+      "symbols": ["PFE"],
+      "url": "https://www.benzinga.com/news/26/03/51290932/pfizer-reports-primary-endpoint-met-in-first-randomized-phase-2-study-fourlight-1-showing-40-reducti"
+    },
+    {
+      "asset": "CTRN",
+      "headline": "Citi Trends Q4 Adj. EPS $0.85 Beats $0.78 Estimate",
+      "impact": "BULLISH",
+      "confidence": 62,
+      "source": "Benzinga",
+      "symbols": ["CTRN"],
+      "url": "https://www.benzinga.com/news/earnings/26/03/51290895/citi-trends-q4-adj-eps-0-85-beats-0-78-estimate"
+    }
+  ],
+  "macro_events": [
+    {
+      "event": "US Allies Reject Trump's Call To Deploy Navy At Hormuz",
+      "impact": "BEARISH",
+      "confidence": 65,
+      "notes": "Geopolitical tension affecting futures. S&P 500, Dow futures tumbled."
+    }
+  ],
+  "market_summary": {
+    "crypto_bullish_count": 4,
+    "crypto_bearish_count": 0,
+    "stock_bullish_count": 3,
+    "stock_bearish_count": 0,
+    "overall_sentiment": "CAUTIOUSLY_BULLISH",
+    "notes": "Crypto momentum strong with BTC at $75K+. Stock futures down on geopolitical concerns."
+  }
+}

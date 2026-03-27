@@ -1,0 +1,150 @@
+{
+  "timestamp": "2026-03-26T19:50:00+00:00",
+  "account": {
+    "equity": 751.73,
+    "cash": 1899.34,
+    "buying_power": 1899.34
+  },
+  "positions": [
+    {
+      "symbol": "ETHUSD",
+      "quantity": 0.052,
+      "entry_price": 2171.57,
+      "current_price": 2165.35,
+      "market_value": 112.5982,
+      "unrealized_pnl": -0.32376,
+      "unrealized_pnl_pct": -0.003,
+      "unrealized_pl": -0.32376,
+      "unrealized_pl_percent": -0.3,
+      "position_value": 112.5982
+    },
+    {
+      "symbol": "LTCUSD",
+      "quantity": 2.17,
+      "entry_price": 55.95,
+      "current_price": 56.46,
+      "market_value": 122.5182,
+      "unrealized_pnl": 1.1067,
+      "unrealized_pnl_pct": 0.0092,
+      "unrealized_pl": 1.1067,
+      "unrealized_pl_percent": 0.92,
+      "position_value": 122.5182
+    },
+    {
+      "symbol": "QQQ",
+      "quantity": 0.288,
+      "entry_price": 589.05,
+      "current_price": 583.00,
+      "market_value": 167.904,
+      "unrealized_pnl": -1.7424,
+      "unrealized_pnl_pct": -0.0103,
+      "unrealized_pl": -1.7424,
+      "unrealized_pl_percent": -1.03,
+      "position_value": 167.904
+    },
+    {
+      "symbol": "SOLUSD",
+      "quantity": 1.48,
+      "entry_price": 90.07,
+      "current_price": 91.66,
+      "market_value": 135.6568,
+      "unrealized_pnl": 2.3532,
+      "unrealized_pnl_pct": 0.0176,
+      "unrealized_pl": 2.3532,
+      "unrealized_pl_percent": 1.76,
+      "position_value": 135.6568
+    },
+    {
+      "symbol": "SPY",
+      "quantity": 0.259,
+      "entry_price": 656.65,
+      "current_price": 653.68,
+      "market_value": 169.30312,
+      "unrealized_pnl": -0.76923,
+      "unrealized_pnl_pct": -0.0046,
+      "unrealized_pl": -0.76923,
+      "unrealized_pl_percent": -0.46,
+      "position_value": 169.30312
+    }
+  ],
+  "summary": {
+    "total_positions": 5,
+    "total_value": 707.98032,
+    "total_unrealized_pnl": 0.62451,
+    "position_limit_violation": false,
+    "position_limit_max": 10,
+    "positions_over_limit": 0
+  },
+  "closed_trades": [
+    {
+      "symbol": "ARBUSD",
+      "quantity": 790.8275,
+      "entry_price": 1.048,
+      "exit_price": 1.085,
+      "realized_pnl": 29.1295,
+      "timestamp": "2026-03-24T13:30:05+00:00"
+    },
+    {
+      "symbol": "F260327C00010500",
+      "quantity": 1,
+      "entry_price": 1.26,
+      "exit_price": 0.77,
+      "realized_pnl": -49,
+      "timestamp": "2026-03-23T12:55:00+00:00"
+    },
+    {
+      "symbol": "MSFT",
+      "quantity": 0.25,
+      "entry_price": 398.57,
+      "exit_price": 381.87,
+      "realized_pnl": -4.175,
+      "timestamp": "2026-03-23T12:55:00+00:00"
+    },
+    {
+      "symbol": "SMCI",
+      "quantity": 3.649704,
+      "entry_price": 22.47077,
+      "exit_price": 20.53,
+      "realized_pnl": -7.083236,
+      "timestamp": "2026-03-23T12:55:00+00:00"
+    },
+    {
+      "symbol": "NFLX",
+      "quantity": 0.062644,
+      "entry_price": 95.068,
+      "exit_price": 91.82,
+      "realized_pnl": -0.203468,
+      "timestamp": "2026-03-23T12:55:00+00:00"
+    },
+    {
+      "symbol": "ETHUSD",
+      "quantity": 0.00252068,
+      "entry_price": 2078.3,
+      "exit_price": 2087.595,
+      "realized_pnl": 0.1572,
+      "timestamp": "2026-03-24T13:30:07+00:00"
+    },
+    {
+      "symbol": "DOGEUSD",
+      "quantity": 530.525373179,
+      "entry_price": 0.096498,
+      "exit_price": 0.092426,
+      "realized_pnl": -2.16,
+      "timestamp": "2026-03-26T14:00:00+00:00"
+    },
+    {
+      "symbol": "NFLX",
+      "quantity": 2,
+      "entry_price": 923.93,
+      "exit_price": 881.75,
+      "realized_pnl": -84.36,
+      "timestamp": "2026-03-26T19:50:00+00:00",
+      "reason": "Stop loss breached at -4.57%"
+    }
+  ],
+  "account_value": 751.73,
+  "total_cost": 707.36,
+  "unrealized_pl": 0.62451,
+  "unrealized_pl_percent": 0.09,
+  "last_updated": "2026-03-26T19:50:00.000000"
+}

@@ -1,0 +1,32 @@
+{
+  "last_run": "2025-03-20T22:30:00Z",
+  "next_run": "2025-03-20T23:30:00Z",
+  "items": {
+    "1": {"status": "completed", "timestamp": "2025-03-20T22:30:05Z", "result": "System clock synchronized: yes, NTP service: active"},
+    "2": {"status": "completed", "timestamp": "2025-03-20T22:30:10Z", "result": "Disk usage: 4% (1.2G/30G) - OK"},
+    "3": {"status": "completed", "timestamp": "2025-03-20T22:30:15Z", "result": "Memory usage: 17% (3.3G/19G) - OK"},
+    "4": {"status": "completed", "timestamp": "2025-03-20T22:30:20Z", "result": "CPU load: 0.02, 0.03, 0.00 (1, 5, 15 min) - OK"},
+    "5": {"status": "completed", "timestamp": "2025-03-20T22:30:25Z", "result": "Network connectivity: ping to 8.8.8.8 - 100% packet loss (WARNING)"},
+    "6": {"status": "pending", "timestamp": "", "result": ""},
+    "7": {"status": "pending", "timestamp": "", "result": ""},
+    "8": {"status": "pending", "timestamp": "", "result": ""},
+    "9": {"status": "pending", "timestamp": "", "result": ""},
+    "10": {"status": "pending", "timestamp": "", "result": ""},
+    "11": {"status": "pending", "timestamp": "", "result": ""},
+    "12": {"status": "pending", "timestamp": "", "result": ""},
+    "13": {"status": "pending", "timestamp": "", "result": ""},
+    "14": {"status": "pending", "timestamp": "", "result": ""},
+    "15": {"status": "pending", "timestamp": "", "result": ""},
+    "16": {"status": "pending", "timestamp": "", "result": ""},
+    "17": {"status": "pending", "timestamp": "", "result": ""},
+    "18": {"status": "pending", "timestamp": "", "result": ""},
+    "19": {"status": "pending", "timestamp": "", "result": ""},
+    "20": {"status": "pending", "timestamp": "", "result": ""},
+    "21": {"status": "pending", "timestamp": "", "result": ""},
+    "22": {"status": "pending", "timestamp": "", "result": ""},
+    "23": {"status": "pending", "timestamp": "", "result": ""},
+    "24": {"status": "pending", "timestamp": "", "result": ""},
+    "25": {"status": "pending", "timestamp": "", "result": ""},
+    "26": {"status": "pending", "timestamp": "", "result": ""}
+  }
+}

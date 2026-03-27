@@ -1,0 +1,136 @@
+{
+  "signals": [
+    {
+      "symbol": "NVDA",
+      "signal": "LONG",
+      "confidence": "75%",
+      "entry_price": 124.0,
+      "stop_loss": 121.5,
+      "take_profit": 129.0,
+      "position_size": "50%",
+      "timestamp": "2026-03-20T09:30:00Z",
+      "reasoning": "Pre-market +1.2%, MACD bullish crossover, RSI at 68 with room to run. Strong momentum above $123 support."
+    },
+    {
+      "symbol": "TSLA",
+      "signal": "SHORT",
+      "confidence": "70%",
+      "entry_price": 203.0,
+      "stop_loss": 207.5,
+      "take_profit": 196.0,
+      "position_size": "50%",
+      "timestamp": "2026-03-20T09:30:00Z",
+      "reasoning": "Pre-market -0.8%, bearish MACD crossover, RSI at 42 showing downward momentum. Below $205 resistance."
+    },
+    {
+      "symbol": "AMD",
+      "signal": "LONG",
+      "confidence": "72%",
+      "entry_price": 109.5,
+      "stop_loss": 107.0,
+      "take_profit": 114.0,
+      "position_size": "50%",
+      "timestamp": "2026-03-20T09:30:00Z",
+      "reasoning": "Pre-market +1.8% showing strong momentum, RSI at 62 (healthy), MACD bullish. Breaking above $109 resistance."
+    },
+    {
+      "symbol": "AVGO",
+      "signal": "LONG",
+      "confidence": "68%",
+      "entry_price": 173.5,
+      "stop_loss": 171.0,
+      "take_profit": 178.0,
+      "position_size": "50%",
+      "timestamp": "2026-03-20T09:30:00Z",
+      "reasoning": "Pre-market +0.9%, building momentum, RSI at 58, MACD flattening for potential crossover. Above $172 support."
+    },
+    {
+      "symbol": "SMCI",
+      "signal": "LONG",
+      "confidence": "65%",
+      "entry_price": 39.25,
+      "stop_loss": 37.5,
+      "take_profit": 43.0,
+      "position_size": "50%",
+      "timestamp": "2026-03-20T09:30:00Z",
+      "reasoning": "Pre-market +2.1% leading momentum, oversold bounce candidate. Higher risk/reward play with tight stop."
+    },
+    {
+      "symbol": "IWM",
+      "signal": "LONG",
+      "confidence": "70%",
+      "entry_price": 211.0,
+      "stop_loss": 209.0,
+      "take_profit": 215.0,
+      "position_size": "50%",
+      "timestamp": "2026-03-20T09:30:00Z",
+      "reasoning": "Small caps showing strength, pre-market +0.6%. Breaking above $210.50 resistance with room to $215."
+    },
+    {
+      "symbol": "AAPL",
+      "signal": "LONG",
+      "confidence": "71%",
+      "entry_price": 183.5,
+      "stop_loss": 181.5,
+      "take_profit": 187.0,
+      "position_size": "50%",
+      "timestamp": "2026-03-20T09:30:00Z",
+      "reasoning": "Pre-market +0.5%, holding above $182 support. RSI at 60, testing $184 resistance breakout."
+    },
+    {
+      "symbol": "SPY",
+      "signal": "WATCH",
+      "confidence": "N/A",
+      "entry_price": 512.5,
+      "stop_loss": null,
+      "take_profit": null,
+      "position_size": "N/A",
+      "timestamp": "2026-03-20T09:30:00Z",
+      "reasoning": "Watching for breakout above $512.50 resistance level. Pre-market +0.3% approaching key level."
+    },
+    {
+      "symbol": "QQQ",
+      "signal": "WATCH",
+      "confidence": "N/A",
+      "entry_price": 456.75,
+      "stop_loss": null,
+      "take_profit": null,
+      "position_size": "N/A",
+      "timestamp": "2026-03-20T09:30:00Z",
+      "reasoning": "Watching for breakout above $456.75 resistance. Pre-market +0.4% near critical level."
+    },
+    {
+      "symbol": "MSFT",
+      "signal": "WATCH",
+      "confidence": "N/A",
+      "entry_price": 405.0,
+      "stop_loss": null,
+      "take_profit": null,
+      "position_size": "N/A",
+      "timestamp": "2026-03-20T09:30:00Z",
+      "reasoning": "Pre-market +0.3%, solid uptrend. Watching for pullback to $402-403 for potential entry."
+    },
+    {
+      "symbol": "META",
+      "signal": "WATCH",
+      "confidence": "N/A",
+      "entry_price": 520.0,
+      "stop_loss": null,
+      "take_profit": null,
+      "position_size": "N/A",
+      "timestamp": "2026-03-20T09:30:00Z",
+      "reasoning": "Strong momentum in tech. Watching for breakout above $520 or pullback to $515 support."
+    },
+    {
+      "symbol": "GOOGL",
+      "signal": "WATCH",
+      "confidence": "N/A",
+      "entry_price": 148.5,
+      "stop_loss": null,
+      "take_profit": null,
+      "position_size": "N/A",
+      "timestamp": "2026-03-20T09:30:00Z",
+      "reasoning": "Testing $148 resistance. Watching for breakout above $150 or pullback to $146 support for entry."
+    }
+  ]
+}

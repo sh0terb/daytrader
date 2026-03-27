@@ -1,0 +1,111 @@
+{
+  "timestamp": "2025-03-26T09:45:00-04:00",
+  "mode": "AGGRESSIVE",
+  "market_status": "OPEN",
+  "analyzed_symbols": ["BTCUSD", "ETHUSD", "SOLUSD", "LTCUSD", "XRPUSD", "ADAUSD", "AVAXUSD"],
+  "signals": {
+    "BTCUSD": {
+      "signal": "LONG",
+      "confidence": 84,
+      "direction": "UP",
+      "strength": 5,
+      "reasoning": "BTC in WATCH status from quant model with 84% confidence. Strong institutional adoption. ETF inflows positive. Macro tailwinds. Breakout above 95K resistance in pre-market.",
+      "target_entry": 96200.00,
+      "target_exit": 102500.00,
+      "position_size_recommendation": 0.25,
+      "stop_loss": 92500.00
+    },
+    "ETHUSD": {
+      "signal": "HOLD",
+      "confidence": 70,
+      "direction": "SIDEWAYS_TO_UP",
+      "strength": 3,
+      "reasoning": "Already hold ETH position. ETH/BTC ratio stabilizing. Layer 2 growth positive. Hold existing position, don't add. Wait for clearer momentum.",
+      "target_entry": null,
+      "target_exit": null,
+      "position_size_recommendation": 0,
+      "stop_loss": null
+    },
+    "SOLUSD": {
+      "signal": "HOLD",
+      "confidence": 68,
+      "direction": "SIDEWAYS",
+      "strength": 2,
+      "reasoning": "Already hold SOL position. Network activity strong but showing some fatigue. Meme coin mania cooling. Hold existing, consider taking profits at 190.",
+      "target_entry": null,
+      "target_exit": 190.00,
+      "position_size_recommendation": 0,
+      "stop_loss": 160.00
+    },
+    "LTCUSD": {
+      "signal": "EXIT",
+      "confidence": 73,
+      "direction": "DOWN",
+      "strength": 4,
+      "reasoning": "LTC showing relative weakness vs BTC and ETH. Limited catalysts. Halving effects faded. Better opportunities elsewhere. Exit position and reallocate to BTC.",
+      "target_entry": null,
+      "target_exit": 125.00,
+      "position_size_recommendation": 0,
+      "stop_loss": null
+    },
+    "XRPUSD": {
+      "signal": "LONG",
+      "confidence": 66,
+      "direction": "UP",
+      "strength": 3,
+      "reasoning": "XRP regulatory clarity improving. Cross-border payment adoption growing. Technical breakout pattern forming. Good risk/reward at current levels.",
+      "target_entry": 2.85,
+      "target_exit": 3.25,
+      "position_size_recommendation": 0.10,
+      "stop_loss": 2.65
+    },
+    "ADAUSD": {
+      "signal": "SHORT",
+      "confidence": 64,
+      "direction": "DOWN",
+      "strength": 3,
+      "reasoning": "ADA showing weakness vs other L1s. Development activity slowing. Better opportunities in SOL and ETH. Use as hedge against crypto longs.",
+      "target_entry": 0.92,
+      "target_exit": 0.82,
+      "position_size_recommendation": 0.08,
+      "stop_loss": 0.98
+    },
+    "AVAXUSD": {
+      "signal": "HOLD",
+      "confidence": 60,
+      "direction": "SIDEWAYS",
+      "strength": 2,
+      "reasoning": "AVAX consolidating. Subnet adoption growing but price action muted. Wait for clearer direction. Better opportunities in BTC and XRP.",
+      "target_entry": 35.00,
+      "target_exit": 42.00,
+      "position_size_recommendation": 0,
+      "stop_loss": 32.00
+    }
+  },
+  "portfolio_context": {
+    "current_crypto_allocation": 40,
+    "recommended_crypto_allocation": 45,
+    "cash_available": 135.84,
+    "max_new_positions": 2,
+    "priority_symbols": ["BTCUSD", "XRPUSD"],
+    "risk_level": "AGGRESSIVE"
+  },
+  "market_conditions": {
+    "overall_trend": "BULLISH",
+    "btc_dominance": "RISING",
+    "altcoin_season": "FALSE",
+    "volatility_regime": "MODERATE",
+    "key_levels": {
+      "btc_support": 92500,
+      "btc_resistance": 102500,
+      "eth_support": 3200,
+      "eth_resistance": 3600
+    }
+  },
+  "macro_factors": {
+    "etf_flows": "POSITIVE",
+    "institutional_adoption": "ACCELERATING",
+    "regulatory_environment": "IMPROVING",
+    "liquidity_conditions": "FAVORABLE"
+  }
+}

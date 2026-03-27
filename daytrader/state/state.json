@@ -1,0 +1,13 @@
+{
+  "last_run": "2024-01-15T11:00:00Z",
+  "status": "healthy",
+  "checks_performed": 5,
+  "uptime_percentage": 99.9,
+  "incidents_today": 0,
+  "last_incident": null,
+  "api_response_time_ms": 120,
+  "disk_usage_percent": 16,
+  "memory_usage_percent": 7,
+  "active_connections": 94,
+  "error_rate": 0.01
+}

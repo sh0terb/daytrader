@@ -1,0 +1,1 @@
+Debug log - testing if write works despite outputs being compacted. Timestamp: should be now.

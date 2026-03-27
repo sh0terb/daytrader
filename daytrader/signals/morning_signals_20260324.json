@@ -1,0 +1,97 @@
+{
+  "timestamp": "2025-03-24T09:30:00Z",
+  "market_session": "OPEN",
+  "portfolio_status": "ACTIVE",
+  "circuit_breaker": "GREEN",
+  "signals": [
+    {
+      "id": "SIG_20260324_001",
+      "type": "EXIT",
+      "symbol": "NFLX",
+      "action": "SELL",
+      "quantity": "FULL",
+      "reason": "Stop-loss triggered: -3.43% loss exceeds risk threshold",
+      "urgency": "IMMEDIATE",
+      "order_type": "MARKET",
+      "time_in_force": "DAY",
+      "confidence": 0.95
+    },
+    {
+      "id": "SIG_20260324_002",
+      "type": "MONITOR",
+      "symbol": "LTCUSD",
+      "action": "HOLD_WITH_STOP",
+      "stop_loss": -3.0,
+      "reason": "Position at -2.83%, set hard stop at -3%",
+      "urgency": "HIGH",
+      "confidence": 0.85
+    },
+    {
+      "id": "SIG_20260324_003",
+      "type": "MONITOR",
+      "symbol": "SOLUSD",
+      "action": "HOLD_WITH_STOP",
+      "stop_loss": -2.5,
+      "reason": "Position at -1.55%, monitor for recovery or exit at -2.5%",
+      "urgency": "MEDIUM",
+      "confidence": 0.80
+    },
+    {
+      "id": "SIG_20260324_004",
+      "type": "ENTRY",
+      "symbol": "BTCUSD",
+      "action": "BUY",
+      "quantity": 0.01,
+      "reason": "Overnight crypto momentum, BTC showing strength",
+      "strategy": "MOMENTUM",
+      "urgency": "MEDIUM",
+      "order_type": "LIMIT",
+      "limit_price": 65000.0,
+      "time_in_force": "GTC",
+      "confidence": 0.75
+    },
+    {
+      "id": "SIG_20260324_005",
+      "type": "ENTRY",
+      "symbol": "TSLA",
+      "action": "BUY",
+      "quantity": 5,
+      "reason": "Tech sector recovery, TSLA oversold bounce potential",
+      "strategy": "OVERSOLD_BOUNCE",
+      "urgency": "LOW",
+      "order_type": "LIMIT",
+      "limit_price": 180.0,
+      "time_in_force": "DAY",
+      "confidence": 0.70
+    },
+    {
+      "id": "SIG_20260324_006",
+      "type": "ENTRY",
+      "symbol": "NVDA",
+      "action": "BUY",
+      "quantity": 2,
+      "reason": "AI sector strength, NVDA leading tech recovery",
+      "strategy": "SECTOR_LEADERSHIP",
+      "urgency": "LOW",
+      "order_type": "LIMIT",
+      "limit_price": 850.0,
+      "time_in_force": "DAY",
+      "confidence": 0.72
+    }
+  ],
+  "risk_management": {
+    "max_positions": 10,
+    "current_positions": 9,
+    "available_slots": 1,
+    "max_daily_loss": -5.0,
+    "current_daily_loss": -1.26,
+    "trading_enabled": true
+  },
+  "notes": [
+    "NFLX exit prioritized to prevent further losses",
+    "Crypto positions require close monitoring due to volatility",
+    "Tech sector showing mixed signals - selective entries only",
+    "Maintain cash reserve for opportunistic entries",
+    "Circuit breaker GREEN allows normal trading operations"
+  ]
+}

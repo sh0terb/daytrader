@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-03-26T08:00:00Z",
+  "signals": [
+    {
+      "symbol": "NFLX",
+      "action": "SELL",
+      "type": "STOP_LOSS",
+      "reason": "Position hit -3.0% loss threshold. Exiting to preserve capital.",
+      "quantity": 0.062644,
+      "current_price": 92.22,
+      "entry_price": 95.068,
+      "unrealized_pnl": -0.17841,
+      "unrealized_pnl_pct": -3.0,
+      "priority": 1
+    }
+  ],
+  "market_status": {
+    "crypto": "OPEN",
+    "stocks": "PRE_MARKET"
+  },
+  "metadata": {
+    "total_signals": 1,
+    "highest_priority": 1,
+    "notes": "NFLX exit signal generated due to 3% loss. Stock market opens at 9:30 AM EST. Crypto markets open 24/7."
+  }
+}

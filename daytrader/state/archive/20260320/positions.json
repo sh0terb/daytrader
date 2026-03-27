@@ -1,0 +1,41 @@
+[
+  {
+    "timestamp": "2026-03-16T09:00:11.793521+00:00",
+    "ticker": "CVX",
+    "qty": 0.068,
+    "avg_price": 102.0,
+    "current_price": 106.466,
+    "pnl_percent": 4.38,
+    "momentum_15m": 0.0,
+    "momentum_1h": 0.0,
+    "action": "HOLD",
+    "reasoning": "Positive P&L at +4.38% with neutral momentum (0.0% both 15m and 1h). No sell signal triggered. Awaiting momentum deterioration or profit target.",
+    "signal_id": null
+  },
+  {
+    "timestamp": "2026-03-16T09:00:11.793521+00:00",
+    "ticker": "ETHUSD",
+    "qty": 0.001,
+    "avg_price": 1920.0,
+    "current_price": 1972.8,
+    "pnl_percent": 2.75,
+    "momentum_15m": -0.1,
+    "momentum_1h": -0.53,
+    "action": "HOLD",
+    "reasoning": "Positive P&L at +2.75%. Momentum negative but not at sell thresholds (15m: -0.1% > -0.5%, 1h: -0.53% > -1%). Monitoring for further deterioration.",
+    "signal_id": null
+  },
+  {
+    "timestamp": "2026-03-16T09:00:11.793521+00:00",
+    "ticker": "TSLA",
+    "qty": 0.1,
+    "avg_price": 308.5,
+    "current_price": 305.63,
+    "pnl_percent": -0.93,
+    "momentum_15m": 0.0,
+    "momentum_1h": 0.0,
+    "action": "HOLD",
+    "reasoning": "Small loss at -0.93%, not at -5% stop loss. Neutral momentum (0.0% both timeframes). No action required.",
+    "signal_id": null
+  }
+]

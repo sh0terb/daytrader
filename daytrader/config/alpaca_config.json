@@ -1,0 +1,6 @@
+{
+  "paper_api_key": "YOUR_PAPER_API_KEY_HERE",
+  "paper_api_secret": "YOUR_PAPER_API_SECRET_HERE",
+  "api_key": "YOUR_LIVE_API_KEY_HERE",
+  "api_secret": "YOUR_LIVE_API_SECRET_HERE"
+}

@@ -1,0 +1,88 @@
+{
+  "date": "2026-03-24",
+  "market_status": "CLOSED",
+  "signals_generated": "2026-03-24T18:30:00-05:00",
+  "note": "Market currently closed. Signals queued for next trading day (2026-03-25).",
+  "entry_signals": [
+    {
+      "symbol": "QQQ",
+      "direction": "LONG",
+      "signal_type": "BREAKOUT_LONG",
+      "entry_zone": {
+        "low": 588.00,
+        "high": 590.00
+      },
+      "stop_loss": 583.00,
+      "target_1": 596.00,
+      "target_2": 602.00,
+      "position_size_recommendation": "MEDIUM",
+      "confidence": "HIGH",
+      "catalyst": "Tech momentum continuation; NASDAQ strength",
+      "notes": "Wait for pullback to $588-590 zone. Do not chase if opens above $590.",
+      "risk_reward_ratio": "2.5:1",
+      "valid_until": "2026-03-26"
+    },
+    {
+      "symbol": "KBH",
+      "direction": "WATCH",
+      "signal_type": "EARNINGS_PLAY",
+      "entry_zone": {
+        "wait_for_earnings": true,
+        "post_earnings_entry": "TBD after results"
+      },
+      "stop_loss": "TBD post-earnings",
+      "target": "TBD post-earnings",
+      "position_size_recommendation": "SMALL",
+      "confidence": "MEDIUM",
+      "catalyst": "KB Home Q1 2026 earnings announced 2026-03-24",
+      "notes": "EARNINGS TODAY - Do NOT enter before results. Wait for post-market reaction. If gaps up >3%, skip. If sells off or trades flat, wait for 15-min candle confirmation. Max risk 1-2% of portfolio.",
+      "risk_reward_ratio": "TBD",
+      "valid_until": "2026-03-25"
+    }
+  ],
+  "existing_positions_monitor": [
+    {
+      "symbol": "MSFT",
+      "current_pnl_pct": -6.44,
+      "stop_loss_signal": 398.00,
+      "action": "HOLD - Monitor closely, SL triggered if price closes below $398",
+      "notes": "Large cap tech, slight weakness but holding above key level"
+    },
+    {
+      "symbol": "NFLX",
+      "current_pnl_pct": -2.51,
+      "stop_loss_signal": 910.00,
+      "action": "HOLD - Monitor closely, SL triggered if price closes below $910",
+      "notes": "Momentum play, watching for bounce or breakdown"
+    },
+    {
+      "symbol": "QQQ",
+      "current_pnl_pct": -0.93,
+      "stop_loss_signal": 583.00,
+      "action": "HOLD existing position. ADD to new position on pullback to $588-590",
+      "notes": "Already long, looking to add on dip"
+    },
+    {
+      "symbol": "SPY",
+      "current_pnl_pct": -0.63,
+      "stop_loss_signal": 578.00,
+      "action": "HOLD - Large cap exposure, minor drawdown",
+      "notes": "SPY is down with market, no action needed unless breaks $578"
+    }
+  ],
+  "market_context": {
+    "market_status": "CLOSED",
+    "pre_market_expected": "Normal volatility expected",
+    "key_levels_to_watch": {
+      "QQQ": {
+        "support": 588,
+        "resistance": 596,
+        "breakout_level": 592
+      },
+      "SPY": {
+        "support": 578,
+        "resistance": 585
+      }
+    }
+  }
+}

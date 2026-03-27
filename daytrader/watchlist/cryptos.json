@@ -1,0 +1,61 @@
+{
+  "watchlist": [
+    {
+      "symbol": "BTC/USDT",
+      "name": "Bitcoin",
+      "exchange": "binance",
+      "active": true,
+      "position_size": 0.02
+    },
+    {
+      "symbol": "ETH/USDT", 
+      "name": "Ethereum",
+      "exchange": "binance",
+      "active": true,
+      "position_size": 0.02
+    },
+    {
+      "symbol": "BNB/USDT",
+      "name": "Binance Coin", 
+      "exchange": "binance",
+      "active": true,
+      "position_size": 0.015
+    },
+    {
+      "symbol": "SOL/USDT",
+      "name": "Solana",
+      "exchange": "binance",
+      "active": true,
+      "position_size": 0.01
+    },
+    {
+      "symbol": "ADA/USDT",
+      "name": "Cardano",
+      "exchange": "binance", 
+      "active": false,
+      "position_size": 0.01
+    },
+    {
+      "symbol": "XRP/USDT",
+      "name": "Ripple",
+      "exchange": "binance",
+      "active": true,
+      "position_size": 0.01
+    },
+    {
+      "symbol": "DOGE/USDT",
+      "name": "Dogecoin",
+      "exchange": "binance",
+      "active": false,
+      "position_size": 0.005
+    },
+    {
+      "symbol": "MATIC/USDT",
+      "name": "Polygon",
+      "exchange": "binance",
+      "active": true,
+      "position_size": 0.01
+    }
+  ],
+  "last_updated": "2024-01-01T00:00:00Z"
+}

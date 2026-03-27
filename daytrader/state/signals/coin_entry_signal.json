@@ -1,0 +1,21 @@
+{
+  "symbol": "COIN",
+  "signal_type": "ENTRY",
+  "direction": "LONG",
+  "confidence": 0.78,
+  "entry_price_target": 375.00,
+  "stop_loss": 355.00,
+  "take_profit_1": 395.00,
+  "take_profit_2": 420.00,
+  "position_size_pct": 0.035,
+  "rationale": "Coinbase benefiting from crypto tailwinds. Bitcoin strength correlating. Institutional adoption narrative.",
+  "confluence_factors": [
+    "Bitcoin holding key support",
+    "Institutional custody growth",
+    "Regulatory clarity improving",
+    "Base integration catalyst"
+  ],
+  "timestamp": "2025-07-14T10:30:00Z",
+  "status": "ACTIVE",
+  "expires": "2025-07-15T10:30:00Z"
+}

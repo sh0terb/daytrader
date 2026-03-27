@@ -1,0 +1,21 @@
+{
+  "symbol": "TSLA",
+  "signal_type": "WATCH",
+  "direction": "NEUTRAL",
+  "confidence": 0.65,
+  "watch_price": 325.00,
+  "entry_trigger": "Break above $340",
+  "stop_loss": 310.00,
+  "take_profit_1": 360.00,
+  "position_size_pct": 0.03,
+  "rationale": "Tesla in consolidation. Robotaxi narrative building. Wait for directional breakout confirmation.",
+  "confluence_factors": [
+    "Volume declining (consolidation)",
+    "Options market pricing volatility",
+    "Catalyst: earnings or robotaxi update",
+    "Mixed sentiment currently"
+  ],
+  "timestamp": "2025-07-14T10:30:00Z",
+  "status": "WATCHING",
+  "expires": "2025-07-15T10:30:00Z"
+}

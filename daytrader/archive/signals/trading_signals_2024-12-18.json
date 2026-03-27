@@ -1,0 +1,126 @@
+{
+  "timestamp": "2024-12-18T10:00:00Z",
+  "sell_signals": [
+    {
+      "symbol": "NVDA",
+      "reason": "Weak momentum, negative 15m/1h trend, small loss",
+      "position_size": 10,
+      "avg_cost": 115.0,
+      "current_price": 113.7,
+      "pnl_percent": -1.13
+    },
+    {
+      "symbol": "TSLA",
+      "reason": "Weak momentum, negative 15m/1h trend, small loss",
+      "position_size": 25,
+      "avg_cost": 310.0,
+      "current_price": 309.0,
+      "pnl_percent": -0.32
+    },
+    {
+      "symbol": "AMD",
+      "reason": "Weak momentum, negative 15m/1h trend, small loss",
+      "position_size": 30,
+      "avg_cost": 145.0,
+      "current_price": 144.5,
+      "pnl_percent": -0.34
+    },
+    {
+      "symbol": "SOXL",
+      "reason": "Weak momentum, negative 15m/1h trend, small loss",
+      "position_size": 50,
+      "avg_cost": 42.0,
+      "current_price": 41.8,
+      "pnl_percent": -0.48
+    }
+  ],
+  "buy_signals": [
+    {
+      "symbol": "SOXX",
+      "type": "stock",
+      "reason": "Semiconductor ETF, cleaner exposure than leveraged SOXL",
+      "entry_price": 240.0,
+      "target_price": 245.0,
+      "stop_loss": 237.0,
+      "position_size": "25% of normal (yellow circuit breaker)",
+      "confidence": "medium"
+    },
+    {
+      "symbol": "SMH",
+      "type": "stock",
+      "reason": "Vanilla semiconductor ETF, better for volatile conditions",
+      "entry_price": 245.0,
+      "target_price": 250.0,
+      "stop_loss": 242.0,
+      "position_size": "25% of normal (yellow circuit breaker)",
+      "confidence": "medium"
+    },
+    {
+      "symbol": "AAPL",
+      "type": "stock",
+      "reason": "Strong relative strength, defensive large-cap tech",
+      "entry_price": 245.0,
+      "target_price": 250.0,
+      "stop_loss": 242.0,
+      "position_size": "25% of normal (yellow circuit breaker)",
+      "confidence": "medium"
+    },
+    {
+      "symbol": "MSFT",
+      "type": "stock",
+      "reason": "Strong relative strength, defensive large-cap tech",
+      "entry_price": 420.0,
+      "target_price": 428.0,
+      "stop_loss": 416.0,
+      "position_size": "25% of normal (yellow circuit breaker)",
+      "confidence": "medium"
+    },
+    {
+      "symbol": "SOL",
+      "type": "crypto",
+      "reason": "Strong momentum, leading Solana ecosystem",
+      "entry_price": 176.0,
+      "target_price": 185.0,
+      "stop_loss": 170.0,
+      "position_size": "25% of normal (yellow circuit breaker)",
+      "confidence": "high"
+    },
+    {
+      "symbol": "WIF",
+      "type": "crypto",
+      "reason": "Meme coin strength, Solana ecosystem momentum",
+      "entry_price": 2.55,
+      "target_price": 2.75,
+      "stop_loss": 2.45,
+      "position_size": "25% of normal (yellow circuit breaker)",
+      "confidence": "medium"
+    },
+    {
+      "symbol": "BONK",
+      "type": "crypto",
+      "reason": "Leading Solana meme coin, strong momentum",
+      "entry_price": 0.000026,
+      "target_price": 0.000028,
+      "stop_loss": 0.000024,
+      "position_size": "25% of normal (yellow circuit breaker)",
+      "confidence": "medium"
+    }
+  ],
+  "options_signals": [
+    {
+      "symbol": "SPY",
+      "type": "strangle",
+      "expiration": "2024-12-27",
+      "strikes": "475/485",
+      "reason": "FOMC volatility play, VIX elevated at 18.5",
+      "position_size": "Small - defined risk",
+      "confidence": "low"
+    }
+  ],
+  "market_conditions": {
+    "vix_level": 18.5,
+    "circuit_breaker": "YELLOW",
+    "sizing_note": "All positions 50% of normal size due to elevated VIX and FOMC week",
+    "key_risks": "FOMC meeting uncertainty, elevated volatility expected"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "timestamp": "2025-07-04T00:25:00Z",
+  "circuit_breaker": "YELLOW",
+  "sizing_multiplier": 0.50,
+  "portfolio_value": 99.51,
+  "buy_signals": [],
+  "sell_signals": [],
+  "hold_signals": [
+    {
+      "symbol": "NVDA",
+      "action": "HOLD",
+      "momentum": 0.65,
+      "pnl_percent": -0.18,
+      "shares": 15,
+      "entry_price": 131.88,
+      "current_price": 131.64,
+      "reason": "Momentum 0.65 above 0.40 threshold, PnL -0.18% above -2% stop-loss"
+    }
+  ],
+  "momentum_analysis": {
+    "strong_momentum_above_0.60": ["NVDA (0.65)"],
+    "moderate_momentum_0.50_0.60": [],
+    "weak_momentum_0.40_0.50": [],
+    "below_sell_threshold": []
+  },
+  "recommendations": [
+    "NVDA showing strong momentum at 0.65 - well above sell threshold of 0.40",
+    "PnL at -0.18% is acceptable, above -2% stop-loss",
+    "Hold NVDA position - strong momentum suggests continuation potential",
+    "No new stock buys recommended given YELLOW circuit breaker (50% sizing)"
+  ]
+}

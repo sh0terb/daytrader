@@ -1,0 +1,89 @@
+{
+  "timestamp": "2026-03-19T14:30:00Z",
+  "trading_signals": [
+    {
+      "signal": "LONG",
+      "symbol": "TSLA",
+      "entry_price": 385.50,
+      "stop_loss": 372.80,
+      "take_profit": 418.00,
+      "confidence": 0.82,
+      "rationale": "TSLA showing strong momentum breakout above $380 resistance on high volume. Bullish flag pattern formed after recent earnings beat. Stop placed below $373 support (recent swing low). Target at $418 represents 8.4% upside with 3.3% downside risk (2.5:1 reward/risk). Aggressive entry justified by strong RSI momentum and increasing call option activity."
+    },
+    {
+      "signal": "LONG",
+      "symbol": "NVDA",
+      "entry_price": 892.25,
+      "stop_loss": 865.00,
+      "take_profit": 965.00,
+      "confidence": 0.79,
+      "rationale": "NVDA holding key support at $865 after AI infrastructure spending surge announcement. Ascending triangle pattern with tightening price action. Entry on pullback to $892 offers 8.1% upside vs 3.1% downside (2.6:1 ratio). Strong institutional accumulation detected. Stop below $865 which is confluence of 50-day MA and horizontal support."
+    },
+    {
+      "signal": "SHORT",
+      "symbol": "IWM",
+      "entry_price": 208.40,
+      "stop_loss": 215.20,
+      "take_profit": 195.50,
+      "confidence": 0.76,
+      "rationale": "IWM showing weakness at $208 resistance (previous breakdown level). Small caps underperforming large caps with bearish divergence on MACD. Short opportunity as sector rotation favors mega-caps. 6.2% downside to target vs 3.3% upside risk (1.9:1 ratio). Stop above $215 resistance where shorts likely cover."
+    },
+    {
+      "signal": "LONG",
+      "symbol": "QQQ",
+      "entry_price": 452.80,
+      "stop_loss": 445.50,
+      "take_profit": 475.00,
+      "confidence": 0.85,
+      "rationale": "QQQ breaking out of 3-week consolidation at $452. Tech leaders (AAPL, MSFT, NVDA) all showing synchronized strength. Volume profile shows low resistance until $475. Entry provides 4.9% upside vs 1.6% downside (3:1 reward/risk). Stop placed below $445 support confluence. High confidence due to sector-wide momentum and favorable Fed dovish signals."
+    },
+    {
+      "signal": "LONG",
+      "symbol": "MSFT",
+      "entry_price": 485.60,
+      "stop_loss": 476.20,
+      "take_profit": 510.00,
+      "confidence": 0.81,
+      "rationale": "MSFT bouncing off $476 support (200-day MA) with bullish engulfing candle. AI Copilot revenue acceleration exceeding expectations. Entry at $485.6 offers 5.0% upside vs 1.9% downside (2.6:1 ratio). Strong fundamentals support technical setup. Stop below critical $476 support which has held 4 times since December."
+    },
+    {
+      "signal": "SHORT",
+      "symbol": "SPY",
+      "entry_price": 524.30,
+      "stop_loss": 531.80,
+      "take_profit": 508.00,
+      "confidence": 0.73,
+      "rationale": "SPY rejected at $531 resistance (triple top pattern forming). Overbought conditions with RSI above 75 and weakening breadth. Short-term pullback likely after 8-week rally. Target at $508 represents key Fibonacci retracement level. 3.1% downside vs 1.4% upside risk (2.2:1 ratio). Stop above recent highs at $531.80."
+    },
+    {
+      "signal": "LONG",
+      "symbol": "AAPL",
+      "entry_price": 198.25,
+      "stop_loss": 193.40,
+      "take_profit": 210.00,
+      "confidence": 0.77,
+      "rationale": "AAPL forming cup-and-handle pattern with breakout above $197 handle. Services revenue growth reaccelerating and Vision Pro showing strong pre-orders. Entry on pullback to $198.25 provides 5.9% upside vs 2.4% downside (2.5:1 ratio). Stop below $193.40 support (recent consolidation low). Moderate confidence due to stretched valuation but technical pattern is compelling."
+    }
+  ],
+  "market_context": {
+    "overall_sentiment": "Cautiously Bullish",
+    "vix_level": 16.2,
+    "key_drivers": [
+      "Fed dovish pivot signals",
+      "AI infrastructure spending boom",
+      "Q1 earnings season approaching",
+      "Sector rotation into tech/growth"
+    ],
+    "risk_factors": [
+      "Overbought market conditions",
+      "Geopolitical tensions",
+      "High valuations in mega-caps"
+    ]
+  },
+  "capital_allocation_recommendation": {
+    "total_available": 83.9,
+    "suggested_per_trade": 12.0,
+    "max_concurrent_positions": 5,
+    "risk_per_trade": 0.015
+  }
+}

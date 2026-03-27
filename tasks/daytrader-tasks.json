@@ -1,0 +1,571 @@
+{
+  "project": "daytrader-autonomous-trading-system",
+  "source_prd": "~/.openclaw/prd/daytrader-prd.md",
+  "created": "2026-03-02",
+  "mode": "parallel_development",
+  "priority": "high",
+  "total_tasks": 39,
+  "total_estimated_hours": 123,
+  
+  "phases": [
+    {
+      "phase_id": "phase_1",
+      "name": "Foundation",
+      "description": "Core infrastructure, database, API clients, and utilities",
+      "status": "ready_to_start",
+      "estimated_hours": 18.5,
+      "tasks": [
+        {
+          "task_id": "ENV-001",
+          "title": "Create Project Directory Structure",
+          "description": "Create ~/workspace/daytrader/ with subdirectories: agents, db, prompts, research, signals, memory, utils",
+          "type": "setup",
+          "estimated_hours": 0.5,
+          "dependencies": [],
+          "deliverables": ["Directory structure created"],
+          "acceptance_criteria": ["All directories exist and are writable"]
+        },
+        {
+          "task_id": "ENV-002",
+          "title": "Initialize SQLite Database Schema",
+          "description": "Create SQLite database with tables: trades, positions, daily_summary, circuit_breaker_log, signals",
+          "type": "database",
+          "estimated_hours": 2,
+          "dependencies": ["ENV-001"],
+          "deliverables": ["~/workspace/daytrader/db/trades.db with schema"],
+          "acceptance_criteria": ["All tables created with correct schema", "Indexes added for performance"]
+        },
+        {
+          "task_id": "ENV-003",
+          "title": "Setup Python Virtual Environment",
+          "description": "Create venv and install dependencies: alpaca-trade-api, yfinance, pandas, numpy, requests, sqlite3",
+          "type": "setup",
+          "estimated_hours": 1,
+          "dependencies": ["ENV-001"],
+          "deliverables": ["requirements.txt", "Activated venv"],
+          "acceptance_criteria": ["All packages install without errors", "Import test passes"]
+        },
+        {
+          "task_id": "ENV-004",
+          "title": "Create Alpaca Paper Trading Account",
+          "description": "Sign up for Alpaca, create paper trading account, generate API keys",
+          "type": "external_setup",
+          "estimated_hours": 1,
+          "dependencies": [],
+          "deliverables": ["API Key", "Secret Key", "Paper trading account funded with $100"],
+          "acceptance_criteria": ["API keys generated", "Account balance = $100"]
+        },
+        {
+          "task_id": "ENV-005",
+          "title": "Configure Environment Variables",
+          "description": "Create .env file with API keys, Discord channel, database paths",
+          "type": "config",
+          "estimated_hours": 0.5,
+          "dependencies": ["ENV-004"],
+          "deliverables": ["~/.openclaw/agents/daytrader/.env"],
+          "acceptance_criteria": ["All env vars defined", "Secure permissions (600)"]
+        },
+        {
+          "task_id": "ENV-006",
+          "title": "Build Core Helper Modules",
+          "description": "Create db.py, alpaca_client.py, risk_manager.py with full functionality",
+          "type": "code",
+          "estimated_hours": 4,
+          "dependencies": ["ENV-002", "ENV-003", "ENV-005"],
+          "deliverables": [
+            "utils/db.py - SQLite wrapper with CRUD operations",
+            "utils/alpaca_client.py - API wrapper for account, orders, positions",
+            "utils/risk_manager.py - Circuit breaker logic, position validation"
+          ],
+          "acceptance_criteria": [
+            "All modules have unit tests",
+            "Circuit breaker logic tested with mock data"
+          ]
+        },
+        {
+          "task_id": "ENV-007",
+          "title": "Implement Technical Indicators",
+          "description": "Create indicators.py with RSI, MACD, VWAP, Bollinger Bands calculations",
+          "type": "code",
+          "estimated_hours": 3,
+          "dependencies": ["ENV-003"],
+          "deliverables": ["utils/indicators.py"],
+          "acceptance_criteria": [
+            "All indicators calculate correctly",
+            "Unit tests pass with known inputs"
+          ]
+        },
+        {
+          "task_id": "ENV-008",
+          "title": "Create Position Sizing Calculator",
+          "description": "Build position_sizing.py with allocation methodology from PRD",
+          "type": "code",
+          "estimated_hours": 2,
+          "dependencies": ["ENV-006"],
+          "deliverables": ["utils/position_sizing.py"],
+          "acceptance_criteria": [
+            "Allocates based on confidence and confluence",
+            "Respects 50% daily and 10% per-trade limits"
+          ]
+        },
+        {
+          "task_id": "ENV-009",
+          "title": "Discord Webhook Integration",
+          "description": "Create discord_notifier.py for posting trades, alerts, and recaps",
+          "type": "code",
+          "estimated_hours": 1.5,
+          "dependencies": ["ENV-005"],
+          "deliverables": ["utils/discord_notifier.py"],
+          "acceptance_criteria": [
+            "Can post to channel 1477961046093336678",
+            "Handles rate limits",
+            "Formats messages correctly"
+          ]
+        },
+        {
+          "task_id": "ENV-010",
+          "title": "Foundation Testing Suite",
+          "description": "Write comprehensive unit tests for all foundation modules",
+          "type": "test",
+          "estimated_hours": 3,
+          "dependencies": ["ENV-006", "ENV-007", "ENV-008", "ENV-009"],
+          "deliverables": ["tests/ directory with test files"],
+          "acceptance_criteria": [
+            ">80% code coverage",
+            "All tests pass"
+          ]
+        }
+      ]
+    },
+    {
+      "phase_id": "phase_2",
+      "name": "Agent Development",
+      "description": "Build the three trading agents: Researcher, Quant, Executor",
+      "status": "blocked_until_phase_1",
+      "estimated_hours": 71.5,
+      "parallel_groups": [
+        {
+          "group_name": "researcher",
+          "agent_id": "daytrader-researcher",
+          "tasks": ["RES-001", "RES-002", "RES-003", "RES-004", "RES-005", "RES-006", "RES-007", "RES-008", "RES-009"],
+          "estimated_hours": 21
+        },
+        {
+          "group_name": "quant",
+          "agent_id": "daytrader-quant",
+          "tasks": ["QNT-001", "QNT-002", "QNT-003", "QNT-004", "QNT-005", "QNT-006", "QNT-007", "QNT-008", "QNT-009", "QNT-010"],
+          "estimated_hours": 23.5
+        },
+        {
+          "group_name": "executor",
+          "agent_id": "daytrader-executor",
+          "tasks": ["EXC-001", "EXC-002", "EXC-003", "EXC-004", "EXC-005", "EXC-006", "EXC-007", "EXC-008", "EXC-009", "EXC-010"],
+          "estimated_hours": 27
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "RES-001",
+          "title": "Researcher System Prompt",
+          "description": "Write comprehensive system prompt for researcher agent",
+          "type": "prompt",
+          "estimated_hours": 2,
+          "group": "researcher",
+          "dependencies": [],
+          "deliverables": ["prompts/researcher-system.md"]
+        },
+        {
+          "task_id": "RES-002",
+          "title": "Financial News Web Scraper",
+          "description": "Build module to scrape financial news from Yahoo, Bloomberg, MarketWatch",
+          "type": "code",
+          "estimated_hours": 3,
+          "group": "researcher",
+          "dependencies": ["ENV-007"]
+        },
+        {
+          "task_id": "RES-003",
+          "title": "Finnhub News API Integration",
+          "description": "Implement Finnhub news and sentiment API calls",
+          "type": "code",
+          "estimated_hours": 2,
+          "group": "researcher",
+          "dependencies": ["ENV-003"]
+        },
+        {
+          "task_id": "RES-004",
+          "title": "Pre-market Screener",
+          "description": "Create screener for top gainers/losers and volume spikes",
+          "type": "code",
+          "estimated_hours": 3,
+          "group": "researcher",
+          "dependencies": ["ENV-007"]
+        },
+        {
+          "task_id": "RES-005",
+          "title": "Sentiment Analysis Aggregation",
+          "description": "Aggregate sentiment from multiple sources",
+          "type": "code",
+          "estimated_hours": 2,
+          "group": "researcher",
+          "dependencies": ["RES-002", "RES-003"]
+        },
+        {
+          "task_id": "RES-006",
+          "title": "Morning Briefing Generator",
+          "description": "Generate formatted Morning Briefing markdown file",
+          "type": "code",
+          "estimated_hours": 2,
+          "group": "researcher",
+          "dependencies": ["RES-004", "RES-005"]
+        },
+        {
+          "task_id": "RES-007",
+          "title": "Crypto Market Monitor",
+          "description": "Separate crypto monitoring module for 24/7 markets",
+          "type": "code",
+          "estimated_hours": 2,
+          "group": "researcher",
+          "dependencies": ["RES-006"]
+        },
+        {
+          "task_id": "RES-008",
+          "title": "Researcher OpenClaw Tools",
+          "description": "Define OpenClaw tool definitions for researcher agent",
+          "type": "config",
+          "estimated_hours": 2,
+          "group": "researcher",
+          "dependencies": ["ENV-010"]
+        },
+        {
+          "task_id": "RES-009",
+          "title": "Researcher E2E Testing",
+          "description": "End-to-end testing of researcher agent",
+          "type": "test",
+          "estimated_hours": 3,
+          "group": "researcher",
+          "dependencies": ["RES-001"]
+        },
+        {
+          "task_id": "QNT-001",
+          "title": "Quant System Prompt",
+          "description": "Write comprehensive system prompt for quant agent",
+          "type": "prompt",
+          "estimated_hours": 2,
+          "group": "quant",
+          "dependencies": []
+        },
+        {
+          "task_id": "QNT-002",
+          "title": "Signal Generator",
+          "description": "Implement technical analysis signal generator",
+          "type": "code",
+          "estimated_hours": 4,
+          "group": "quant",
+          "dependencies": ["ENV-007"]
+        },
+        {
+          "task_id": "QNT-003",
+          "title": "Signal Validation",
+          "description": "Validate signals against watchlist and criteria",
+          "type": "code",
+          "estimated_hours": 2,
+          "group": "quant",
+          "dependencies": ["QNT-002", "RES-006"]
+        },
+        {
+          "task_id": "QNT-004",
+          "title": "Options Chain Analysis",
+          "description": "Analyze options chains (delta, gamma, IV)",
+          "type": "code",
+          "estimated_hours": 3,
+          "group": "quant",
+          "dependencies": ["QNT-002"]
+        },
+        {
+          "task_id": "QNT-005",
+          "title": "Risk/Reward Calculator",
+          "description": "Calculate risk/reward for each signal",
+          "type": "code",
+          "estimated_hours": 2,
+          "group": "quant",
+          "dependencies": ["QNT-002"]
+        },
+        {
+          "task_id": "QNT-006",
+          "title": "Confluence Factor Analyzer",
+          "description": "Build confluence factor scoring system",
+          "type": "code",
+          "estimated_hours": 2,
+          "group": "quant",
+          "dependencies": ["QNT-002"]
+        },
+        {
+          "task_id": "QNT-007",
+          "title": "Signal Persistence Layer",
+          "description": "Save signals to SQLite signals table",
+          "type": "code",
+          "estimated_hours": 1.5,
+          "group": "quant",
+          "dependencies": ["ENV-002"]
+        },
+        {
+          "task_id": "QNT-008",
+          "title": "Crypto Signal Detection",
+          "description": "Crypto-specific signal detection logic",
+          "type": "code",
+          "estimated_hours": 2,
+          "group": "quant",
+          "dependencies": ["QNT-002"]
+        },
+        {
+          "task_id": "QNT-009",
+          "title": "Quant OpenClaw Tools",
+          "description": "Define OpenClaw tool definitions for quant agent",
+          "type": "config",
+          "estimated_hours": 2,
+          "group": "quant",
+          "dependencies": ["ENV-010"]
+        },
+        {
+          "task_id": "QNT-010",
+          "title": "Quant E2E Testing",
+          "description": "End-to-end testing of quant agent",
+          "type": "test",
+          "estimated_hours": 3,
+          "group": "quant",
+          "dependencies": ["QNT-001"]
+        },
+        {
+          "task_id": "EXC-001",
+          "title": "Executor System Prompt",
+          "description": "Write comprehensive system prompt for executor agent",
+          "type": "prompt",
+          "estimated_hours": 2,
+          "group": "executor",
+          "dependencies": []
+        },
+        {
+          "task_id": "EXC-002",
+          "title": "Pre-Execution Validation Pipeline",
+          "description": "Build 6-step validation pipeline",
+          "type": "code",
+          "estimated_hours": 3,
+          "group": "executor",
+          "dependencies": ["ENV-006"]
+        },
+        {
+          "task_id": "EXC-003",
+          "title": "Tiered Circuit Breaker Logic",
+          "description": "Implement 5%/10%/15% tiered circuit breakers",
+          "type": "code",
+          "estimated_hours": 4,
+          "group": "executor",
+          "dependencies": ["EXC-002"]
+        },
+        {
+          "task_id": "EXC-004",
+          "title": "Position Sizing Enforcer",
+          "description": "Enforce 50% daily and 10% per-trade limits",
+          "type": "code",
+          "estimated_hours": 2,
+          "group": "executor",
+          "dependencies": ["ENV-008"]
+        },
+        {
+          "task_id": "EXC-005",
+          "title": "Alpaca Order Placement",
+          "description": "Implement order execution with error handling",
+          "type": "code",
+          "estimated_hours": 3,
+          "group": "executor",
+          "dependencies": ["ENV-006"]
+        },
+        {
+          "task_id": "EXC-006",
+          "title": "Discord Trade Notifications",
+          "description": "Post all trade events to Discord",
+          "type": "code",
+          "estimated_hours": 2,
+          "group": "executor",
+          "dependencies": ["ENV-009"]
+        },
+        {
+          "task_id": "EXC-007",
+          "title": "Recap Generators",
+          "description": "Daily/weekly/monthly/quarterly recap generators",
+          "type": "code",
+          "estimated_hours": 4,
+          "group": "executor",
+          "dependencies": ["ENV-002"]
+        },
+        {
+          "task_id": "EXC-008",
+          "title": "Trade Logging & PnL Tracking",
+          "description": "Comprehensive trade logging and PnL calculation",
+          "type": "code",
+          "estimated_hours": 2,
+          "group": "executor",
+          "dependencies": ["ENV-002"]
+        },
+        {
+          "task_id": "EXC-009",
+          "title": "Executor OpenClaw Tools",
+          "description": "Define OpenClaw tool definitions for executor agent",
+          "type": "config",
+          "estimated_hours": 2,
+          "group": "executor",
+          "dependencies": ["ENV-010"]
+        },
+        {
+          "task_id": "EXC-010",
+          "title": "Executor E2E Testing",
+          "description": "End-to-end testing of executor agent",
+          "type": "test",
+          "estimated_hours": 3,
+          "group": "executor",
+          "dependencies": ["EXC-001"]
+        }
+      ]
+    },
+    {
+      "phase_id": "phase_3",
+      "name": "Integration & Testing",
+      "description": "Integrate all agents and run comprehensive testing",
+      "status": "blocked_until_phase_2",
+      "estimated_hours": 33,
+      "tasks": [
+        {
+          "task_id": "INT-001",
+          "title": "OpenClaw Agent Configurations",
+          "description": "Create 3 JSON config files for OpenClaw agents",
+          "type": "config",
+          "estimated_hours": 2,
+          "dependencies": ["RES-008", "QNT-009", "EXC-009"]
+        },
+        {
+          "task_id": "INT-002",
+          "title": "Agent-to-Agent Communication",
+          "description": "Implement briefing → signal → execution flow",
+          "type": "code",
+          "estimated_hours": 3,
+          "dependencies": ["INT-001"]
+        },
+        {
+          "task_id": "INT-003",
+          "title": "Cron Jobs Setup",
+          "description": "Configure all OpenClaw schedules and cron jobs",
+          "type": "config",
+          "estimated_hours": 1,
+          "dependencies": ["INT-001"]
+        },
+        {
+          "task_id": "INT-004",
+          "title": "Agent Dependency Management",
+          "description": "Ensure proper execution order: researcher → quant → executor",
+          "type": "code",
+          "estimated_hours": 2,
+          "dependencies": ["INT-002"]
+        },
+        {
+          "task_id": "INT-005",
+          "title": "Integration Test Suite",
+          "description": "Comprehensive integration tests for all agent interactions",
+          "type": "test",
+          "estimated_hours": 4,
+          "dependencies": ["INT-004"]
+        },
+        {
+          "task_id": "INT-006",
+          "title": "Paper Trading Simulation",
+          "description": "1 week backtest + 1 week live paper trading",
+          "type": "validation",
+          "estimated_hours": 8,
+          "dependencies": ["INT-005"]
+        },
+        {
+          "task_id": "INT-007",
+          "title": "Monitoring Dashboard",
+          "description": "Create monitoring dashboard (or use Discord as UI)",
+          "type": "ui",
+          "estimated_hours": 4,
+          "dependencies": ["INT-006"]
+        },
+        {
+          "task_id": "INT-008",
+          "title": "User Documentation",
+          "description": "Write comprehensive runbook and user guide",
+          "type": "docs",
+          "estimated_hours": 3,
+          "dependencies": ["INT-006"]
+        },
+        {
+          "task_id": "INT-009",
+          "title": "Security Audit",
+          "description": "Audit API keys, credentials, permissions",
+          "type": "security",
+          "estimated_hours": 2,
+          "dependencies": ["INT-008"]
+        },
+        {
+          "task_id": "INT-010",
+          "title": "Final System Test & Go-Live",
+          "description": "Final testing and go-live preparation",
+          "type": "release",
+          "estimated_hours": 4,
+          "dependencies": ["INT-009"]
+        }
+      ]
+    }
+  ],
+  
+  "assignment_rules": {
+    "max_concurrent_tasks_per_agent": 3,
+    "allow_cross_agent_dependencies": true,
+    "require_code_review": true,
+    "test_requirement": "unit_tests_required",
+    "parallel_execution": {
+      "phase_1": {
+        "can_parallelize": true,
+        "max_parallel": 5,
+        "strategy": "independent_tasks"
+      },
+      "phase_2": {
+        "can_parallelize": true,
+        "max_parallel": 3,
+        "strategy": "agent_groups",
+        "groups": ["researcher", "quant", "executor"]
+      },
+      "phase_3": {
+        "can_parallelize": true,
+        "max_parallel": 3,
+        "strategy": "sequential_with_validation"
+      }
+    }
+  },
+  
+  "output": {
+    "discord_channel": "1477961046093336678",
+    "log_level": "verbose",
+    "report_frequency": "daily",
+    "report_format": "markdown"
+  },
+  
+  "quality_gates": {
+    "phase_1_complete": [
+      ">80% unit test coverage",
+      "All foundation modules pass tests",
+      "Database schema validated"
+    ],
+    "phase_2_complete": [
+      "All 3 agents pass E2E tests",
+      "Signal generation accuracy >60%",
+      "Circuit breaker tested with simulation"
+    ],
+    "phase_3_complete": [
+      "Paper trading 1 week complete",
+      "No critical bugs",
+      "Documentation complete"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "RED",
+  "timestamp": "2026-03-26T15:20:00Z",
+  "reason": "Watcher down - manual intervention required",
+  "trading_halted": true,
+  "new_entries_allowed": false,
+  "exits_only": true,
+  "portfolio_summary": {
+    "active_positions": 6,
+    "cash": 135.84,
+    "daily_pnl": -10.81,
+    "daily_pnl_percent": -1.26
+  },
+  "active_positions": [
+    {"symbol": "CELER", "pnl": -0.18, "pnl_percent": 0.0},
+    {"symbol": "VET", "pnl": -0.06, "pnl_percent": 0.0},
+    {"symbol": "AUDIO", "pnl": -0.01, "pnl_percent": 0.0},
+    {"symbol": "LRC", "pnl": -0.01, "pnl_percent": 0.0},
+    {"symbol": "CELER", "pnl": -0.01, "pnl_percent": 0.0},
+    {"symbol": "LRC", "pnl": -0.01, "pnl_percent": 0.0}
+  ],
+  "actions_required": [
+    "Investigate watcher issue",
+    "Manual intervention required",
+    "Monitor existing positions for exit opportunities only"
+  ]
+}

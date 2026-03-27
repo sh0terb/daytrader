@@ -1,0 +1,145 @@
+{
+  "timestamp": "2026-03-20T10:40:35Z",
+  "equity": 917.95,
+  "cash": 228.92,
+  "buying_power": 228.92,
+  "market_status": "OVERNIGHT",
+  "circuit_breaker": {
+    "status": "GREEN",
+    "can_trade": true,
+    "reason": "Equity above minimum threshold ($917.95 > $500)"
+  },
+  "positions": {
+    "BONKUSD": {
+      "symbol": "BONKUSD",
+      "qty": 1842,
+      "avg_price": 0.0212,
+      "current_price": 0.02116,
+      "unrealized_pnl": -0.21,
+      "unrealized_pnl_pct": -0.17,
+      "momentum_15m": 0.0,
+      "momentum_1h": 0.5
+    },
+    "DOGEUSD": {
+      "symbol": "DOGEUSD",
+      "qty": 29,
+      "avg_price": 0.168,
+      "current_price": 0.17154,
+      "unrealized_pnl": 0.61,
+      "unrealized_pnl_pct": 2.1,
+      "momentum_15m": 0.02,
+      "momentum_1h": 0.43
+    },
+    "LINKUSD": {
+      "symbol": "LINKUSD",
+      "qty": 4,
+      "avg_price": 15.0,
+      "current_price": 14.76,
+      "unrealized_pnl": -0.96,
+      "unrealized_pnl_pct": -1.57,
+      "momentum_15m": 0.05,
+      "momentum_1h": 0.37
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "qty": 0.5,
+      "avg_price": 390.0,
+      "current_price": 379.12,
+      "unrealized_pnl": -5.44,
+      "unrealized_pnl_pct": -2.79,
+      "momentum_15m": 0.0,
+      "momentum_1h": 0.0,
+      "tradeable": false,
+      "tradeable_note": "Stock market closed for overnight session"
+    },
+    "NFLX": {
+      "symbol": "NFLX",
+      "qty": 0.5,
+      "avg_price": 660.0,
+      "current_price": 634.92,
+      "unrealized_pnl": -12.54,
+      "unrealized_pnl_pct": -3.8,
+      "momentum_15m": 0.0,
+      "momentum_1h": 0.0,
+      "tradeable": false,
+      "tradeable_note": "Stock market closed for overnight session"
+    },
+    "PEPEUSD": {
+      "symbol": "PEPEUSD",
+      "qty": 14800,
+      "avg_price": 0.000012,
+      "current_price": 0.00001202,
+      "unrealized_pnl": 0.22,
+      "unrealized_pnl_pct": 0.15,
+      "momentum_15m": 0.0,
+      "momentum_1h": 0.44
+    },
+    "SOLUSD": {
+      "symbol": "SOLUSD",
+      "qty": 2,
+      "avg_price": 145.0,
+      "current_price": 145.54,
+      "unrealized_pnl": 0.74,
+      "unrealized_pnl_pct": 0.37,
+      "momentum_15m": 0.11,
+      "momentum_1h": 0.5
+    }
+  },
+  "analysis_summary": {
+    "total_unrealized_pnl": -18.58,
+    "best_performer": {
+      "symbol": "DOGEUSD",
+      "gain_pct": 2.1
+    },
+    "worst_performer": {
+      "symbol": "NFLX",
+      "loss_pct": 3.8
+    },
+    "sell_signals_count": 0,
+    "buy_signals_count": 5,
+    "hold_signals_count": 5
+  },
+  "news_sentiment": {
+    "market_broad": "BEARISH",
+    "reason": "Iran tensions, triple witching, S&P futures down",
+    "bullish_assets": ["ETH", "DOGE"],
+    "bearish_assets": ["BROAD_MARKET"]
+  },
+  "recommendations": {
+    "action": "OPPORTUNISTIC_BUY",
+    "max_position_size": 91.80,
+    "max_total_investment": 458.98,
+    "priority_buys": [
+      {
+        "rank": 1,
+        "symbol": "SHIBUSD",
+        "max_shares": 15662,
+        "reason": "Strong momentum: 15m +0.34%, 1h +0.86%. Leading daily gainers at +3.27%"
+      },
+      {
+        "rank": 2,
+        "symbol": "POLUSD",
+        "max_shares": 940,
+        "reason": "Strong momentum: 15m +0.31%, 1h +0.91%. Rallying +2.25% daily"
+      },
+      {
+        "rank": 3,
+        "symbol": "RENDERUSD",
+        "max_shares": 53,
+        "reason": "Good momentum: 15m +0.24%, 1h +0.75%. +2.68% daily rally"
+      }
+    ],
+    "partial_profit_target": {
+      "symbol": "DOGEUSD",
+      "action": "SELL_50%",
+      "current_gain": "2.1%",
+      "target_exit": "3.0%"
+    },
+    "warnings": [
+      "Iran tensions elevated - geopolitical risk",
+      "Triple witching day - increased volatility expected",
+      "Stock positions MSFT and NFLX cannot be modified until market open",
+      "Total portfolio loss of -$18.58 requires recovery focus"
+    ]
+  }
+}

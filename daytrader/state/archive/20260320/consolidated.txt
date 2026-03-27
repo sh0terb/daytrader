@@ -1,0 +1,887 @@
+{
+  "timestamp": "2026-03-18T17:10:42.371122+00:00",
+  "last_heartbeat": "2026-03-18T17:10:02Z",
+  "source": "alpaca_paper_api",
+  "account": {
+    "equity": 945.13,
+    "cash": 30.74,
+    "buying_power": 30.74
+  },
+  "positions": {
+    "BONKUSD": {
+      "symbol": "BONKUSD",
+      "quantity": 30365296.803639,
+      "entry_price": 6.56e-06,
+      "current_price": 6.63e-06,
+      "market_value": 186.139269,
+      "unrealized_pnl": -13.057078,
+      "unrealized_pnl_pct": 0.0106707317073171,
+      "momentum_15m": 0.38,
+      "momentum_1h": -0.23
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "quantity": 1,
+      "entry_price": 398.57,
+      "current_price": 392.8068,
+      "market_value": 392.73,
+      "unrealized_pnl": -5.84,
+      "unrealized_pnl_pct": -1.47,
+      "momentum_15m": 0.0,
+      "momentum_1h": 0.0
+    },
+    "MSTR": {
+      "symbol": "MSTR",
+      "quantity": 0.078226,
+      "entry_price": 143.892,
+      "current_price": 140.995,
+      "market_value": 11.031039,
+      "unrealized_pnl": -0.225057,
+      "unrealized_pnl_pct": -2,
+      "momentum_15m": 0.0,
+      "momentum_1h": 0.0
+    },
+    "NFLX": {
+      "symbol": "NFLX",
+      "quantity": 0.062644,
+      "entry_price": 95.068,
+      "current_price": 94.635,
+      "market_value": 5.928941,
+      "unrealized_pnl": -0.026499,
+      "unrealized_pnl_pct": -0.45,
+      "momentum_15m": 0.0,
+      "momentum_1h": 0.0
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "quantity": 0.292859,
+      "entry_price": 184.02797,
+      "current_price": 182.095,
+      "market_value": 53.32816,
+      "unrealized_pnl": -0.566087,
+      "unrealized_pnl_pct": -1.05,
+      "momentum_15m": 0.0,
+      "momentum_1h": 0.0
+    },
+    "PEPEUSD": {
+      "symbol": "PEPEUSD",
+      "quantity": 50125628.1406965,
+      "entry_price": 3.98e-06,
+      "current_price": 3.68e-06,
+      "market_value": 172.833166,
+      "unrealized_pnl": -26.666834,
+      "unrealized_pnl_pct": -0.07537688442211057,
+      "momentum_15m": 0.0,
+      "momentum_1h": 0.27
+    },
+    "SHIBUSD": {
+      "symbol": "SHIBUSD",
+      "quantity": 16051057.103459,
+      "entry_price": 6.22e-06,
+      "current_price": 6.05e-06,
+      "market_value": 92.454089,
+      "unrealized_pnl": -7.383486,
+      "unrealized_pnl_pct": -0.027331189710610944,
+      "momentum_15m": 0.17,
+      "momentum_1h": -0.17
+    }
+  },
+  "prices": {},
+  "price_changes_24h": {},
+  "circuit_breaker": {
+    "tier": "green",
+    "current_equity": 945.13,
+    "can_trade": true
+  },
+  "market_status": "OPEN",
+  "markets": {
+    "crypto": {
+      "BTCUSD": {
+        "price": 73882.33,
+        "momentum_15m": 0.08,
+        "momentum_1h": -0.08
+      },
+      "ETHUSD": {
+        "price": 2324.415,
+        "momentum_15m": 0.12,
+        "momentum_1h": 0.2
+      },
+      "SOLUSD": {
+        "price": 94.55865,
+        "momentum_15m": -0.02,
+        "momentum_1h": -0.14
+      },
+      "DOTUSD": {
+        "price": 1.63135,
+        "momentum_15m": -0.01,
+        "momentum_1h": 0.51
+      },
+      "ARBUSD": {
+        "price": 0.1078835,
+        "momentum_15m": -0.01,
+        "momentum_1h": -0.2
+      },
+      "DOGEUSD": {
+        "price": 0.1001325,
+        "momentum_15m": -0.0,
+        "momentum_1h": -0.13
+      },
+      "HYPEUSD": {
+        "price": 41.1395,
+        "momentum_15m": 0.23,
+        "momentum_1h": -0.43
+      },
+      "BONKUSD": {
+        "price": 6.63e-06,
+        "momentum_15m": 0.38,
+        "momentum_1h": -0.23
+      },
+      "WIFUSD": {
+        "price": 0.18758,
+        "momentum_15m": 0.28,
+        "momentum_1h": -0.6
+      },
+      "UNIUSD": {
+        "price": 3.96545,
+        "momentum_15m": 0.07,
+        "momentum_1h": 0.17
+      },
+      "SUSHIUSD": {
+        "price": 0.22055,
+        "momentum_15m": 0.05,
+        "momentum_1h": -0.24
+      },
+      "UNIUSDT": {
+        "price": 3.965465,
+        "momentum_15m": 0.14,
+        "momentum_1h": 0.21
+      },
+      "UNIUSDC": {
+        "price": 3.96713,
+        "momentum_15m": 0.13,
+        "momentum_1h": 0.22
+      },
+      "SUSHIUSDT": {
+        "price": 0.220515,
+        "momentum_15m": 0.04,
+        "momentum_1h": -0.29
+      },
+      "SUSHIUSDC": {
+        "price": 0.220595,
+        "momentum_15m": 0.07,
+        "momentum_1h": -0.26
+      },
+      "DOGEUSDC": {
+        "price": 0.1001205,
+        "momentum_15m": 0.01,
+        "momentum_1h": -0.15
+      },
+      "DOGEUSDT": {
+        "price": 0.100099,
+        "momentum_15m": -0.03,
+        "momentum_1h": -0.19
+      },
+      "BATUSDC": {
+        "price": 0.1064625,
+        "momentum_15m": 0.12,
+        "momentum_1h": -0.23
+      },
+      "BATUSD": {
+        "price": 0.106491,
+        "momentum_15m": 0.18,
+        "momentum_1h": -0.17
+      },
+      "LINKUSD": {
+        "price": 9.808040404,
+        "momentum_15m": -0.06,
+        "momentum_1h": 0.01
+      },
+      "LINKUSDT": {
+        "price": 9.8188,
+        "momentum_15m": 0.09,
+        "momentum_1h": 0.15
+      },
+      "LINKUSDC": {
+        "price": 9.82145,
+        "momentum_15m": 0.11,
+        "momentum_1h": 0.15
+      },
+      "ONDOUSD": {
+        "price": 0.2802,
+        "momentum_15m": 0.1,
+        "momentum_1h": -0.44
+      },
+      "ADAUSD": {
+        "price": 0.28845,
+        "momentum_15m": 0.16,
+        "momentum_1h": -0.32
+      },
+      "AVAXUSDC": {
+        "price": 10.2106,
+        "momentum_15m": -0.07,
+        "momentum_1h": -0.02
+      },
+      "PEPEUSD": {
+        "price": 3.68e-06,
+        "momentum_15m": 0.0,
+        "momentum_1h": 0.27
+      },
+      "SHIBUSD": {
+        "price": 6.05e-06,
+        "momentum_15m": 0.17,
+        "momentum_1h": -0.17
+      },
+      "MSFT": {
+        "price": 392.8068,
+        "momentum_15m": 0.0,
+        "momentum_1h": 0.0
+      },
+      "MSTR": {
+        "price": 140.995,
+        "momentum_15m": 0.0,
+        "momentum_1h": 0.0
+      },
+      "NFLX": {
+        "price": 94.635,
+        "momentum_15m": 0.0,
+        "momentum_1h": 0.0
+      },
+      "NVDA": {
+        "price": 182.095,
+        "momentum_15m": 0.0,
+        "momentum_1h": 0.0
+      }
+    },
+    "stocks": {}
+  },
+  "scalp_opportunities": []
+}{
+  "timestamp": "2026-03-18T17:10:06.557361+00:00",
+  "market_open": true,
+  "crypto": {
+    "symbols": [
+      "BTC/USD",
+      "ETH/USD",
+      "SOL/USD",
+      "DOT/USD",
+      "ARB/USD",
+      "DOGE/USD",
+      "HYPE/USD",
+      "BONK/USD",
+      "WIF/USD",
+      "UNI/USD",
+      "SUSHI/USD",
+      "UNI/USDT",
+      "UNI/USDC",
+      "SUSHI/USDT",
+      "SUSHI/USDC",
+      "DOGE/USDC",
+      "DOGE/USDT",
+      "BAT/USDC",
+      "BAT/USD",
+      "LINK/USD",
+      "LINK/USDT",
+      "LINK/USDC",
+      "ONDO/USD",
+      "ADA/USD",
+      "AVAX/USDC",
+      "PEPE/USD",
+      "SHIB/USD"
+    ],
+    "count": 27,
+    "movers": {
+      "gainers": [
+        {
+          "symbol": "HYPE/USD",
+          "change_pct": 3.94,
+          "price": 42.8005,
+          "volume": 0
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "BONK/USD",
+          "change_pct": -8.66,
+          "price": 6.065e-06,
+          "volume": 0
+        },
+        {
+          "symbol": "WIF/USD",
+          "change_pct": -7.7,
+          "price": 0.174179,
+          "volume": 0
+        },
+        {
+          "symbol": "UNI/USD",
+          "change_pct": -7.63,
+          "price": 3.656315,
+          "volume": 0
+        },
+        {
+          "symbol": "SUSHI/USD",
+          "change_pct": -7.61,
+          "price": 0.204494,
+          "volume": 0
+        },
+        {
+          "symbol": "UNI/USDT",
+          "change_pct": -7.6,
+          "price": 3.65665,
+          "volume": 0
+        },
+        {
+          "symbol": "UNI/USDC",
+          "change_pct": -7.6,
+          "price": 3.65694,
+          "volume": 0
+        },
+        {
+          "symbol": "SUSHI/USDT",
+          "change_pct": -7.56,
+          "price": 0.2044815,
+          "volume": 0
+        },
+        {
+          "symbol": "SUSHI/USDC",
+          "change_pct": -7.53,
+          "price": 0.2045335,
+          "volume": 0
+        },
+        {
+          "symbol": "DOGE/USDC",
+          "change_pct": -6.77,
+          "price": 0.0934155,
+          "volume": 0
+        },
+        {
+          "symbol": "DOGE/USDT",
+          "change_pct": -6.77,
+          "price": 0.0934065,
+          "volume": 0
+        }
+      ]
+    }
+  },
+  "stocks": {
+    "symbols": [
+      "SPY",
+      "QQQ",
+      "NVDA",
+      "TSLA",
+      "AAPL",
+      "SWMR",
+      "AIM",
+      "SES.WS",
+      "FLYX.WS",
+      "NVVEW",
+      "LBGJ",
+      "SLXNW",
+      "SBXE.WS",
+      "GRMLW",
+      "DSX.WS",
+      "ARTL",
+      "BURU",
+      "IINNW",
+      "WGSWW",
+      "VEEE",
+      "BNAIW",
+      "CGTL",
+      "PERF",
+      "EVTV",
+      "VIVO",
+      "WNW",
+      "HUBCZ",
+      "NPT",
+      "IAUX.WS",
+      "CREG",
+      "BUI.RT",
+      "GEMG",
+      "GAB.RT",
+      "VHUB",
+      "CING",
+      "BIAFW",
+      "LNAI",
+      "PERF.WS",
+      "XFLH.RT",
+      "SWAGW",
+      "TGEN",
+      "CANG",
+      "MDCXW",
+      "OIMAW",
+      "MASK",
+      "MSFT",
+      "MSTR",
+      "NFLX"
+    ],
+    "count": 48,
+    "movers": {
+      "gainers": [
+        {
+          "symbol": "SWMR",
+          "change_pct": 84.16,
+          "price": 57.09,
+          "volume": 0
+        },
+        {
+          "symbol": "AIM",
+          "change_pct": 73.38,
+          "price": 1.231,
+          "volume": 0
+        },
+        {
+          "symbol": "SES.WS",
+          "change_pct": 57.98,
+          "price": 0.1188,
+          "volume": 0
+        },
+        {
+          "symbol": "FLYX.WS",
+          "change_pct": 57.17,
+          "price": 0.4253,
+          "volume": 0
+        },
+        {
+          "symbol": "NVVEW",
+          "change_pct": 51.95,
+          "price": 0.0117,
+          "volume": 0
+        },
+        {
+          "symbol": "LBGJ",
+          "change_pct": 44.3,
+          "price": 0.0443,
+          "volume": 0
+        },
+        {
+          "symbol": "SLXNW",
+          "change_pct": 40.35,
+          "price": 0.024,
+          "volume": 0
+        },
+        {
+          "symbol": "SBXE.WS",
+          "change_pct": 37.54,
+          "price": 0.3609,
+          "volume": 0
+        },
+        {
+          "symbol": "GRMLW",
+          "change_pct": 35.7,
+          "price": 0.168,
+          "volume": 0
+        },
+        {
+          "symbol": "DSX.WS",
+          "change_pct": 33.53,
+          "price": 0.227,
+          "volume": 0
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "WNW",
+          "change_pct": -52.98,
+          "price": 0.2025,
+          "volume": 0
+        },
+        {
+          "symbol": "HUBCZ",
+          "change_pct": -51.9,
+          "price": 0.0038,
+          "volume": 0
+        },
+        {
+          "symbol": "NPT",
+          "change_pct": -42.63,
+          "price": 9.035,
+          "volume": 0
+        },
+        {
+          "symbol": "IAUX.WS",
+          "change_pct": -42.31,
+          "price": 0.75,
+          "volume": 0
+        },
+        {
+          "symbol": "CREG",
+          "change_pct": -36.98,
+          "price": 0.7436,
+          "volume": 0
+        },
+        {
+          "symbol": "BUI.RT",
+          "change_pct": -35.84,
+          "price": 0.0111,
+          "volume": 0
+        },
+        {
+          "symbol": "GEMG",
+          "change_pct": -33.04,
+          "price": 1.1101,
+          "volume": 0
+        },
+        {
+          "symbol": "GAB.RT",
+          "change_pct": -32.47,
+          "price": 0.0052,
+          "volume": 0
+        },
+        {
+          "symbol": "VHUB",
+          "change_pct": -30.23,
+          "price": 0.8651,
+          "volume": 0
+        },
+        {
+          "symbol": "CING",
+          "change_pct": -30.1,
+          "price": 8.15,
+          "volume": 0
+        }
+      ]
+    }
+  }
+}{
+  "timestamp": "2026-03-18T17:00:08.109742+00:00",
+  "source_status": {
+    "alpaca_news": "ok",
+    "coingecko_trending": "ok",
+    "coingecko_global": "ok"
+  },
+  "news": [
+    {
+      "source": "alpaca",
+      "headline": "B. Riley Securities Maintains Buy on ClearPoint Neuro, Raises Price Target to $20",
+      "summary": "",
+      "symbols": [
+        "CLPT"
+      ],
+      "url": "https://www.benzinga.com/news/26/03/51332552/b-riley-securities-maintains-buy-on-clearpoint-neuro-raises-price-target-to-20",
+      "created_at": "2026-03-18T16:54:35Z",
+      "author": "Benzinga Newsdesk"
+    },
+    {
+      "source": "alpaca",
+      "headline": "HC Wainwright & Co. Maintains Buy on Fold Holdings, Lowers Price Target to $3",
+      "summary": "",
+      "symbols": [
+        "FLD"
+      ],
+      "url": "https://www.benzinga.com/news/26/03/51332501/hc-wainwright-co-maintains-buy-on-fold-holdings-lowers-price-target-to-3",
+      "created_at": "2026-03-18T16:53:03Z",
+      "author": "Benzinga Newsdesk"
+    },
+    {
+      "source": "alpaca",
+      "headline": "These Analysts Revise Their Forecasts On Trevi Therapeutics Following Q4 Earnings",
+      "summary": "Trevi Therapeutics reported a smaller loss in Q4, beating analyst estimates. Share price fell 2.5%. Analysts have mixed opinions on buying TRVI stock.",
+      "symbols": [
+        "TRVI"
+      ],
+      "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/03/51332475/these-analysts-revise-their-forecasts-on-trevi-therapeutics-following-q4-earnings",
+      "created_at": "2026-03-18T16:52:33Z",
+      "author": "Avi Kapoor"
+    },
+    {
+      "source": "alpaca",
+      "headline": "Barrick Mining Stock Slips Amid Weaker Gold Prices",
+      "summary": "Barrick Mining Corp (NYSE:B) shares are under pressure Wednesday as gold and silver prices retreat sharply and the U.S. dollar strengthens.",
+      "symbols": [
+        "B"
+      ],
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/03/51332466/barrick-mining-stock-slips-amid-weaker-gold-prices",
+      "created_at": "2026-03-18T16:52:27Z",
+      "author": "Evette Mitkov"
+    },
+    {
+      "source": "alpaca",
+      "headline": "'FAA Clears Boeing 777-9 To Begin First Part Of TIA Phase 4 Certification Trials' - Air Current",
+      "summary": "",
+      "symbols": [
+        "BA"
+      ],
+      "url": "https://www.benzinga.com/news/26/03/51332464/faa-clears-boeing-777-9-to-begin-first-part-of-tia-phase-4-certification-trials-air-current",
+      "created_at": "2026-03-18T16:52:25Z",
+      "author": "Benzinga Newsdesk"
+    },
+    {
+      "source": "alpaca",
+      "headline": "B. Riley Securities Maintains Buy on Perspective Therapeutics, Raises Price Target to $13",
+      "summary": "",
+      "symbols": [
+        "CATX"
+      ],
+      "url": "https://www.benzinga.com/news/26/03/51332418/b-riley-securities-maintains-buy-on-perspective-therapeutics-raises-price-target-to-13",
+      "created_at": "2026-03-18T16:51:08Z",
+      "author": "Benzinga Newsdesk"
+    },
+    {
+      "source": "alpaca",
+      "headline": "Fidelity Sees Calm During Private Credit Frenzy, 'Remains A Compelling Asset Class'",
+      "summary": "Private credit remains a &#34;compelling asset class,&#34; despite recent headlines, Fidelity Investments said in a recent report.",
+      "symbols": [
+        "BLK",
+        "JPM",
+        "MS"
+      ],
+      "url": "https://www.benzinga.com/markets/private-markets/26/03/51332318/fidelity-sees-calm-during-private-credit-frenzy-remains-a-compelling-asset-class",
+      "created_at": "2026-03-18T16:49:44Z",
+      "author": "Caroline Ryan"
+    },
+    {
+      "source": "alpaca",
+      "headline": "Baidu Stock Surges As AI Cloud Products Become More Expensive",
+      "summary": "Baidu expects to increase prices soon. Some AI cloud products will rise by up to 30%. These changes start next month.",
+      "symbols": [
+        "BABA",
+        "BIDU",
+        "NVDA"
+      ],
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/03/51332299/baidu-stock-surges-ai-cloud-products-expensive",
+      "created_at": "2026-03-18T16:49:22Z",
+      "author": "Kaustubh Bagalkote"
+    },
+    {
+      "source": "alpaca",
+      "headline": "B. Riley Securities Maintains Buy on Perpetua Resources, Raises Price Target to $40",
+      "summary": "",
+      "symbols": [
+        "PPTA"
+      ],
+      "url": "https://www.benzinga.com/news/26/03/51332284/b-riley-securities-maintains-buy-on-perpetua-resources-raises-price-target-to-40",
+      "created_at": "2026-03-18T16:49:06Z",
+      "author": "Benzinga Newsdesk"
+    },
+    {
+      "source": "alpaca",
+      "headline": "What's Going On With General Mills Stock Today?",
+      "summary": "General Mills stock slipped after the company posted an earnings miss, weaker organic sales and margin pressure despite reaffirming full-year guidance.",
+      "symbols": [
+        "GIS"
+      ],
+      "url": "https://www.benzinga.com/markets/earnings/26/03/51332248/whats-going-on-with-general-mills-stock-today",
+      "created_at": "2026-03-18T16:47:57Z",
+      "author": "Nabaparna Bhattacharya"
+    },
+    {
+      "source": "alpaca",
+      "headline": "Why Strategy (MSTR) Stock Is Sliding Wednesday",
+      "summary": "Strategy Inc Class A (NASDAQ:MSTR) shares are trading lower Wednesday amid a drop in the price of Bitcoin ",
+      "symbols": [
+        "BTCUSD",
+        "MSTR"
+      ],
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/03/51331623/why-strategy-mstr-stock-is-sliding-wednesday",
+      "created_at": "2026-03-18T16:32:34Z",
+      "author": "Henry Khederian"
+    },
+    {
+      "source": "alpaca",
+      "headline": "'Crypto exchange Kraken freezes multibillion-dollar IPO plan due to difficult market conditions'- CoinDesk",
+      "summary": "",
+      "symbols": [
+        "BTCUSD",
+        "ETHUSD"
+      ],
+      "url": "https://www.benzinga.com/news/26/03/51328663/crypto-exchange-kraken-freezes-multibillion-dollar-ipo-plan-due-to-difficult-market-conditions-coind",
+      "created_at": "2026-03-18T15:20:08Z",
+      "author": "Benzinga Newsdesk"
+    },
+    {
+      "source": "alpaca",
+      "headline": "Strategy Just 23,000 Bitcoin Away From Surpassing BlackRock As Largest Holder",
+      "summary": "Strategy (NASDAQ:MSTR) holds 761,068 Bitcoin ",
+      "symbols": [
+        "BLK",
+        "BTCUSD",
+        "IBIT",
+        "MSTR"
+      ],
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/03/51328445/strategy-just-23000-bitcoin-away-from-surpassing-blackrock-as-largest-holder",
+      "created_at": "2026-03-18T15:15:43Z",
+      "author": "Parshwa Turakhiya"
+    },
+    {
+      "source": "alpaca",
+      "headline": "Why Galaxy Digital Stock Is Falling Today As Bitcoin Drops",
+      "summary": "Galaxy Digital Inc (NASDAQ:GLXY) shares are trading lower Wednesday morning amid a drop in the price of Bitcoin ",
+      "symbols": [
+        "BTCUSD",
+        "GLXY"
+      ],
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/03/51327204/why-galaxy-digital-stock-is-falling-today-as-bitcoin-drops",
+      "created_at": "2026-03-18T14:45:54Z",
+      "author": "Henry Khederian"
+    },
+    {
+      "source": "alpaca",
+      "headline": "Bitcoin May Drop 30%\u201340% Before A 'True Bottom,' Trader Warns",
+      "summary": "Bitcoin (CRYPTO: BTC) is holding above $70,000 for now, but prominent analyst Trader Mayne foresees a broader macro downturn.",
+      "symbols": [
+        "BTCUSD"
+      ],
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/03/51326831/bitcoin-may-drop-30-40-before-a-true-bottom-trader-warns",
+      "created_at": "2026-03-18T14:36:14Z",
+      "author": "Khyathi Dalal"
+    },
+    {
+      "source": "alpaca",
+      "headline": "Bitcoin Down 2% After $75,000 Rejection: Why Is It Going Down?",
+      "summary": "Bitcoin (CRYPTO: BTC) has been unable to durably break $75,000 despite landmark SEC and CFTC joint guidance clarifying crypto token classifications and seven consecuti",
+      "symbols": [
+        "BTCUSD",
+        "FBTC",
+        "IBIT"
+      ],
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/03/51323275/bitcoin-down-2-after-75000-rejection-why-is-it-going-down",
+      "created_at": "2026-03-18T13:07:55Z",
+      "author": "Parshwa Turakhiya"
+    },
+    {
+      "source": "alpaca",
+      "headline": "Stock Market Today: Dow, S&P 500 Futures Fall As Wholesale Prices Tick Up In Feb And Fed Decision Looms\u2014 Lululemon, CF Industries In Focus (UPDATED)",
+      "summary": "(Editor\u2019s note: The future prices of benchmark tracking ETFs, the lede, and the headline were updated in the story.)\n\n\n\nU.S. stock futures pared gains to decline on Wednesday following Tuesday\u2019s posit",
+      "symbols": [
+        "BTCUSD",
+        "CF",
+        "KKR",
+        "LULU",
+        "MU",
+        "NFE",
+        "QQQ",
+        "SPY"
+      ],
+      "url": "https://www.benzinga.com/markets/equities/26/03/51318131/stock-market-today-dow-jones-sp-500-futures-rise-ahead-of-jerome-powells-speech-lululemon-cf-industries-new-fortress-energy-in-focus",
+      "created_at": "2026-03-18T12:42:55Z",
+      "author": "Rishabh Mishra"
+    },
+    {
+      "source": "alpaca",
+      "headline": "Bitcoin Follows Previous Bear Market Pattern, Analyst Says: Here's What Happens Next",
+      "summary": "Bitcoin\u2018s (CRYPTO: BTC) rally to $76,000 follows the same pattern as the 2022 and 2018 midterm years, where February lows led to March rallies that ultimately fo",
+      "symbols": [
+        "BTCUSD"
+      ],
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/03/51321563/bitcoin-follows-previous-bear-market-pattern-analyst-says-heres-what-happens-next",
+      "created_at": "2026-03-18T12:16:13Z",
+      "author": "Parshwa Turakhiya"
+    },
+    {
+      "source": "alpaca",
+      "headline": "Bitcoin At $73,000, Ethereum, XRP, Dogecoin Stall Ahead Of Powell Press Conference",
+      "summary": "Bitcoin continues to trade around $73,000, following $199.4 million in net ETF inflows on Tuesday, while Ethereum ETFs reported $138.25 million in net inflows.\u00a0\u00a0",
+      "symbols": [
+        "BTCUSD",
+        "DOGEUSD",
+        "ETHUSD",
+        "SHIBUSD",
+        "SOLUSD",
+        "XRPUSD"
+      ],
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/03/51320643/bitcoin-at-73000-ethereum-xrp-dogecoin-stall-ahead-of-powell-press-conference",
+      "created_at": "2026-03-18T11:50:03Z",
+      "author": "Khyathi Dalal"
+    },
+    {
+      "source": "alpaca",
+      "headline": "Will Mojtaba Khamenei Fall Before Iran Reaches Truce With Trump? Here's What Prediction Market Is Saying",
+      "summary": "Bettors are split on whether Mojtaba Khamenei loses his position as Iran&#39;s Supreme Leader before an official ceasefire with the US.",
+      "symbols": [
+        "BTCUSD",
+        "DOGEUSD",
+        "POLUSD",
+        "ZECUSD"
+      ],
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/03/51317956/will-mojtaba-khamenei-fall-before-iran-reaches-truce-with-trump-heres-what-prediction-market-is-saying",
+      "created_at": "2026-03-18T09:06:42Z",
+      "author": "Aniket Verma"
+    }
+  ],
+  "trending_crypto": [
+    {
+      "name": "Katana",
+      "symbol": "KAT",
+      "market_cap_rank": 652,
+      "price_btc": 1.7951680205368945e-07,
+      "score": 0
+    },
+    {
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "market_cap_rank": 13,
+      "price_btc": 0.0005901684447545824,
+      "score": 1
+    },
+    {
+      "name": "Neiro",
+      "symbol": "NEIRO",
+      "market_cap_rank": 664,
+      "price_btc": 9.560356654962914e-10,
+      "score": 2
+    },
+    {
+      "name": "Lombard",
+      "symbol": "BARD",
+      "market_cap_rank": 223,
+      "price_btc": 8.20223304978468e-06,
+      "score": 3
+    },
+    {
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "market_cap_rank": 38,
+      "price_btc": 0.0037462038471718284,
+      "score": 4
+    },
+    {
+      "name": "Aster",
+      "symbol": "ASTER",
+      "market_cap_rank": 49,
+      "price_btc": 9.718951011325985e-06,
+      "score": 5
+    },
+    {
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "market_cap_rank": 2,
+      "price_btc": 0.030591213696650542,
+      "score": 6
+    },
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "market_cap_rank": 1,
+      "price_btc": 1.0,
+      "score": 7
+    },
+    {
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "market_cap_rank": 106,
+      "price_btc": 1.0284181664241191e-07,
+      "score": 8
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "market_cap_rank": 7,
+      "price_btc": 0.001247862818794607,
+      "score": 9
+    }
+  ],
+  "market_overview": {
+    "total_market_cap_usd": 2520888902905.4365,
+    "total_volume_24h_usd": 106618728164.76141,
+    "market_cap_change_24h_pct": -3.5638417555022595,
+    "btc_dominance": 56.59773637497387,
+    "eth_dominance": 10.442268306209462,
+    "active_cryptocurrencies": 18072
+  },
+  "headlines_summary": [
+    "B. Riley Securities Maintains Buy on ClearPoint Neuro, Raises Price Target to $20",
+    "HC Wainwright & Co. Maintains Buy on Fold Holdings, Lowers Price Target to $3",
+    "These Analysts Revise Their Forecasts On Trevi Therapeutics Following Q4 Earnings",
+    "Barrick Mining Stock Slips Amid Weaker Gold Prices",
+    "'FAA Clears Boeing 777-9 To Begin First Part Of TIA Phase 4 Certification Trials' - Air Current"
+  ]
+}

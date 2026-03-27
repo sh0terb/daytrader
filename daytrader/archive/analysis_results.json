@@ -1,0 +1,297 @@
+{
+  "current_state": {
+    "timestamp": "2026-03-17T15:15:09.156711+00:00",
+    "last_heartbeat": "2026-03-17T15:15:01Z",
+    "source": "alpaca_paper_api",
+    "account": {
+      "equity": 981.69,
+      "cash": 30.74,
+      "buying_power": 30.74
+    },
+    "positions": {
+      "BONKUSD": {
+        "symbol": "BONKUSD",
+        "quantity": 30365296.803639,
+        "entry_price": 6.56e-06,
+        "current_price": 6.665e-06,
+        "market_value": 197.374429,
+        "unrealized_pnl": -1.821918,
+        "unrealized_pnl_pct": 0.016006097560975586,
+        "momentum_15m": 0.08,
+        "momentum_1h": 0.6
+      },
+      "MSFT": {
+        "symbol": "MSFT",
+        "quantity": 1,
+        "entry_price": 398.57,
+        "current_price": 398.645,
+        "market_value": 398.67,
+        "unrealized_pnl": 0.1,
+        "unrealized_pnl_pct": 0.03,
+        "momentum_15m": 0.0,
+        "momentum_1h": 0.0
+      },
+      "MSTR": {
+        "symbol": "MSTR",
+        "quantity": 0.078226,
+        "entry_price": 143.892,
+        "current_price": 149.85,
+        "market_value": 11.719037,
+        "unrealized_pnl": 0.462941,
+        "unrealized_pnl_pct": 4.11,
+        "momentum_15m": 0.0,
+        "momentum_1h": 0.0
+      },
+      "NFLX": {
+        "symbol": "NFLX",
+        "quantity": 0.062644,
+        "entry_price": 95.068,
+        "current_price": 95.33,
+        "market_value": 5.971853,
+        "unrealized_pnl": 0.016413,
+        "unrealized_pnl_pct": 0.28,
+        "momentum_15m": 0.0,
+        "momentum_1h": 0.0
+      },
+      "NVDA": {
+        "symbol": "NVDA",
+        "quantity": 0.292859,
+        "entry_price": 184.02797,
+        "current_price": 182.63,
+        "market_value": 53.481911,
+        "unrealized_pnl": -0.412336,
+        "unrealized_pnl_pct": -0.77,
+        "momentum_15m": 0.0,
+        "momentum_1h": 0.0
+      },
+      "PEPEUSD": {
+        "symbol": "PEPEUSD",
+        "quantity": 50125628.1406965,
+        "entry_price": 3.98e-06,
+        "current_price": 3.99e-06,
+        "market_value": 186.467337,
+        "unrealized_pnl": -13.032663,
+        "unrealized_pnl_pct": 0.0025125628140703275,
+        "momentum_15m": 0.25,
+        "momentum_1h": 0.25
+      },
+      "SHIBUSD": {
+        "symbol": "SHIBUSD",
+        "quantity": 16051057.103459,
+        "entry_price": 6.22e-06,
+        "current_price": 6.225e-06,
+        "market_value": 97.269406,
+        "unrealized_pnl": -2.568169,
+        "unrealized_pnl_pct": 0.0008038585209003138,
+        "momentum_15m": 0.24,
+        "momentum_1h": 0.89
+      }
+    },
+    "prices": {},
+    "price_changes_24h": {},
+    "circuit_breaker": {
+      "tier": "green",
+      "current_equity": 981.69,
+      "can_trade": true
+    },
+    "market_status": "OPEN",
+    "markets": {
+      "crypto": {
+        "BTCUSD": {
+          "price": 75322.1025,
+          "momentum_15m": 0.4,
+          "momentum_1h": 0.81
+        },
+        "ETHUSD": {
+          "price": 2356.6,
+          "momentum_15m": 0.23,
+          "momentum_1h": 0.59
+        },
+        "SOLUSD": {
+          "price": 95.5065,
+          "momentum_15m": -0.08,
+          "momentum_1h": -0.41
+        },
+        "DOTUSD": {
+          "price": 1.6326,
+          "momentum_15m": 0.39,
+          "momentum_1h": -0.31
+        },
+        "ARBUSD": {
+          "price": 0.110942,
+          "momentum_15m": 0.11,
+          "momentum_1h": 0.54
+        },
+        "DOGEUSD": {
+          "price": 0.103235,
+          "momentum_15m": 0.29,
+          "momentum_1h": 0.43
+        },
+        "PAXGUSD": {
+          "price": 5021.190742574,
+          "momentum_15m": 0.03,
+          "momentum_1h": 0.43
+        },
+        "YFIUSDC": {
+          "price": 2714.355,
+          "momentum_15m": 0.05,
+          "momentum_1h": 0.54
+        },
+        "YFIUSD": {
+          "price": 2714.064,
+          "momentum_15m": 0.04,
+          "momentum_1h": 0.54
+        },
+        "YFIUSDT": {
+          "price": 2714.7,
+          "momentum_15m": 0.07,
+          "momentum_1h": 0.55
+        },
+        "ETHBTC": {
+          "price": 0.031313,
+          "momentum_15m": -0.12,
+          "momentum_1h": -0.14
+        },
+        "USDTUSDC": {
+          "price": 1.000025,
+          "momentum_15m": 0.02,
+          "momentum_1h": -0.02
+        },
+        "PEPEUSD": {
+          "price": 3.99e-06,
+          "momentum_15m": 0.25,
+          "momentum_1h": 0.25
+        },
+        "RENDERUSD": {
+          "price": 1.93572,
+          "momentum_15m": 0.7,
+          "momentum_1h": 0.43
+        },
+        "TRUMPUSD": {
+          "price": 3.88705,
+          "momentum_15m": -0.01,
+          "momentum_1h": -0.72
+        },
+        "UNIUSD": {
+          "price": 4.1424,
+          "momentum_15m": 0.16,
+          "momentum_1h": 0.08
+        },
+        "UNIUSDT": {
+          "price": 4.1446,
+          "momentum_15m": 0.19,
+          "momentum_1h": 0.17
+        },
+        "UNIUSDC": {
+          "price": 4.143375,
+          "momentum_15m": 0.17,
+          "momentum_1h": 0.13
+        },
+        "UNIBTC": {
+          "price": 5.504e-05,
+          "momentum_15m": -0.15,
+          "momentum_1h": -0.64
+        },
+        "DOGEUSDC": {
+          "price": 0.103222,
+          "momentum_15m": 0.31,
+          "momentum_1h": 0.39
+        },
+        "DOGEUSDT": {
+          "price": 0.103215,
+          "momentum_15m": 0.29,
+          "momentum_1h": 0.4
+        },
+        "ONDOUSD": {
+          "price": 0.290142,
+          "momentum_15m": 0.26,
+          "momentum_1h": 0.46
+        },
+        "SHIBUSD": {
+          "price": 6.225e-06,
+          "momentum_15m": 0.24,
+          "momentum_1h": 0.89
+        },
+        "FILUSD": {
+          "price": 0.98289,
+          "momentum_15m": -0.15,
+          "momentum_1h": 0.12
+        },
+        "SHIBUSDT": {
+          "price": 6.225e-06,
+          "momentum_15m": 0.32,
+          "momentum_1h": 0.97
+        },
+        "SHIBUSDC": {
+          "price": 6.225e-06,
+          "momentum_15m": 0.24,
+          "momentum_1h": 0.97
+        },
+        "DOTUSDC": {
+          "price": 1.6325,
+          "momentum_15m": 0.4,
+          "momentum_1h": -0.29
+        },
+        "SKYUSD": {
+          "price": 0.07676385,
+          "momentum_15m": 0.29,
+          "momentum_1h": 1.78
+        },
+        "BONKUSD": {
+          "price": 6.665e-06,
+          "momentum_15m": 0.08,
+          "momentum_1h": 0.6
+        },
+        "MSFT": {
+          "price": 398.645,
+          "momentum_15m": 0.0,
+          "momentum_1h": 0.0
+        },
+        "MSTR": {
+          "price": 149.85,
+          "momentum_15m": 0.0,
+          "momentum_1h": 0.0
+        },
+        "NFLX": {
+          "price": 95.33,
+          "momentum_15m": 0.0,
+          "momentum_1h": 0.0
+        },
+        "NVDA": {
+          "price": 182.63,
+          "momentum_15m": 0.0,
+          "momentum_1h": 0.0
+        }
+      },
+      "stocks": {}
+    },
+    "scalp_opportunities": [
+      {
+        "symbol": "RENDERUSD",
+        "type": "SCALP",
+        "direction": "LONG",
+        "momentum_15m": 0.7,
+        "momentum_1h": 0.43,
+        "confidence": 62,
+        "price": 1.93572
+      },
+      {
+        "symbol": "SKYUSD",
+        "type": "SCALP",
+        "direction": "LONG",
+        "momentum_15m": 0.29,
+        "momentum_1h": 1.78,
+        "confidence": 63,
+        "price": 0.07676385
+      }
+    ]
+  },
+  "phase_info": {
+    "turn": "unknown",
+    "phase": "unknown",
+    "season": "unknown",
+    "year": "unknown",
+    "active_player": "unknown",
+    "is_complete": false
+  }
+}

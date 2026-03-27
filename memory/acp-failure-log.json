@@ -1,0 +1,44 @@
+[
+  {
+    "task_id": "acp-1774214353",
+    "phase": "plan_generation",
+    "error": "Timed out waiting for plan from Opencode (180s)",
+    "timestamp": "2026-03-22T21:22:15.393344",
+    "resolved": false
+  },
+  {
+    "task_id": "acp-1774214580",
+    "phase": "plan_generation",
+    "error": "Timed out waiting for plan from Opencode (180s)",
+    "timestamp": "2026-03-22T21:26:01.946837",
+    "resolved": false
+  },
+  {
+    "task_id": "acp-1774214804",
+    "phase": "plan_generation",
+    "error": "Plan came back empty from Opencode",
+    "timestamp": "2026-03-22T21:26:54.659383",
+    "resolved": false
+  },
+  {
+    "task_id": "acp-1774214893",
+    "phase": "plan_generation",
+    "error": "Timed out waiting for plan generation (300s)",
+    "timestamp": "2026-03-22T21:33:15.213116",
+    "resolved": false
+  },
+  {
+    "task_id": "acp-1774215978",
+    "phase": "plan_generation",
+    "error": "Timed out waiting for plan generation (120s)",
+    "timestamp": "2026-03-22T21:48:20.739718",
+    "resolved": false
+  },
+  {
+    "task_id": "acp-1774234371",
+    "phase": "branch_creation",
+    "error": "Could not switch to main/master branch",
+    "timestamp": "2026-03-23T02:52:52.313333",
+    "resolved": false
+  }
+]

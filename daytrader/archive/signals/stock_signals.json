@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-03-20T10:40:35Z",
+  "market_status": "OVERNIGHT",
+  "can_trade": false,
+  "sell_signals": [],
+  "buy_signals": [],
+  "hold_signals": [
+    {
+      "symbol": "MSFT",
+      "action": "HOLD",
+      "reason": "Stock position - cannot trade overnight. Loss -2.79% is below -5% stop-loss threshold. Will reassess at market open.",
+      "unrealized_pnl_pct": -2.79,
+      "stop_loss_threshold": -5.0
+    },
+    {
+      "symbol": "NFLX",
+      "action": "HOLD",
+      "reason": "Stock position - cannot trade overnight. Loss -3.8% is below -5% stop-loss threshold. Will reassess at market open.",
+      "unrealized_pnl_pct": -3.8,
+      "stop_loss_threshold": -5.0
+    }
+  ],
+  "warnings": [
+    {
+      "type": "MARKET_CLOSED",
+      "message": "Stock market closed for overnight session. MSFT and NFLX positions cannot be modified until market open."
+    },
+    {
+      "type": "STOP_LOSS_PENDING",
+      "message": "If MSFT or NFLX breach -5% loss at market open, sell signals will be generated."
+    }
+  ],
+  "news_relevant_to_positions": [
+    {
+      "symbol": "MSFT",
+      "headline": "Stock Market Today: S&P 500, Dow Futures Down Ahead Of 'Triple Witching' As Iran Warns Of 'Zero Restraint'",
+      "sentiment": "BEARISH",
+      "impact": "Negative pressure on tech stocks including MSFT"
+    },
+    {
+      "symbol": "NFLX",
+      "headline": "Stock Market Today: S&P 500, Dow Futures Down Ahead Of 'Triple Witching'",
+      "sentiment": "BEARISH",
+      "impact": "Negative pressure on growth stocks including NFLX"
+    }
+  ]
+}

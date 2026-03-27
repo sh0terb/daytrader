@@ -1,0 +1,93 @@
+Current State:
+  Current Task: N/A
+  Phase: N/A
+  Status: N/A
+  Next Action: N/A
+  Files Modified: []
+  Current File: N/A
+  Progress: N/A
+
+--- HEARTBEAT.md ---
+# HEARTBEAT.md - DayTrader System
+
+> **🚨 AGENTS: This is reference documentation. Read your OWN heartbeat file FIRST.**
+>
+> - researcher-agent → `/home/sh0ter/.openclaw/agents/researcher-agent/agent/HEARTBEAT.md`
+> - quant-agent → `/home/sh0ter/.openclaw/agents/quant-agent/agent/HEARTBEAT.md`
+> - executor-agent → `/home/sh0ter/.openclaw/agents/executor-agent/agent/HEARTBEAT.md`
+>
+> **Read it NOW. DO NOT reply HEARTBEAT_OK without executing your checklist.**
+
+---
+
+## Skill Location
+
+```
+~/.openclaw/workspace/skills/daytrader/daytrader.sh
+```
+
+---
+
+## Agent Responsibilities
+
+| Agent | Role | Key Commands |
+|-------|------|--------------|
+| **Researcher** | Market intelligence | `daytrader quote`, `daytrader search` |
+| **Quant** | Signal generation | `daytrader quote`, `daytrader chain` |
+| **Executor** | Trade execution | `daytrader buy`, `daytrader sell`, `daytrader status` |
+
+---
+
+## Quick Reference
+
+```bash
+daytrader status      # Full account status
+daytrader positions   # Open positions
+daytrader clock       # Market status
+daytrader circuit     # Circuit breaker status
+daytrader quote BTCUSD
+daytrader buy BTC/USD 10
+daytrader sell ARBUSD --all
+daytrader cancel --all
+```
+
+---
+
+## State Files
+
+- `state/current_state.json` - Account snapshot
+- `state/signals.json` - Pending signals
+- `logs/daytrader.log` - Combined logs
+
+---
+
+## Discord Channel
+
+All alerts: **1477961046093336678**
+
+---
+
+## Circuit Breaker Tiers
+
+| Tier | Equity | Action |
+|------|--------|--------|
+| GREEN | >= $95 | Normal trading |
+| YELLOW | $90-95 | 50% sizing, 80%+ confidence |
+| RED | $85-90 | 2h halt, safe entries only |
+| STOP | < $85 | Full halt, manual reset |
+
+---
+
+## Trading Windows
+
+| Time (ET) | Markets | Actions |
+|-----------|---------|---------|
+| 9:30 AM - 4:00 PM | Stocks + Crypto | Full trading |
+| 4:00 PM - 9:30 AM | Crypto only | Scalps + holds |
+
+--- Recent .md files ---
+  SOUL.md
+  TOOLS.md
+  USER.md
+  journal.md
+  pre_market_prep.md

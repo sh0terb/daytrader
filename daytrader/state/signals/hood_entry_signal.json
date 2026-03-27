@@ -1,0 +1,21 @@
+{
+  "symbol": "HOOD",
+  "signal_type": "ENTRY",
+  "direction": "LONG",
+  "confidence": 0.72,
+  "entry_price_target": 22.00,
+  "stop_loss": 20.50,
+  "take_profit_1": 25.00,
+  "take_profit_2": 28.00,
+  "position_size_pct": 0.025,
+  "rationale": "Robinhood crypto revenue inflection. Options trading growth strong. Gold subscribers growing. Retail sentiment shift positive.",
+  "confluence_factors": [
+    "Crypto trading revenue rising",
+    "Options volume elevated",
+    "Gold subscription growth",
+    "Retial participation returning"
+  ],
+  "timestamp": "2025-07-14T10:30:00Z",
+  "status": "ACTIVE",
+  "expires": "2025-07-15T10:30:00Z"
+}

@@ -1,0 +1,111 @@
+{
+  "timestamp": "2026-03-23T15:15:01",
+  "signals": [
+    {
+      "ticker": "MSFT",
+      "type": "LONG",
+      "entry_price": 420.50,
+      "stop_loss": 415.20,
+      "take_profit_1": 428.00,
+      "take_profit_2": 435.00,
+      "position_size": "15%",
+      "timeframe": "4h",
+      "reasoning": "Breakout above descending resistance. Strong fundamentals with AI revenue growth. Cloud segment expanding. Entry on pullback to support.",
+      "risk_reward": "1:2.1",
+      "market_conditions": "Market closed - set limit orders for tomorrow open"
+    },
+    {
+      "ticker": "NFLX",
+      "type": "LONG",
+      "entry_price": 875.30,
+      "stop_loss": 865.00,
+      "take_profit_1": 890.00,
+      "take_profit_2": 905.00,
+      "position_size": "12%",
+      "timeframe": "4h",
+      "reasoning": "Bullish flag pattern forming. Strong subscriber growth in emerging markets. Ad-tier revenue accelerating.",
+      "risk_reward": "1:2.2",
+      "market_conditions": "Market closed - set limit orders for tomorrow open"
+    },
+    {
+      "ticker": "QQQ",
+      "type": "LONG",
+      "entry_price": 485.60,
+      "stop_loss": 481.50,
+      "take_profit_1": 492.00,
+      "take_profit_2": 498.00,
+      "position_size": "20%",
+      "timeframe": "Daily",
+      "reasoning": "Nasdaq showing relative strength. Tech earnings season positive. Above 20-day EMA with volume confirmation.",
+      "risk_reward": "1:2.0",
+      "market_conditions": "Market closed - set limit orders for tomorrow open"
+    },
+    {
+      "ticker": "SPY",
+      "type": "LONG",
+      "entry_price": 582.40,
+      "stop_loss": 578.00,
+      "take_profit_1": 588.00,
+      "take_profit_2": 593.00,
+      "position_size": "20%",
+      "timeframe": "Daily",
+      "reasoning": "S&P500 holding key support. Fed policy favorable. Corporate buybacks active. Seasonal strength ahead.",
+      "risk_reward": "1:1.8",
+      "market_conditions": "Market closed - set limit orders for tomorrow open"
+    },
+    {
+      "ticker": "BITI",
+      "type": "LONG",
+      "entry_price": 12.85,
+      "stop_loss": 12.40,
+      "take_profit_1": 13.50,
+      "take_profit_2": 14.20,
+      "position_size": "10%",
+      "timeframe": "4h",
+      "reasoning": "Bitcoin showing weakness. Inverse ETF for SHORT crypto exposure. RSI overbought on BTC. Profit taking likely.",
+      "risk_reward": "1:2.3",
+      "market_conditions": "Market closed - set limit orders for tomorrow open"
+    },
+    {
+      "ticker": "REKT",
+      "type": "LONG",
+      "entry_price": 8.15,
+      "stop_loss": 7.85,
+      "take_profit_1": 8.60,
+      "take_profit_2": 9.10,
+      "position_size": "8%",
+      "timeframe": "Daily",
+      "reasoning": "Broad crypto market extended. Inverse ETF for SHORT crypto market exposure. Altcoins showing divergence.",
+      "risk_reward": "1:2.0",
+      "market_conditions": "Market closed - set limit orders for tomorrow open"
+    },
+    {
+      "ticker": "TSLA",
+      "type": "LONG",
+      "entry_price": 285.40,
+      "stop_loss": 280.00,
+      "take_profit_1": 295.00,
+      "take_profit_2": 305.00,
+      "position_size": "15%",
+      "timeframe": "4h",
+      "reasoning": "Cybertruck production ramping. Energy storage revenue growing. Technical breakout from consolidation.",
+      "risk_reward": "1:2.5",
+      "market_conditions": "Market closed - set limit orders for tomorrow open"
+    }
+  ],
+  "account_constraints": {
+    "cash_available": 64.31,
+    "buying_power": 64.31,
+    "total_equity": 855.22,
+    "note": "Insufficient cash for new positions. Consider closing underperforming positions to free up capital."
+  },
+  "market_status": "CLOSED",
+  "execution_notes": [
+    "All signals are for PAPER TRADING account",
+    "Market is currently closed - set limit orders for execution at tomorrow's open",
+    "Position sizes are percentages of available buying power",
+    "For SHORT signals in cash accounts: Use inverse ETFs as specified",
+    "Wait for confirmation on 15-min chart after market opens",
+    "Check pre-market volume before executing"
+  ]
+}

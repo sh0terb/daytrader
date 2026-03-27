@@ -1,0 +1,10 @@
+{
+  "market_regime": "BEAR_MARKET",
+  "volatility_regime": "EXTREME",
+  "trend_strength": 0.1,
+  "market_sentiment": "PANIC",
+  "liquidity_conditions": "POOR",
+  "correlation_regime": "HIGH_CORRELATION",
+  "macro_environment": "RECESSION",
+  "timestamp": "2025-03-26T23:59:59Z"
+}

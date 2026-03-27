@@ -1,0 +1,18 @@
+{
+  "order_id": "SELL_NFLX_001",
+  "symbol": "NFLX",
+  "side": "SELL",
+  "quantity": 0.062644,
+  "order_type": "MARKET",
+  "time_in_force": "GTC",
+  "strategy": "signal_based_exit",
+  "reason": "Stop loss hit: -3.0% loss",
+  "timestamp": "2025-03-28T16:00:00Z",
+  "status": "PENDING",
+  "signal_strength": 1.0,
+  "expected_price": 92.22,
+  "risk_metrics": {
+    "unrealized_pnl": -0.17841,
+    "unrealized_pnl_pct": -3.0
+  }
+}

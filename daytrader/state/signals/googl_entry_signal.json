@@ -1,0 +1,21 @@
+{
+  "symbol": "GOOGL",
+  "signal_type": "SWING_ENTRY",
+  "direction": "LONG",
+  "confidence": 0.77,
+  "entry_price_target": 185.00,
+  "stop_loss": 178.00,
+  "take_profit_1": 195.00,
+  "take_profit_2": 210.00,
+  "position_size_pct": 0.04,
+  "rationale": "Google AI integration accelerating. Gemini 2.0 momentum. Cloud division growth strong. Valuation attractive relative to peers.",
+  "confluence_factors": [
+    "Gemini adoption expanding",
+    "Cloud growth accelerating",
+    "YouTube monetization improving",
+    "Valuation discount to NVDA/AAPL"
+  ],
+  "timestamp": "2025-07-14T10:30:00Z",
+  "status": "ACTIVE",
+  "expires": "2025-07-15T10:30:00Z"
+}

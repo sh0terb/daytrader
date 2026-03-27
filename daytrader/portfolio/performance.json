@@ -1,0 +1,25 @@
+{
+  "ytd_return": 8.34,
+  "one_month_return": 3.21,
+  "three_month_return": 12.45,
+  "one_year_return": 14.41,
+  "annualized_volatility": 18.56,
+  "sharpe_ratio": 1.24,
+  "max_drawdown": -8.92,
+  "win_rate": 0.68,
+  "profit_factor": 1.45,
+  "avg_win": 423.50,
+  "avg_loss": -298.20,
+  "best_trade": {
+    "symbol": "GOOGL",
+    "date": "2024-01-10",
+    "return": 1250.00,
+    "return_percent": 2.18
+  },
+  "worst_trade": {
+    "symbol": "TSLA",
+    "date": "2024-01-08",
+    "return": -450.75,
+    "return_percent": -6.82
+  }
+}

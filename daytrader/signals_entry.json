@@ -1,0 +1,103 @@
+{
+  "timestamp": "2025-03-27T14:00:00Z",
+  "model": "gemini-1.5-pro",
+  "circuit_breaker": "GREEN",
+  "signals": [
+    {
+      "symbol": "QQQ",
+      "signal_type": "ENTRY",
+      "direction": "LONG",
+      "confidence": 85,
+      "entry_price": 583.00,
+      "stop_loss": 577.00,
+      "take_profit": 595.00,
+      "position_size": 0.25,
+      "timeframe": "4h",
+      "analysis": {
+        "rsi": 42,
+        "macd": "bullish_cross_4h",
+        "volume_trend": "increasing",
+        "support_levels": [580.00, 577.00],
+        "resistance_levels": [588.00, 595.00],
+        "pattern": "dip_buy_bounce",
+        "momentum_score": 72
+      },
+      "reasoning": "QQQ testing key support at $580 with oversold RSI on 4h timeframe. Dip buy opportunity with strong bounce potential. Tech sector showing resilience with AAPL and MSFT leading. Volume increasing on support test indicates institutional buying interest."
+    },
+    {
+      "symbol": "SPY",
+      "signal_type": "ENTRY",
+      "direction": "LONG",
+      "confidence": 80,
+      "entry_price": 648.00,
+      "stop_loss": 643.00,
+      "take_profit": 658.00,
+      "position_size": 0.20,
+      "timeframe": "4h",
+      "analysis": {
+        "rsi": 45,
+        "macd": "neutral",
+        "volume_trend": "steady",
+        "support_levels": [648.00, 643.00],
+        "resistance_levels": [655.00, 658.00],
+        "pattern": "support_bounce",
+        "momentum_score": 68
+      },
+      "reasoning": "SPY at critical support level $648. Holding above this level would confirm continuation of uptrend. Broader market breadth improving with 60% of stocks above 20-day MA. Lower risk entry with tight stop below support."
+    },
+    {
+      "symbol": "NVDA",
+      "signal_type": "ENTRY",
+      "direction": "LONG",
+      "confidence": 88,
+      "entry_price": 135.00,
+      "stop_loss": 130.00,
+      "take_profit": 145.00,
+      "position_size": 0.30,
+      "timeframe": "1h",
+      "analysis": {
+        "rsi": 58,
+        "macd": "bullish_momentum",
+        "volume_trend": "bullish_surge",
+        "support_levels": [132.00, 130.00],
+        "resistance_levels": [138.00, 145.00],
+        "pattern": "bull_flag_breakout",
+        "momentum_score": 85
+      },
+      "reasoning": "NVDA showing classic bull flag pattern on hourly chart with volume confirmation. Leading AI sector momentum with options flow heavily bullish. Breakout above $135 resistance with target $145. Strong institutional accumulation pattern."
+    },
+    {
+      "symbol": "TSLA",
+      "signal_type": "ENTRY",
+      "direction": "LONG",
+      "confidence": 75,
+      "entry_price": 285.00,
+      "stop_loss": 278.00,
+      "take_profit": 300.00,
+      "position_size": 0.15,
+      "timeframe": "4h",
+      "analysis": {
+        "rsi": 52,
+        "macd": "bullish_divergence",
+        "volume_trend": "accumulation",
+        "support_levels": [280.00, 278.00],
+        "resistance_levels": [290.00, 300.00],
+        "pattern": "inverse_head_shoulders",
+        "momentum_score": 65
+      },
+      "reasoning": "TSLA forming inverse head and shoulders pattern on 4h chart with neckline at $285. Bullish divergence on MACD despite recent consolidation. EV sector rotation beginning with infrastructure bill catalyst. Higher risk/reward setup."
+    }
+  ],
+  "market_context": {
+    "vix_level": 18.5,
+    "market_regime": "trending_bullish",
+    "sector_rotation": "tech_leading",
+    "breadth_indicator": 60,
+    "risk_on": true
+  },
+  "allocation_notes": {
+    "total_position_size": 0.90,
+    "cash_reserved": 0.10,
+    "diversification": "Adding equity exposure to complement crypto positions. Focus on high-conviction tech leaders with strong momentum."
+  }
+}

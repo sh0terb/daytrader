@@ -1,0 +1,55 @@
+=== DAYTRADER STATUS REPORT ===
+Generated: 2026-03-21T05:35:17.645273+00:00
+
+## SYSTEM STATUS
+- **Watcher Status**: NOT RUNNING (watcher_alive = false)
+- **Circuit Breaker**: GREEN (volatility: 0.45, max_position_size: 1.0)
+- **Market Status**: OVERNIGHT
+- **Can Trade**: YES
+
+## PORTFOLIO OVERVIEW
+- **Equity**: $860.98
+- **Cash**: $237.65
+- **Buying Power**: $237.65
+- **Active Positions**: 11
+
+### Current Positions:
+1. **F260327C00010500** (Option): $77.00 (-38.89% PnL) ⚠️
+2. **MSFT**: $95.47 (-4.19% PnL)
+3. **SMCI**: $74.93 (-8.64% PnL) ⚠️
+4. **SOLUSD**: $72.74 (+1.07% PnL)
+5. **LTCUSD**: $71.10 (+1.56% PnL)
+6. **NFLX**: $5.75 (-3.42% PnL)
+7. **SHIBUSD**: $2.29 (+1.88% PnL)
+8. **BONKUSD**: $21.27 (-0.75% PnL)
+9. **PEPEUSD**: $19.82 (+0.15% PnL)
+10. **LINKUSD**: $0.01 (-0.91% PnL)
+11. **DOGEUSD**: $0.00 (+2.57% PnL)
+
+## TRIGGER ANALYSIS
+**Active Triggers**: 5
+
+### Evaluation Against Current Prices:
+1. **DOTUSD STOP_LOSS** (1.45) - Current: $1.510745 ❌ NOT TRIGGERED
+2. **CVX STOP_LOSS** (184.00) - Current: NO POSITION ❌ NOT RELEVANT
+3. **DOTUSD TAKE_PROFIT** (1.58) - Current: $1.510745 ❌ NOT TRIGGERED
+4. **ARBUSD TAKE_PROFIT_SCALE** (0.10) - Current: $0.0999605 ❌ NOT TRIGGERED (0.04% away)
+5. **CVX TAKE_PROFIT** (200.00) - Current: NO POSITION ❌ NOT RELEVANT
+
+## CRITICAL OBSERVATIONS
+⚠️ **Watcher is NOT running** - No automated trigger monitoring
+⚠️ **Options position down 38.89%** - Significant loss on F260327C00010500
+⚠️ **SMCI position down 8.64%** - Monitoring required
+⚠️ **Triggers exist for positions not in portfolio** (DOTUSD, CVX, ARBUSD)
+
+## RECOMMENDATIONS
+1. **START WATCHER IMMEDIATELY** for automated trigger monitoring
+2. **Review options position** - Consider exit strategy for F260327C00010500
+3. **Clean up triggers** - Remove triggers for non-held positions (DOTUSD, CVX, ARBUSD)
+4. **Set appropriate triggers** for current holdings (MSFT, SMCI, SOLUSD, etc.)
+5. **Monitor SMCI** - Approaching stop-loss territory
+
+## NEXT ACTIONS
+- Start watcher: `python3 /home/sh0ter/.openclaw/workspace/daytrader/watcher.py`
+- Review and update triggers.json
+- Consider profit-taking on SOLUSD (+1.07%) and LTCUSD (+1.56%)

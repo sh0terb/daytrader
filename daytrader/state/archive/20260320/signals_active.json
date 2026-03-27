@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-03-19T07:55:00Z",
+  "source": "signal_analysis",
+  "signals": [
+    {
+      "symbol": "NVDA",
+      "type": "LONG",
+      "confidence": 75,
+      "entry_price": 245.50,
+      "stop_loss": 240.00,
+      "take_profit": 258.00,
+      "strategy": "Breakout",
+      "notes": "Approaching all-time highs with strong momentum. Tech sector strength."
+    },
+    {
+      "symbol": "PLTR",
+      "type": "LONG",
+      "confidence": 80,
+      "entry_price": 24.80,
+      "stop_loss": 23.50,
+      "take_profit": 27.00,
+      "strategy": "Momentum",
+      "notes": "Strong earnings momentum. Government contracts pipeline. High relative strength."
+    },
+    {
+      "symbol": "TSLA",
+      "type": "LONG",
+      "confidence": 70,
+      "entry_price": 285.00,
+      "stop_loss": 275.00,
+      "take_profit": 305.00,
+      "strategy": "Technical",
+      "notes": "Oversold bounce setup. Key support holding. Watch for volume confirmation."
+    }
+  ]
+}

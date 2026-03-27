@@ -1,0 +1,7 @@
+{
+  "last_signal_time": "2026-03-19T22:45:00Z",
+  "circuit_breaker": "YELLOW",
+  "equity_threshold": 950.00,
+  "current_equity": 922.40,
+  "position_sizing_pct": 50
+}

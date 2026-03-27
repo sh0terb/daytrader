@@ -1,0 +1,13 @@
+{
+  "order_id": "DOGE_SELL_20260326_065537",
+  "symbol": "DOGEUSD",
+  "action": "SELL",
+  "order_type": "STOP_LOSS",
+  "quantity": 1000.0,
+  "price": 0.166175,
+  "stop_price": 0.166175,
+  "status": "EXECUTED",
+  "timestamp": "2026-03-26T06:55:37.042235",
+  "confidence": 85,
+  "rationale": "Stop-loss triggered at -4.2% (approaching -5% threshold). Risk management exit to protect capital."
+}

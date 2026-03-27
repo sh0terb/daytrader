@@ -1,0 +1,15 @@
+{
+  "order_id": "qqq_add_20260326_1600",
+  "timestamp": "2026-03-26T16:00:00Z",
+  "symbol": "QQQ",
+  "action": "BUY",
+  "order_type": "MARKET",
+  "quantity": 0.10,
+  "price": null,
+  "direction": "LONG",
+  "reason": "MOMENTUM_BUILD: QQQ showing exceptional momentum (8.3/10), leading tech rally. Increasing position from 0.044 to 0.144 shares to capitalize on confirmed bullish trend. Strong volume support, low VIX environment.",
+  "stop_loss": 450.00,
+  "take_profit": null,
+  "status": "PENDING",
+  "source": "stock_signals"
+}

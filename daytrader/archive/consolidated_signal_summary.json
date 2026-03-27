@@ -1,0 +1,132 @@
+{
+  "generation_timestamp": "2025-06-20T20:05:00Z",
+  "market_session": "AFTER_HOURS",
+  "portfolio_state": {
+    "total_value": 100.00,
+    "cash_available": 50.00,
+    "capital_deployed": 50.00,
+    "deployment_ratio": 0.50,
+    "circuit_breaker": "GREEN",
+    "risk_level": "NORMAL"
+  },
+  "existing_positions": [
+    {
+      "symbol": "SPY",
+      "shares": 5,
+      "entry_price": 475.00,
+      "current_price": 472.50,
+      "unrealized_pnl": -12.50,
+      "unrealized_pnl_percent": -0.53,
+      "stop_loss_distance": 0.0753,
+      "take_profit_distance": 0.1553,
+      "signal": "HOLD",
+      "rationale": "Position within normal trading range; stop loss at $437.00 (8%); take profit at $546.25 (15%)"
+    },
+    {
+      "symbol": "TSLA",
+      "shares": 5,
+      "entry_price": 395.00,
+      "current_price": 390.00,
+      "unrealized_pnl": -25.00,
+      "unrealized_pnl_percent": -1.27,
+      "stop_loss_distance": 0.0686,
+      "take_profit_distance": 0.1385,
+      "signal": "HOLD",
+      "rationale": "Position within normal trading range; stop loss at $363.40 (8%); take profit at $454.25 (15%)"
+    },
+    {
+      "symbol": "NVDA",
+      "shares": 2,
+      "entry_price": 875.00,
+      "current_price": 872.00,
+      "unrealized_pnl": -6.00,
+      "unrealized_pnl_percent": -0.34,
+      "stop_loss_distance": 0.0766,
+      "take_profit_distance": 0.1534,
+      "signal": "HOLD",
+      "rationale": "Position within normal trading range; stop loss at $805.00 (8%); take profit at $1006.25 (15%)"
+    }
+  ],
+  "new_signals": [
+    {
+      "symbol": "BONK",
+      "action": "BUY",
+      "confidence": 9.5,
+      "allocation": 10.00,
+      "shares": 555555,
+      "entry_price": 0.000018,
+      "stop_loss": 0.0000162,
+      "take_profit": 0.0000216,
+      "priority": 1,
+      "rationale": "Strongest memecoin momentum with 1.2% (15m) and 2.0% (1h) gains"
+    },
+    {
+      "symbol": "PEPE",
+      "action": "BUY",
+      "confidence": 9.0,
+      "allocation": 10.00,
+      "shares": 1111111,
+      "entry_price": 0.000009,
+      "stop_loss": 0.0000081,
+      "take_profit": 0.0000108,
+      "priority": 2,
+      "rationale": "Very strong memecoin momentum with 0.8% (15m) and 1.2% (1h) gains"
+    },
+    {
+      "symbol": "DOGE",
+      "action": "BUY",
+      "confidence": 8.5,
+      "allocation": 10.00,
+      "shares": 58.82,
+      "entry_price": 0.17,
+      "stop_loss": 0.153,
+      "take_profit": 0.204,
+      "priority": 3,
+      "rationale": "Established memecoin with strong 0.5% (15m) and 0.8% (1h) momentum"
+    },
+    {
+      "symbol": "GALA",
+      "action": "BUY",
+      "confidence": 8.0,
+      "allocation": 10.00,
+      "shares": 476.19,
+      "entry_price": 0.021,
+      "stop_loss": 0.0189,
+      "take_profit": 0.0252,
+      "priority": 4,
+      "rationale": "Gaming altcoin with good 0.4% (15m) and 0.6% (1h) momentum"
+    },
+    {
+      "symbol": "SHIB",
+      "action": "BUY",
+      "confidence": 7.5,
+      "allocation": 10.00,
+      "shares": 625000,
+      "entry_price": 0.000016,
+      "stop_loss": 0.0000144,
+      "take_profit": 0.0000192,
+      "priority": 5,
+      "rationale": "Broader memecoin sector play with 0.3% (15m) and 0.5% (1h) momentum"
+    }
+  ],
+  "final_recommendation": {
+    "primary_strategy": "CRYPTO_MEMECOIN_MOMENTUM",
+    "execution_priority": "SEQUENTIAL",
+    "risk_assessment": "AGGRESSIVE",
+    "total_signals": 5,
+    "buy_signals": 5,
+    "sell_signals": 0,
+    "hold_signals": 3,
+    "projected_total_deployment": 50.00,
+    "projected_remaining_cash": 50.00,
+    "expected_hold_duration_hours": "2-8",
+    "notes": "Strong memecoin momentum detected. All crypto signals are BUY with high confidence (7.5-9.5). Existing stock positions are HOLD with no sell triggers activated. Market is closed for stocks, crypto signals are valid for after-hours trading."
+  },
+  "risk_warnings": [
+    "Memecoins are highly volatile assets",
+    "Position sizes at 10% of portfolio (aggressive)",
+    "No circuit breaker triggered (GREEN status)",
+    "Current unrealized losses on stock positions: -0.53% (SPY), -1.27% (TSLA), -0.34% (NVDA)",
+    "All stock positions well within stop-loss parameters (8% threshold)"
+  ]
+}

@@ -1,0 +1,75 @@
+📊 OVERNIGHT TRADING UPDATE | 2026-03-19 05:55 UTC
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔴 CRITICAL: OVER-DEPLOYED
+Current: 88.28% vs Max: 50%
+Buying Power: $109.45
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💼 PORTFOLIO STATUS
+• Equity: $934.81
+• Circuit Breaker: 🟢 GREEN
+• Market: 🌙 OVERNIGHT (crypto only)
+
+📈 CRYPTO POSITIONS
+| Symbol | P&L % | 15m | 1h |
+|--------|-------|-----|-----|
+| SOLUSD | +0.35% | +0.26 | +0.34 ✅ |
+| BONKUSD | -0.81% | 0.00 | -0.32 |
+| ADAUSD | -0.49% | -0.10 | -0.46 |
+| BTCUSD | -0.55% | -0.10 | -0.36 |
+| ETHUSD | -0.27% | +0.01 | -0.56 |
+| DOGEUSD | -0.25% | -0.00 | -0.22 |
+| DOTUSD | -0.16% | +0.05 | -0.59 |
+| LINKUSD | -0.05% | -0.06 | -0.11 |
+| FILUSD | -0.45% | -0.25 | -0.07 |
+| UNIUSD | -0.46% | -0.13 | -0.27 |
+
+📊 STOCK POSITIONS (CLOSED)
+| Symbol | P&L % | Status |
+|--------|-------|--------|
+| NVDA | -2.00% | 🟡 HOLD |
+| MSTR | -2.71% | 🟡 HOLD |
+| MSFT | -1.85% | 🟡 HOLD |
+| NFLX | -0.64% | 🟡 HOLD |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔔 SIGNALS GENERATED
+
+✅ HOLD: SOLUSD (Confidence: 75%)
+Only position showing positive momentum. Keep.
+
+⚠️ WATCH: DOTUSD (Confidence: 60%)
+1h momentum weakening (-0.59%), monitor for exit.
+
+⚠️ WATCH: ETHUSD (Confidence: 55%)
+Weak momentum, near flat. Monitor for direction.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🌍 MARKET CONTEXT
+• BTC: $71,015 (-0.55%)
+• Market Cap 24h: -3.97%
+• Sentiment: BEARISH
+
+📰 KEY NEWS
+• Middle East tensions escalate (Iran conflict)
+• FTX creditors to receive 120% recovery
+• Micron down 4.4% AH after earnings
+• NVDA chip deal with China approved
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚠️ RECOMMENDED ACTIONS
+
+🔴 CRITICAL: Reduce positions to <50% deployed
+🟡 HIGH: Hold SOLUSD (positive momentum)
+🟡 MEDIUM: Monitor DOTUSD/ETHUSD for exits
+⚪ LOW: Wait for stabilization before new entries
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Next update: Market open (09:30 ET)

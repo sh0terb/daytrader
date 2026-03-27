@@ -1,0 +1,22 @@
+{
+  "last_heartbeat": "2025-03-24T09:30:00Z",
+  "last_signal_generation": "2025-03-24T09:30:00Z",
+  "last_trade_execution": "2025-03-21T19:48:00Z",
+  "market_status": "open",
+  "system_status": "healthy",
+  "pending_actions": [
+    {
+      "type": "SIGNALS_AVAILABLE",
+      "file": "morning_signals_20260324.json",
+      "priority": "HIGH",
+      "timestamp": "2025-03-24T09:30:00Z"
+    }
+  ],
+  "alerts": [
+    {
+      "level": "WARNING",
+      "message": "NFLX position at -3.43% requires immediate exit",
+      "timestamp": "2025-03-24T09:30:00Z"
+    }
+  ]
+}

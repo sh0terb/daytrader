@@ -1,0 +1,184 @@
+{
+  "timestamp": "2026-03-19T09:00:00Z",
+  "signal_type": "NEW_ENTRY_SIGNALS",
+  "market_condition": "MIXED - AI MOMENTUM VS TECHNICAL EXHAUSTION",
+  "signals": [
+    {
+      "ticker": "PLTR",
+      "company_name": "Palantir Technologies",
+      "action": "LONG",
+      "entry_price": 137.50,
+      "stop_loss": 130.00,
+      "target_price": 150.00,
+      "position_size_percent": 20.0,
+      "position_size_dollars": 16.78,
+      "confidence_score": 72,
+      "technical_indicators": {
+        "rsi": 67,
+        "macd_trend": "bullish",
+        "support_level": 110.00,
+        "resistance_level": 145.00,
+        "premarket_change_percent": 2.08
+      },
+      "rationale": "Strong AI/data analytics momentum, elevated but not overbought RSI, beneficiary of 'AI everywhere' trend",
+      "risk_level": "MEDIUM",
+      "timeframe": "intraday_to_daily",
+      "sector": "Technology - AI/Software",
+      "correlation_notes": "Low correlation with existing crypto positions"
+    },
+    {
+      "ticker": "AMD",
+      "company_name": "Advanced Micro Devices",
+      "action": "SHORT",
+      "entry_price": 96.80,
+      "stop_loss": 100.50,
+      "target_price": 90.00,
+      "position_size_percent": 15.0,
+      "position_size_dollars": 12.59,
+      "confidence_score": 70,
+      "technical_indicators": {
+        "rsi": 72,
+        "macd_trend": "bearish_crossover",
+        "support_level": 94.00,
+        "resistance_level": 98.50,
+        "premarket_change_percent": -0.5
+      },
+      "rationale": "Overbought RSI with bearish MACD crossover, recent volatility showing lower highs, AI chip competition concerns",
+      "risk_level": "MEDIUM-HIGH",
+      "timeframe": "intraday_to_daily",
+      "sector": "Technology - Semiconductors",
+      "correlation_notes": "Inversely correlated with AI momentum plays"
+    },
+    {
+      "ticker": "COIN",
+      "company_name": "Coinbase Global",
+      "action": "SHORT",
+      "entry_price": 200.69,
+      "stop_loss": 210.00,
+      "target_price": 185.00,
+      "position_size_percent": 15.0,
+      "position_size_dollars": 12.59,
+      "confidence_score": 71,
+      "technical_indicators": {
+        "rsi": 67,
+        "macd_trend": "bearish_momentum",
+        "support_level": 190.00,
+        "resistance_level": 210.00,
+        "premarket_change_percent": -4.53
+      },
+      "rationale": "Significant pre-market weakness, high correlation with crypto volatility, Bitcoin proxy showing exhaustion",
+      "risk_level": "HIGH",
+      "timeframe": "intraday_to_daily",
+      "sector": "Financial - Crypto Exchange",
+      "correlation_notes": "Hedges existing crypto long positions (BTC, ETH, SOL)"
+    },
+    {
+      "ticker": "MSTR",
+      "company_name": "MicroStrategy",
+      "action": "SHORT",
+      "entry_price": 2071.51,
+      "stop_loss": 2180.00,
+      "target_price": 1900.00,
+      "position_size_percent": 10.0,
+      "position_size_dollars": 8.39,
+      "confidence_score": 70,
+      "technical_indicators": {
+        "rsi": 72,
+        "macd_trend": "bearish_crossover",
+        "support_level": 1900.00,
+        "resistance_level": 2300.00,
+        "premarket_change_percent": -1.0
+      },
+      "rationale": "Severely overbought RSI, extreme volatility, bearish MACD, Bitcoin proxy at resistance",
+      "risk_level": "VERY HIGH",
+      "timeframe": "intraday_to_daily",
+      "sector": "Technology - Bitcoin Treasury",
+      "correlation_notes": "Hedges existing crypto long positions, high beta to Bitcoin"
+    },
+    {
+      "ticker": "SPY",
+      "company_name": "SPDR S&P 500 ETF Trust",
+      "action": "SHORT",
+      "entry_price": 592.29,
+      "stop_loss": 600.00,
+      "target_price": 575.00,
+      "position_size_percent": 15.0,
+      "position_size_dollars": 12.59,
+      "confidence_score": 70,
+      "technical_indicators": {
+        "rsi": 70,
+        "macd_trend": "bearish_divergence",
+        "support_level": 575.00,
+        "resistance_level": 600.00,
+        "premarket_change_percent": -0.2
+      },
+      "rationale": "Overbought RSI at key resistance, broad market fatigue, hedge against tech positions",
+      "risk_level": "MEDIUM",
+      "timeframe": "intraday_to_daily",
+      "sector": "ETF - Broad Market",
+      "correlation_notes": "Use inverse ETF SH if available in cash account",
+      "alternative_instruments": [
+        {
+          "ticker": "SH",
+          "name": "ProShares Short S&P 500",
+          "type": "Inverse ETF"
+        }
+      ]
+    }
+  ],
+  "portfolio_impact": {
+    "total_capital_at_risk_percent": 75.0,
+    "total_capital_at_risk_dollars": 62.94,
+    "remaining_cash_percent": 25.0,
+    "remaining_cash_dollars": 20.96,
+    "sector_exposure": {
+      "ai_technology": 20.0,
+      "semiconductors": -15.0,
+      "crypto_related": -25.0,
+      "broad_market": -15.0
+    }
+  },
+  "risk_management": {
+    "max_loss_per_position_percent": 1.5,
+    "portfolio_stop_loss_percent": 5.0,
+    "diversification_score": 8.5
+  },
+  "watch_list": [
+    {
+      "ticker": "NVDA",
+      "status": "MONITOR",
+      "notes": "Mixed signals - AI momentum vs technical exhaustion, RSI 60-70, support at $120.50"
+    },
+    {
+      "ticker": "META",
+      "status": "MONITOR",
+      "notes": "Overbought RSI 72 but strong pre-market +0.65%, extended from recent rally"
+    },
+    {
+      "ticker": "TSLA",
+      "status": "MONITOR",
+      "notes": "Overbought rally fading, needs clearer direction, RSI 72"
+    },
+    {
+      "ticker": "QQQ",
+      "status": "MONITOR",
+      "notes": "Similar to SPY, wait for better entry, tech-heavy composition"
+    }
+  ],
+  "market_context": {
+    "ai_momentum": "STRONG",
+    "overall_market_sentiment": "CAUTIOUSLY OPTIMISTIC",
+    "volatility_regime": "ELEVATED",
+    "key_risks": [
+      "Overbought conditions across multiple tech stocks",
+      "Fed policy uncertainty",
+      "Crypto correlation risk",
+      "AI bubble concerns"
+    ],
+    "key_opportunities": [
+      "AI adoption acceleration",
+      "Data analytics growth",
+      "Sector rotation potential"
+    ]
+  }
+}

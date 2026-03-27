@@ -1,0 +1,90 @@
+{
+  "timestamp": "2025-01-10T00:05:00Z",
+  "accountValue": 99.52,
+  "equity": 99.52,
+  "cashAvailable": 80.42,
+  "totalDeployed": 19.10,
+  "deployedPercent": 19.20,
+  "positions": {
+    "BONK": {
+      "symbol": "BONK",
+      "type": "crypto",
+      "entryPrice": 0.0000289,
+      "currentPrice": 0.0000202,
+      "quantity": 345000,
+      "value": 6.97,
+      "pnlPercent": -30.0,
+      "pnlDollar": -2.98,
+      "recommendation": "HOLD",
+      "reason": "Stop loss hit but holding for recovery - oversold condition"
+    },
+    "BTC": {
+      "symbol": "BTC",
+      "type": "crypto",
+      "entryPrice": 94500,
+      "currentPrice": 93380,
+      "quantity": 0.0105,
+      "value": 9.81,
+      "pnlPercent": -1.18,
+      "pnlDollar": -0.12,
+      "recommendation": "HOLD",
+      "reason": "Minor pullback in uptrend - holding position"
+    },
+    "PEPE": {
+      "symbol": "PEPE",
+      "type": "crypto",
+      "entryPrice": 0.0000135,
+      "currentPrice": 0.0000125,
+      "quantity": 740000,
+      "value": 9.25,
+      "pnlPercent": -7.14,
+      "pnlDollar": -0.71,
+      "recommendation": "HOLD",
+      "reason": "Consolidating - watching for breakout"
+    },
+    "TSLA": {
+      "symbol": "TSLA",
+      "type": "stock",
+      "entryPrice": 395,
+      "currentPrice": 386,
+      "quantity": 0.08,
+      "value": 30.88,
+      "pnlPercent": -2.20,
+      "pnlDollar": -0.72,
+      "recommendation": "HOLD",
+      "reason": "Stock pullback - holding for recovery"
+    }
+  },
+  "pendingOrders": {
+    "ORD-SHIB-001": {
+      "symbol": "SHIB",
+      "type": "crypto",
+      "action": "BUY",
+      "size": 9.95,
+      "status": "PENDING",
+      "priority": "HIGH",
+      "createdAt": "2025-01-10T00:05:00Z"
+    },
+    "ORD-DOGE-001": {
+      "symbol": "DOGE",
+      "type": "crypto",
+      "action": "BUY",
+      "size": 9.95,
+      "status": "PENDING",
+      "priority": "HIGH",
+      "createdAt": "2025-01-10T00:05:01Z"
+    }
+  },
+  "portfolioMetrics": {
+    "winRate": 0,
+    "totalTrades": 0,
+    "winningTrades": 0,
+    "losingTrades": 4,
+    "realizedPnL": 0,
+    "unrealizedPnL": -4.53
+  },
+  "circuitBreaker": {
+    "status": "GREEN",
+    "message": "All systems operational - ready for trading"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "risk_level": "CRITICAL",
+  "max_position_size": 0,
+  "max_portfolio_risk": 0.01,
+  "stop_loss_percentage": 100,
+  "daily_loss_limit": 0,
+  "max_drawdown_threshold": 0.05,
+  "volatility_threshold": 0.5,
+  "correlation_threshold": 0.9,
+  "var_limit": 0.01,
+  "exposure_limits": {
+    "AAPL": 0,
+    "TSLA": 0
+  },
+  "timestamp": "2025-03-26T23:59:59Z"
+}

@@ -1,0 +1,23 @@
+{
+  "orderId": "ORD-DOGE-001",
+  "timestamp": "2025-01-10T00:05:01Z",
+  "action": "BUY",
+  "symbol": "DOGE",
+  "assetType": "crypto",
+  "side": "buy",
+  "type": "market",
+  "positionSize": 9.95,
+  "positionSizePercent": 10.0,
+  "reason": "High priority BUY signal - Strong momentum: 15m +2.8%, 1h +3.5% (second highest in watchlist)",
+  "priority": "HIGH",
+  "riskManagement": {
+    "stopLoss": -5.0,
+    "takeProfit": 10.0,
+    "maxPositionSize": 9.95,
+    "trailingStop": false
+  },
+  "circuitBreakerStatus": "GREEN",
+  "accountValueAtOrder": 99.52,
+  "totalDeployedAtOrder": 39.28,
+  "expectedTotalAfterOrder": 49.23
+}

@@ -1,0 +1,15 @@
+{
+  "watchlist": [
+    {"symbol": "TSLA", "name": "Tesla", "exchange": "NASDAQ", "type": "stock"},
+    {"symbol": "NVDA", "name": "NVIDIA", "exchange": "NASDAQ", "type": "stock"},
+    {"symbol": "AAPL", "name": "Apple", "exchange": "NASDAQ", "type": "stock"},
+    {"symbol": "MSFT", "name": "Microsoft", "exchange": "NASDAQ", "type": "stock"},
+    {"symbol": "AMZN", "name": "Amazon", "exchange": "NASDAQ", "type": "stock"},
+    {"symbol": "META", "name": "Meta", "exchange": "NASDAQ", "type": "stock"},
+    {"symbol": "AMD", "name": "AMD", "exchange": "NASDAQ", "type": "stock"},
+    {"symbol": "PLTR", "name": "Palantir", "exchange": "NYSE", "type": "stock"},
+    {"symbol": "COIN", "name": "Coinbase", "exchange": "NASDAQ", "type": "stock"},
+    {"symbol": "SOFI", "name": "SoFi", "exchange": "NASDAQ", "type": "stock"}
+  ],
+  "last_update": ""
+}

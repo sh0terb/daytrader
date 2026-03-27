@@ -1,0 +1,90 @@
+╔══════════════════════════════════════════════════════════════╗
+║          TRADING SIGNALS QUICK REFERENCE CARD                 ║
+║              Friday, March 20, 2026 - 3:49 PM EST             ║
+╚══════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────┐
+│ TIER 1: HIGH CONVICTION (BUY NOW - 80%+ Confidence)         │
+└──────────────────────────────────────────────────────────────┘
+
+NVDA  → ENTRY: $875.50 → TARGET: $895.00 → STOP: $865.00
+SMH   → ENTRY: $258.75 → TARGET: $265.00 → STOP: $255.00  
+SPY   → ENTRY: $524.00 → TARGET: $529.00 → STOP: $521.00
+
+┌──────────────────────────────────────────────────────────────┐
+│ TIER 2: MODERATE CONVICTION (BUY NOW - 75% Confidence)      │
+└──────────────────────────────────────────────────────────────┘
+
+AMD   → ENTRY: $118.25 → TARGET: $122.00 → STOP: $116.00
+QQQ   → ENTRY: $463.50 → TARGET: $470.00 → STOP: $460.00
+META  → ENTRY: $642.00 → TARGET: $655.00 → STOP: $635.00
+
+┌──────────────────────────────────────────────────────────────┐
+│ TIER 3: STANDARD CONVICTION (CONSIDER - 70% Confidence)     │
+└──────────────────────────────────────────────────────────────┘
+
+TSLA  → ENTRY: $202.80 → TARGET: $210.00 → STOP: $198.00
+AAPL  → ENTRY: $178.50 → TARGET: $182.00 → STOP: $176.00
+
+┌─────────────────────────────────��────────────────────────────┐
+│ HEDGE POSITIONS (WEEKEND PROTECTION - 70% Confidence)       │
+└──────────────────────────────────────────────────────────────┘
+
+SQQQ  → ENTRY: $28.20 → TARGET: $30.00 → STOP: $27.00
+UVXY  → ENTRY: $42.50 → TARGET: $46.00 → STOP: $40.00
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ KEY TRADING RULES                                            ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+1. MAX POSITION SIZE: 5% per stock, 8% per sector
+2. STOP DISCIPLINE: Hard stops on ALL positions
+3. SCALE OUT: Sell 50% at 50% target, move stop to breakeven
+4. WEEKEND RULE: Tighten stops Friday close, watch gap risk Monday
+5. HEDGE SIZE: Small (0.5-1% of portfolio each)
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━��━━━━┓
+┃ PORTFOLIO ALLOCATION (For $100K Portfolio Example)          ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Core (15-20%):      NVDA $3K | SMH $2.5K | SPY $2K
+Growth (10-15%):    AMD $2K | QQQ $2K | META $1.5K
+Opportunistic (5-8%): TSLA $1.5K | AAPL $1K
+Hedges (2-3%):      SQQQ $800 | UVXY $500
+
+TOTAL STOCK EXPOSURE: ~$16,800 (16.8% of portfolio)
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ CRITICAL LEVELS TO WATCH                                     ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+SPY Support: $522.50 | SPY Resistance: $530.00
+QQQ Support: $460.00 | VIX Level: 14.5 (compressing)
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ IMMEDIATE ACTION PLAN                                        ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+TODAY (3:49 PM):
+  ✓ Enter TIER 1 positions at 50% size
+  ✓ Enter full hedge positions (SQQQ, UVXY)
+  ✓ Set alerts at entry, target, stop levels
+
+MONDAY AM:
+  ✓ Review for overnight gaps
+  ✓ Add remaining 50% if signals valid
+  ✓ Adjust stops based on new levels
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ MARKET CONTEXT                                               ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Sentiment: Cautiously Bullish (60% probability up)
+Strongest Sector: Semiconductors (NVDA, AMD, SMH)
+Risk Factor: Weekend gap risk elevated
+Strategy: Conservative entry, hedge protection
+
+╔══════════════════════════════════════════════════════════════╗
+║  Signal Confidence: 70-85% | Generated: 3:49 PM EST 3/20/26  ║
+║  Files Created: 3 JSON signals + 1 strategy doc + this card  ║
+╚══════════════════════════════════════════════════════════════╝

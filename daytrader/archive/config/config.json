@@ -1,0 +1,311 @@
+{
+  "daytrader": {
+    "version": "1.0.0",
+    "environment": "paper",
+    "trading_mode": "multi_asset",
+    
+    "accounts": {
+      "alpaca": {
+        "paper": true,
+        "api_key": "${ALPACA_API_KEY}",
+        "api_secret": "${ALPACA_API_SECRET}",
+        "base_url": "https://paper-api.alpaca.markets",
+        "crypto_url": "https://paper-api.alpaca.markets"
+      }
+    },
+    
+    "market_hours": {
+      "regular": {
+        "start": "09:30",
+        "end": "16:00",
+        "timezone": "America/New_York",
+        "days": ["monday", "tuesday", "wednesday", "thursday", "friday"]
+      },
+      "pre_market": {
+        "start": "04:00",
+        "end": "09:30",
+        "timezone": "America/New_York"
+      },
+      "after_hours": {
+        "start": "16:00",
+        "end": "20:00",
+        "timezone": "America/New_York"
+      },
+      "crypto": {
+        "hours": "24/7",
+        "timezone": "UTC"
+      }
+    },
+    
+    "agents": {
+      "researcher": {
+        "schedule": {
+          "pre_market": "08:00",
+          "morning_briefing": "08:30",
+          "crypto_monitoring": "continuous"
+        },
+        "heartbeat_interval": 3600000,
+        "tools": ["researcher_tools.json"]
+      },
+      "quant": {
+        "schedule": {
+          "signal_generation": "continuous",
+          "validation_interval": 300000
+        },
+        "heartbeat_interval": 1800000,
+        "tools": ["quant_tools.json"]
+      },
+      "executor": {
+        "schedule": {
+          "trade_execution": "on_signal",
+          "position_management": "continuous",
+          "end_of_day_recap": "16:05"
+        },
+        "heartbeat_interval": 900000,
+        "tools": ["executor_tools.json"]
+      }
+    },
+    
+    "risk": {
+      "max_position_size": 0.10,
+      "max_daily_loss": 0.05,
+      "hard_stop_loss": 0.10,
+      "max_daily_trades": 20,
+      "_note_max_positions": "No hard position count limit — capital preservation rules apply (10% per trade, 50% daily deployment max)",
+      "circuit_breakers": {
+        "daily_loss_5pct": "halt_new_trades",
+        "daily_loss_7pct": "close_all_positions_and_review",
+        "daily_loss_10pct": "hard_stop_trading_disabled",
+        "consecutive_losses": 3
+      },
+      "risk_safeguards": {
+        "prevent_risky_trades_near_limit": {
+          "enabled": true,
+          "description": "When within 2% of daily loss limit, only allow high-confidence trades",
+          "threshold": 0.08,
+          "action": "require_90_percent_confidence"
+        },
+        "escalating_restrictions": {
+          "at_minus_3pct": {"max_position": 0.05, "require_high_confidence": false},
+          "at_minus_5pct": {"max_position": 0.03, "require_high_confidence": true, "min_confidence": 85},
+          "at_minus_7pct": {"max_position": 0.02, "require_high_confidence": true, "min_confidence": 90, "close_positions": true},
+          "at_minus_10pct": {"max_position": 0, "trading_disabled": true, "message": "DAILY LIMIT REACHED - TRADING DISABLED"}
+        },
+        "options_specific": {
+          "max_position_of_equity": 0.05,
+          "max_position_of_available": 0.10,
+          "max_loss_per_trade": 1.0,
+          "iv_rank_limit": 75,
+          "days_to_expiry_min": 7
+        }
+      }
+    },
+    
+    "profit_strategy": {
+      "philosophy": "lock_in_wins",
+      "priority": "take_profits_when_available",
+      "approach_by_asset_class": {
+        "crypto": {
+          "strategy": "lock_in_immediately",
+          "reason": "crypto_volatility_can_flip_gains_fast",
+          "take_profit_1": {"percent": 1.5, "sell_percent": 50},
+          "take_profit_2": {"percent": 3.0, "sell_percent": 50},
+          "max_hold_time_minutes": 120
+        },
+        "stocks": {
+          "strategy": "standard_profit_taking",
+          "take_profit_1": {"percent": 1.5, "sell_percent": 50},
+          "take_profit_2": {"percent": 3.0, "sell_percent": 50}
+        },
+        "options": {
+          "strategy": "hold_for_larger_moves",
+          "reason": "options_have_time_decay_and_higher_potential",
+          "take_profit_1": {"percent": 25, "sell_percent": 50},
+          "take_profit_2": {"percent": 50, "sell_percent": 50},
+          "trail_stop": {"enabled": true, "trail_percent": 20},
+          "max_position_size": 0.02,
+          "max_loss_per_trade": 1.0,
+          "time_decay_warning": {"days_to_expiry": 7, "action": "exit_or_roll"},
+          "volatility_adjustments": {
+            "iv_rank_above_50": {"reduce_position": 0.5, "tighten_stops": true},
+            "iv_rank_above_75": {"skip_trade": true, "reason": "premium_too_rich"}
+          },
+          "profit_protection": {
+            "at_50_percent_profit": {"move_stop_to_breakeven": true},
+            "at_100_percent_profit": {"lock_in_75_percent": true},
+            "never_let_winner_become_loser": true
+          }
+        }
+      }
+    },
+    
+    "daily_targets": {
+      "portfolio_profit_target": 0.05,
+      "portfolio_loss_limit": 0.05,
+      "hard_stop_loss": 0.10,
+      "failure_threshold": 0.10,
+      "tracking": {
+        "reset_time": "00:00",
+        "timezone": "America/New_York"
+      },
+      "position_sizing_adjustment": {
+        "profit_status": {
+          "ahead_of_target": {"multiplier": 0.5, "message": "Lock in profits, reduce sizing"},
+          "on_target": {"multiplier": 1.0, "message": "Maintain current sizing"},
+          "behind_target": {"multiplier": 1.25, "message": "SLIGHTLY MORE AGGRESSIVE - Use 25% larger position sizes, ride winners longer"}
+        },
+        "loss_status": {
+          "at_minus_3pct": {"multiplier": 0.75, "require_high_confidence": false, "message": "Reduce sizing, be careful"},
+          "at_minus_5pct": {"multiplier": 0.5, "require_high_confidence": true, "min_confidence": 85, "message": "HALT: No new trades without 85%+ confidence"},
+          "at_minus_7pct": {"multiplier": 0.25, "require_high_confidence": true, "min_confidence": 90, "close_positions": true, "message": "DANGER: Close positions, review strategy"},
+          "at_minus_10pct": {"multiplier": 0, "trading_disabled": true, "message": "FAILURE: Daily limit reached, trading disabled"}
+        }
+      },
+      "win_compounding": {
+        "enabled": true,
+        "description": "small_wins_compound_better_than_chasing_home_runs",
+        "implementation": {
+          "add_to_winners": true,
+          "add_threshold_pct": 2.0,
+          "add_size_multiplier": 0.5,
+          "message": "When position is up 2%+ with strong trend, add 50% of original position size"
+        }
+      },
+      "aggressive_mode": {
+        "enabled": true,
+        "trigger": "behind_target_or_flat",
+        "conditions": {
+          "portfolio_pnl_lte_0": {
+            "multiplier": 1.25,
+            "message": "Portfolio flat or down - BE MORE AGGRESSIVE within limits",
+            "actions": [
+              "Increase position sizes by 25%",
+              "Take more signals when confidence >= 70%",
+              "Hold winners longer (trail stops instead of immediate TP)",
+              "Add to winning positions when trend confirmed"
+            ]
+          },
+          "portfolio_pnl_gt_0_lt_2pct": {
+            "multiplier": 1.1,
+            "message": "Small gain - Slightly more aggressive",
+            "actions": [
+              "Standard position sizes + 10%",
+              "Normal profit taking"
+            ]
+          },
+          "portfolio_pnl_gte_2pct": {
+            "multiplier": 1.0,
+            "message": "Good gain - Standard operation",
+            "actions": [
+              "Lock in profits aggressively",
+              "Standard position sizing"
+            ]
+          }
+        }
+      }
+    },
+    
+    "crypto": {
+      "enabled": true,
+      "symbols": [
+        "BTC/USD", "ETH/USD", "SOL/USD", "DOGE/USD",
+        "DOT/USD", "ARB/USD", "AVAX/USD", "LINK/USD",
+        "XRP/USD", "ADA/USD", "MATIC/USD", "LTC/USD"
+      ],
+      "max_position_size": 0.05,
+      "paper_trading": true,
+      "trading_hours": "24/7"
+    },
+    
+    "inverse_etfs": {
+      "enabled": true,
+      "description": "Inverse crypto ETFs for hedging - LONG positions that profit when crypto drops",
+      "symbols": {
+        "BITI": {
+          "name": "BetaPro Inverse Bitcoin ETF",
+          "type": "inverse_btc",
+          "leverage": -1,
+          "description": "Goes UP when Bitcoin goes DOWN",
+          "max_position_size": 0.05,
+          "notes": "Daily reset - for short-term hedging only"
+        },
+        "REKT": {
+          "name": "Direxion Daily Crypto Industry Bear 1X",
+          "type": "inverse_crypto_index",
+          "leverage": -1,
+          "description": "Goes UP when crypto industry index goes DOWN",
+          "max_position_size": 0.05,
+          "notes": "Daily reset - for short-term hedging only"
+        },
+        "BTCZ": {
+          "name": "T-REX 2X Inverse Bitcoin Daily Target",
+          "type": "inverse_btc_2x",
+          "leverage": -2,
+          "description": "2x leveraged inverse Bitcoin - higher risk/reward",
+          "max_position_size": 0.03,
+          "notes": "2x leverage - use with caution, daily reset"
+        }
+      },
+      "trading_rules": {
+        "max_hold_time_hours": 24,
+        "reason": "Daily reset causes decay - do not hold long-term",
+        "use_cases": [
+          "Hedge against crypto downturn when SHORT signals generated",
+          "Portfolio protection during high CVI (volatility) periods",
+          "Cash account alternative to short selling"
+        ],
+        "signal_mapping": {
+          "BTC_SHORT": "BITI_LONG",
+          "ETH_SHORT": "BITI_LONG (correlated hedge)",
+          "CRYPTO_BEARISH": "REKT_LONG"
+        }
+      }
+    },
+    
+    "volatility_index": {
+      "enabled": true,
+      "name": "CVI",
+      "description": "Crypto Volatility Index - fear gauge for crypto markets",
+      "source": "https://cvi.finance/",
+      "thresholds": {
+        "low_volatility": {
+          "range": "0-50",
+          "signal": "Normal trading, standard risk"
+        },
+        "elevated_volatility": {
+          "range": "50-75",
+          "signal": "Increase caution, reduce position sizes by 25%"
+        },
+        "high_volatility": {
+          "range": "75-100",
+          "signal": "Consider hedging with inverse ETFs, reduce positions by 50%"
+        },
+        "extreme_volatility": {
+          "range": "100+",
+          "signal": "High crash probability - hedge aggressively or stay in cash"
+        }
+      },
+      "confluence_factor": {
+        "weight": 0.10,
+        "description": "CVI level adds to confluence scoring"
+      }
+    },
+    
+    "discord": {
+      "notifications": true,
+      "channels": {
+        "trades": "daytrader-trades",
+        "alerts": "daytrader-alerts",
+        "reports": "daytrader-reports",
+        "status": "daytrader-status"
+      }
+    },
+    
+    "logging": {
+      "level": "INFO",
+      "file": "logs/daytrader.log",
+      "max_size": "10MB",
+      "backup_count": 5
+    }
+  }
+}

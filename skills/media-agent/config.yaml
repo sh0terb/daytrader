@@ -1,0 +1,75 @@
+# Media Agent Configuration
+
+qbittorrent:
+  host: localhost
+  port: 8090
+  # No auth needed - localhost bypass enabled
+  username: ""
+  password: ""
+  poll_interval: 300  # 5 minutes
+  stalled_threshold: 3600  # 1 hour
+
+plex:
+  host: localhost
+  port: 32400
+  token: "Gh3XfRr6J3W9xJz3"
+  scan_after_move: true
+
+storage:
+  downloads: /home/sh0ter/downloads
+  media:
+    - path: /media/usb2/media
+      categories:
+        - Movies
+        - TV Shows
+        - TV
+        - Anime
+        - Music
+        - Adult
+      priority: 1
+      min_free_gb: 100
+    - path: /media/usb1
+      categories:
+        - Overflow
+      priority: 2
+      min_free_gb: 50
+
+categories:
+  Movies: /media/usb2/media/Movies
+  TV: /media/usb2/media/TV Shows
+  TV Shows: /media/usb2/media/TV Shows
+  Anime: /media/usb2/media/Anime
+  Music: /media/usb2/media/Music
+  Adult: /media/usb2/media/Adult
+
+naming:
+  movies: "{title} ({resolution}).{audio}.{year}.{ext}"
+  tv: "{show} - {episode} ({resolution}).{audio}.{year}.{ext}"
+  # Resolution order for preference
+  resolution_priority:
+    - "4K"
+    - "1080p"
+    - "720p"
+    - "480p"
+  # Audio order for preference
+  audio_priority:
+    - "DTS-HD MA"
+    - "TrueHD"
+    - "DTS"
+    - "DD5.1"
+    - "AAC"
+
+discord:
+  notification_channel: "media"
+  report_on_complete: true
+  report_on_stalled: true
+  report_on_error: true
+
+monitoring:
+  # Report settings
+  daily_report_time: "09:00"
+  # Auto-move settings
+  auto_move_enabled: true
+  seed_ratio_required: 1.0
+  # Wait time after completion before moving
+  move_delay_minutes: 5

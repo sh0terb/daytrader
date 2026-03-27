@@ -1,0 +1,92 @@
+[
+  {
+    "symbol": "MSFT",
+    "signal": "HOLD",
+    "strength": "Moderate",
+    "rationale": "Currently showing -4% unrealized loss. Tech showing resilience but market-wide risk-off sentiment. Hold existing position, avoid adding until geopolitical clarity.",
+    "risk_level": "Medium",
+    "position_size": "0 (Hold existing)",
+    "timestamp": "2026-03-23 21:17:42"
+  },
+  {
+    "symbol": "NFLX",
+    "signal": "LONG",
+    "strength": "Weak",
+    "rationale": "Streaming services may see increased engagement during uncertainty. However, consumer discretionary at risk if situation escalates. Small position only.",
+    "risk_level": "Medium",
+    "position_size": "$10-15",
+    "timestamp": "2026-03-23 21:17:42"
+  },
+  {
+    "symbol": "QQQ",
+    "signal": "SHORT",
+    "strength": "Moderate",
+    "rationale": "Tech stocks vulnerable to risk-off sentiment. Inverse exposure could hedge portfolio. Consider SQQQ for 3x inverse if seeking aggressive hedge.",
+    "risk_level": "High",
+    "position_size": "$15-20",
+    "timestamp": "2026-03-23 21:17:42"
+  },
+  {
+    "symbol": "SPY",
+    "signal": "SHORT",
+    "strength": "Strong",
+    "rationale": "Broad market exposure to geopolitical risk. VIX elevated. Short SPY or buy puts for portfolio protection. Consider 1-2 month duration puts.",
+    "risk_level": "Medium",
+    "position_size": "$20-25",
+    "timestamp": "2026-03-23 21:17:42"
+  },
+  {
+    "symbol": "IWM",
+    "signal": "SHORT",
+    "strength": "Moderate",
+    "rationale": "Small cap stocks typically underperform during uncertainty. Higher volatility than large caps. Good hedge against existing long positions.",
+    "risk_level": "High",
+    "position_size": "$10-15",
+    "timestamp": "2026-03-23 21:17:42"
+  },
+  {
+    "symbol": "GLD",
+    "signal": "LONG",
+    "strength": "Strong",
+    "rationale": "Gold traditional safe haven during geopolitical tension. Iran situation drives oil and gold higher. Strong momentum expected.",
+    "risk_level": "Low",
+    "position_size": "$15-20",
+    "timestamp": "2026-03-23 21:17:42"
+  },
+  {
+    "symbol": "TLT",
+    "signal": "LONG",
+    "strength": "Moderate",
+    "rationale": "Long-term treasuries benefit from flight to safety. Rates may drop if situation escalates. Moderate position for balance.",
+    "risk_level": "Medium",
+    "position_size": "$10-15",
+    "timestamp": "2026-03-23 21:17:42"
+  },
+  {
+    "symbol": "VIX",
+    "signal": "LONG",
+    "strength": "Strong",
+    "rationale": "VIX elevated due to Iran situation. Direct play on continued uncertainty. Consider VIX calls or VXX ETF.",
+    "risk_level": "High",
+    "position_size": "$5-10",
+    "timestamp": "2026-03-23 21:17:42"
+  },
+  {
+    "symbol": "XLE",
+    "signal": "LONG",
+    "strength": "Strong",
+    "rationale": "Energy sector benefits from oil price spike due to Middle East tension. Iran situation directly supportive of oil prices.",
+    "risk_level": "Medium",
+    "position_size": "$15-20",
+    "timestamp": "2026-03-23 21:17:42"
+  },
+  {
+    "symbol": "F",
+    "signal": "HOLD",
+    "strength": "Weak",
+    "rationale": "Mentioned in briefing but avoid new positions per morning guidance. Existing exposure sufficient.",
+    "risk_level": "Medium",
+    "position_size": "0 (Hold existing)",
+    "timestamp": "2026-03-23 21:17:42"
+  }
+]

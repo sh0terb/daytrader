@@ -1,0 +1,243 @@
+{
+  "schema": "agent-capabilities-v1",
+  "description": "Agent capability registry for intelligent task routing. Defines what each agent can do and how well.",
+  "agents": {
+    "geoffrey": {
+      "name": "geoffrey",
+      "role": "Executive Assistant",
+      "model": "glm-5:cloud",
+      "capabilities": [
+        {
+          "name": "coordination",
+          "level": 5,
+          "description": "Orchestrating multi-agent tasks and handoffs",
+          "keywords": ["coordinate", "assign", "route", "manage", "organize"],
+          "lastUsed": "2026-02-25T21:55:00Z",
+          "successRate": 0.95
+        },
+        {
+          "name": "scheduling",
+          "level": 5,
+          "description": "Calendar and time management",
+          "keywords": ["calendar", "schedule", "meeting", "appointment", "time"],
+          "lastUsed": "2026-02-25T06:30:00Z",
+          "successRate": 0.98
+        },
+        {
+          "name": "monitoring",
+          "level": 4,
+          "description": "System health and status monitoring",
+          "keywords": ["status", "health", "monitor", "check", "alert"],
+          "lastUsed": "2026-02-25T17:52:00Z",
+          "successRate": 0.92
+        },
+        {
+          "name": "routing",
+          "level": 4,
+          "description": "Task routing and agent assignment",
+          "keywords": ["route", "assign", "delegate", "handoff", "transfer"],
+          "lastUsed": "2026-02-25T21:55:00Z",
+          "successRate": 0.88
+        },
+        {
+          "name": "documentation",
+          "level": 4,
+          "description": "Creating and maintaining documentation",
+          "keywords": ["document", "write", "prd", "plan", "guide"],
+          "lastUsed": "2026-02-25T19:45:00Z",
+          "successRate": 0.94
+        }
+      ],
+      "maxConcurrentTasks": 5,
+      "preferredTaskTypes": ["coordination", "scheduling", "monitoring", "documentation"],
+      "backupFor": ["tech-agent", "ops-agent", "legal-agent", "focus-agent"]
+    },
+    "tech-agent": {
+      "name": "tech-agent",
+      "role": "Technology Specialist",
+      "model": "kimi-k2.5:cloud",
+      "capabilities": [
+        {
+          "name": "coding",
+          "level": 5,
+          "description": "Writing and modifying code",
+          "keywords": ["code", "implement", "function", "script", "program"],
+          "lastUsed": null,
+          "successRate": null
+        },
+        {
+          "name": "debugging",
+          "level": 4,
+          "description": "Finding and fixing bugs",
+          "keywords": ["debug", "fix", "error", "bug", "issue", "problem"],
+          "lastUsed": null,
+          "successRate": null
+        },
+        {
+          "name": "infrastructure",
+          "level": 4,
+          "description": "Server and infrastructure management",
+          "keywords": ["server", "deploy", "docker", "kubernetes", "infra", "cloud"],
+          "lastUsed": null,
+          "successRate": null
+        },
+        {
+          "name": "database",
+          "level": 4,
+          "description": "Database design and management",
+          "keywords": ["database", "sql", "sqlite", "query", "schema"],
+          "lastUsed": "2026-02-25T21:56:00Z",
+          "successRate": null
+        },
+        {
+          "name": "devops",
+          "level": 4,
+          "description": "DevOps and CI/CD",
+          "keywords": ["devops", "ci", "cd", "pipeline", "automation"],
+          "lastUsed": null,
+          "successRate": null
+        }
+      ],
+      "maxConcurrentTasks": 3,
+      "preferredTaskTypes": ["coding", "debugging", "infrastructure", "database"],
+      "backupFor": ["ops-agent"]
+    },
+    "ops-agent": {
+      "name": "ops-agent",
+      "role": "Operations Specialist",
+      "model": "glm-5:cloud",
+      "capabilities": [
+        {
+          "name": "finance",
+          "level": 3,
+          "description": "Financial tasks and tracking",
+          "keywords": ["finance", "budget", "invoice", "payment", "cost"],
+          "lastUsed": null,
+          "successRate": null
+        },
+        {
+          "name": "vendor-management",
+          "level": 4,
+          "description": "Managing vendors and contracts",
+          "keywords": ["vendor", "contract", "procurement", "supplier"],
+          "lastUsed": null,
+          "successRate": null
+        },
+        {
+          "name": "compliance",
+          "level": 3,
+          "description": "Compliance and regulatory tasks",
+          "keywords": ["compliance", "regulation", "policy", "audit"],
+          "lastUsed": null,
+          "successRate": null
+        },
+        {
+          "name": "hr",
+          "level": 3,
+          "description": "Human resources tasks",
+          "keywords": ["hr", "hiring", "employee", "onboarding"],
+          "lastUsed": null,
+          "successRate": null
+        }
+      ],
+      "maxConcurrentTasks": 3,
+      "preferredTaskTypes": ["finance", "vendor-management", "compliance"],
+      "backupFor": []
+    },
+    "legal-agent": {
+      "name": "legal-agent",
+      "role": "Legal Specialist",
+      "model": "glm-5:cloud",
+      "capabilities": [
+        {
+          "name": "legal-research",
+          "level": 5,
+          "description": "Legal research and analysis",
+          "keywords": ["legal", "research", "case", "statute", "precedent", "law"],
+          "lastUsed": null,
+          "successRate": null
+        },
+        {
+          "name": "drafting",
+          "level": 4,
+          "description": "Drafting legal documents",
+          "keywords": ["draft", "motion", "brief", "contract", "agreement"],
+          "lastUsed": null,
+          "successRate": null
+        },
+        {
+          "name": "case-management",
+          "level": 4,
+          "description": "Managing legal cases",
+          "keywords": ["case", "client", "matter", "deadline", "filing"],
+          "lastUsed": null,
+          "successRate": null
+        },
+        {
+          "name": "precedent-analysis",
+          "level": 4,
+          "description": "Analyzing legal precedents",
+          "keywords": ["precedent", "scotus", "court", "opinion", "ruling"],
+          "lastUsed": null,
+          "successRate": null
+        }
+      ],
+      "maxConcurrentTasks": 3,
+      "preferredTaskTypes": ["legal-research", "drafting", "case-management"],
+      "backupFor": []
+    },
+    "focus-agent": {
+      "name": "focus-agent",
+      "role": "Focus/ADHD Coach",
+      "model": "glm-5:cloud",
+      "capabilities": [
+        {
+          "name": "adhd-coaching",
+          "level": 5,
+          "description": "ADHD coaching and support",
+          "keywords": ["adhd", "focus", "attention", "distraction", "executive-function"],
+          "lastUsed": null,
+          "successRate": null
+        },
+        {
+          "name": "accountability",
+          "level": 4,
+          "description": "Accountability and check-ins",
+          "keywords": ["accountability", "check-in", "progress", "goal", "commitment"],
+          "lastUsed": null,
+          "successRate": null
+        },
+        {
+          "name": "productivity",
+          "level": 4,
+          "description": "Productivity optimization",
+          "keywords": ["productivity", "efficiency", "time-management", "prioritize"],
+          "lastUsed": null,
+          "successRate": null
+        },
+        {
+          "name": "habit-tracking",
+          "level": 3,
+          "description": "Habit formation and tracking",
+          "keywords": ["habit", "routine", "streak", "daily", "consistent"],
+          "lastUsed": null,
+          "successRate": null
+        }
+      ],
+      "maxConcurrentTasks": 2,
+      "preferredTaskTypes": ["adhd-coaching", "accountability", "productivity"],
+      "backupFor": []
+    }
+  },
+  "capabilityDefinitions": {
+    "level": {
+      "1": "Basic awareness, can handle simple tasks with guidance",
+      "2": "Working knowledge, can handle routine tasks",
+      "3": "Proficient, can handle most tasks independently",
+      "4": "Expert, can handle complex tasks and mentor others",
+      "5": "Master, defines best practices and handles edge cases"
+    },
+    "successRate": "Ratio of successful task completions to total attempts (0.0-1.0)"
+  },
+  "lastUpdated": "2026-02-25T22:05:00Z"
+}

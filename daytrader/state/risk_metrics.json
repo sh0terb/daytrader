@@ -1,0 +1,52 @@
+=== RISK METRICS CALCULATION ===
+Timestamp: 2026-03-22T09:05:10Z
+
+**PORTFOLIO OVERVIEW:**
+- Total Equity: $847.55
+- Cash: $244.73 (28.9%)
+- Invested: $602.82 (71.1%)
+- Position Count: 13 / 10 (130% of limit - VIOLATION)
+
+**POSITION LIMIT VIOLATION:**
+❌ Current: 13 positions
+❌ Limit: 10 positions
+❌ Over by: 3 positions
+
+**POSITION BREAKDOWN:**
+1. F260327C00010500: $77.00 (9.08%) - Options position, -38.89% PnL
+2. MSFT: $95.47 (11.26%) - Stock, -4.19% PnL  
+3. SMCI: $74.93 (8.84%) - Stock, -8.64% PnL
+4. SOLUSD: $80.38 (9.48%) - Crypto, -1.59% PnL
+5. LTCUSD: $68.20 (8.05%) - Crypto, -1.72% PnL
+6. PEPEUSD: $68.81 (8.12%) - MEME coin, -3.32% PnL
+7. SHIBUSD: $51.51 (6.08%) - MEME coin, -3.02% PnL
+8. XRPUSD: $49.64 (5.86%) - Crypto, -2.68% PnL
+9. BONKUSD: $20.59 (2.43%) - MEME coin, -3.67% PnL
+10. NFLX: $5.75 (0.68%) - Stock, -3.42% PnL
+11. ETHUSD: $10.53 (1.24%) - Crypto, +0.45% PnL
+12. LINKUSD: $0.0066 (0.001%) - Crypto, -4.02% PnL
+13. DOGEUSD: $0.000001 (0.0001%) - MEME coin, -0.60% PnL
+
+**CRITICAL ISSUES IDENTIFIED:**
+1. ❌ POSITION LIMIT EXCEEDED: 13 positions vs 10 max
+2. ❌ MEME COIN CONCENTRATION: 4 meme coins (BONK, PEPE, SHIB, DOGE) = $141.90 (16.7%)
+3. ❌ HIGH LOSS POSITIONS: 
+   - F260327C00010500: -38.89% PnL (-$49)
+   - SMCI: -8.64% PnL (-$7.08)
+   - MSFT: -4.19% PnL (-$4.18)
+4. ❌ MOST POSITIONS NEGATIVE: 11/13 positions showing unrealized losses
+
+**PORTFOLIO HEAT:** HIGH
+- Concentration in high-risk assets (meme coins)
+- Multiple significant drawdowns
+- Exceeding position limits
+
+**CIRCUIT BREAKER STATUS:**
+- Tier: GREEN
+- Daily Loss: Unknown (need trading history)
+- Can Trade: YES (but shouldn't due to position limit)
+
+**RECOMMENDATION:** 
+IMMEDIATE POSITION REDUCTION REQUIRED
+Priority: Close 3+ positions to get under limit
+Focus: Meme coins and worst performers first

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "description": "Retention policy for Discord archive files",
+  "archivePath": "/home/sh0ter/.openclaw/workspace/memory/discord",
+  "policies": {
+    "legal": {
+      "description": "Legal channels - 3 year retention for compliance",
+      "retentionDays": 1095,
+      "channels": [
+        "legal-drafting",
+        "legal-discovery",
+        "legal-clients",
+        "legal-research",
+        "legal-general",
+        "legal-cases"
+      ]
+    },
+    "general": {
+      "description": "General channels - 1 year retention",
+      "retentionDays": 365,
+      "channels": [
+        "ge0ffrey",
+        "tech-dev",
+        "tech-general",
+        "tech-infra",
+        "tech-qa",
+        "tech-docs",
+        "tech-architecture",
+        "ops-general",
+        "ops-finance",
+        "ops-hr",
+        "ops-compliance",
+        "ops-vendors",
+        "exec-strategy",
+        "exec-focus",
+        "exec-calendar",
+        "exec-personal",
+        "bot-commands",
+        "bot-logs",
+        "bot-status"
+      ]
+    }
+  },
+  "defaultPolicy": "general",
+  "logFile": "/home/sh0ter/.openclaw/workspace/memory/discord/retention-log.json"
+}

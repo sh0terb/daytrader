@@ -1,0 +1,73 @@
+{
+  "timestamp": "2026-03-19T17:10:00-04:00",
+  "trading_signals": [
+    {
+      "direction": "BUY",
+      "symbol": "SOL",
+      "confidence": "HIGH",
+      "reasoning": "Very strong momentum across both timeframes (15m: +2.1%, 1h: +3.5%). Highest momentum score in watchlist.",
+      "position_size": "$10",
+      "timeframe": "15m",
+      "indicators": {
+        "momentum_15m": 2.1,
+        "momentum_1h": 3.5
+      },
+      "signal_id": "BUY_SOL_001"
+    },
+    {
+      "direction": "BUY", 
+      "symbol": "BTC",
+      "confidence": "MEDIUM",
+      "reasoning": "Strong momentum (15m: +0.8%, 1h: +1.2%) backed by positive ETF inflows news ($500M). Already holding position but momentum supports adding.",
+      "position_size": "$10",
+      "timeframe": "15m",
+      "indicators": {
+        "momentum_15m": 0.8,
+        "momentum_1h": 1.2
+      },
+      "catalyst": "Bitcoin ETF inflows surge $500M",
+      "signal_id": "BUY_BTC_001"
+    },
+    {
+      "direction": "BUY",
+      "symbol": "ETH", 
+      "confidence": "MEDIUM",
+      "reasoning": "Good momentum (15m: +0.5%, 1h: +0.8%) with bullish trend across timeframes.",
+      "position_size": "$10",
+      "timeframe": "15m",
+      "indicators": {
+        "momentum_15m": 0.5,
+        "momentum_1h": 0.8
+      },
+      "signal_id": "BUY_ETH_001"
+    },
+    {
+      "direction": "BUY",
+      "symbol": "DOGE",
+      "confidence": "LOW",
+      "reasoning": "Moderate positive momentum (15m: +0.3%, 1h: +0.4%) showing upward trend.",
+      "position_size": "$10",
+      "timeframe": "15m", 
+      "indicators": {
+        "momentum_15m": 0.3,
+        "momentum_1h": 0.4
+      },
+      "signal_id": "BUY_DOGE_001"
+    }
+  ],
+  "sell_signals": [],
+  "market_conditions": {
+    "circuit_breaker": "GREEN",
+    "total_value": "$100.08",
+    "cash_available": "$80",
+    "market_hours": "CRYPTO_ONLY",
+    "notes": "Stock market closed (5:10 PM EST). Focusing on crypto signals only."
+  },
+  "summary": {
+    "total_signals": 4,
+    "buy_signals": 4,
+    "sell_signals": 0,
+    "highest_confidence": "SOL",
+    "recommended_allocation": "$40 (4 positions of $10 each)"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "timestamp": "2025-03-26T15:00:00Z",
+  "positions": [
+    {
+      "symbol": "WIFUSD",
+      "quantity": 800.0,
+      "avg_cost": 3.25,
+      "last_price": 1.42,
+      "market_value": 1136.0,
+      "unrealized_pl": -1464.0,
+      "unrealized_pl_pct": -56.31,
+      "sector": "Cryptocurrency",
+      "entry_date": "2025-03-15T10:30:00Z",
+      "strategy": "momentum_breakout"
+    },
+    {
+      "symbol": "BODEN",
+      "quantity": 5000.0,
+      "avg_cost": 0.85,
+      "last_price": 0.12,
+      "market_value": 600.0,
+      "unrealized_pl": -3650.0,
+      "unrealized_pl_pct": -85.88,
+      "sector": "Cryptocurrency",
+      "entry_date": "2025-03-18T14:22:00Z",
+      "strategy": "meme_coin_play"
+    },
+    {
+      "symbol": "GME",
+      "quantity": 50.0,
+      "avg_cost": 25.0,
+      "last_price": 12.75,
+      "market_value": 637.5,
+      "unrealized_pl": -612.5,
+      "unrealized_pl_pct": -49.0,
+      "sector": "Consumer Discretionary",
+      "entry_date": "2025-03-10T09:45:00Z",
+      "strategy": "short_squeeze_potential"
+    },
+    {
+      "symbol": "AMC",
+      "quantity": 200.0,
+      "avg_cost": 8.5,
+      "last_price": 4.2,
+      "market_value": 840.0,
+      "unrealized_pl": -860.0,
+      "unrealized_pl_pct": -50.59,
+      "sector": "Communication Services",
+      "entry_date": "2025-03-12T11:15:00Z",
+      "strategy": "short_squeeze_potential"
+    },
+    {
+      "symbol": "NVDA",
+      "quantity": 5.0,
+      "avg_cost": 485.0,
+      "last_price": 875.28,
+      "market_value": 4376.4,
+      "unrealized_pl": 1951.4,
+      "unrealized_pl_pct": 80.47,
+      "sector": "Technology",
+      "entry_date": "2025-02-28T13:30:00Z",
+      "strategy": "ai_momentum"
+    },
+    {
+      "symbol": "TSLA",
+      "quantity": 15.0,
+      "avg_cost": 248.5,
+      "last_price": 182.63,
+      "market_value": 2739.45,
+      "unrealized_pl": -988.05,
+      "unrealized_pl_pct": -26.5,
+      "sector": "Consumer Discretionary",
+      "entry_date": "2025-03-05T10:00:00Z",
+      "strategy": "ev_growth"
+    },
+    {
+      "symbol": "COIN",
+      "quantity": 25.0,
+      "avg_cost": 89.25,
+      "last_price": 221.57,
+      "market_value": 5539.25,
+      "unrealized_pl": 3308.0,
+      "unrealized_pl_pct": 148.25,
+      "sector": "Financial Services",
+      "entry_date": "2025-02-20T15:45:00Z",
+      "strategy": "crypto_infrastructure"
+    },
+    {
+      "symbol": "HOOD",
+      "quantity": 150.0,
+      "avg_cost": 12.75,
+      "last_price": 17.34,
+      "market_value": 2601.0,
+      "unrealized_pl": 688.5,
+      "unrealized_pl_pct": 36.0,
+      "sector": "Financial Services",
+      "entry_date": "2025-03-01T09:30:00Z",
+      "strategy": "fintech_growth"
+    },
+    {
+      "symbol": "MSTR",
+      "quantity": 10.0,
+      "avg_cost": 1025.0,
+      "last_price": 1324.58,
+      "market_value": 13245.8,
+      "unrealized_pl": 2995.8,
+      "unrealized_pl_pct": 29.2,
+      "sector": "Technology",
+      "entry_date": "2025-02-25T14:20:00Z",
+      "strategy": "bitcoin_proxy"
+    }
+  ],
+  "total_positions": 9,
+  "total_market_value": 29675.4,
+  "cash": 490.0,
+  "account_value": 30165.4
+}

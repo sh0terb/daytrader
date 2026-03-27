@@ -1,0 +1,80 @@
+{
+  "signals": [
+    {
+      "symbol": "NVDA",
+      "signal": "BUY",
+      "confidence": "HIGH",
+      "timestamp": "2025-01-08T15:30:00Z",
+      "price": 875.23,
+      "indicators": {
+        "momentum_score": 82.95,
+        "volume_trend": "STRONG",
+        "volume_zscore": 2.45,
+        "technical_pattern": "GOLDEN_CROSS",
+        "rsi": 68.67,
+        "catalyst_present": true,
+        "catalyst_type": "earnings_beat"
+      },
+      "reasoning": [
+        "Momentum score 82.95 - Very strong bullish momentum",
+        "Volume surge +132% above average - Institutional buying pressure",
+        "Golden cross pattern - Long-term bullish trend confirmed",
+        "AI chip demand catalyst - Fundamental driver",
+        "Price above all key moving averages - Technical strength"
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "signal": "BUY",
+      "confidence": "HIGH",
+      "timestamp": "2025-01-08T15:30:00Z",
+      "price": 421.35,
+      "indicators": {
+        "momentum_score": 72.32,
+        "volume_trend": "STRONG",
+        "volume_zscore": 1.89,
+        "technical_pattern": "GOLDEN_CROSS",
+        "rsi": 61.22,
+        "catalyst_present": true,
+        "catalyst_type": "product_launch"
+      },
+      "reasoning": [
+        "Momentum score 72.32 - Strong bullish momentum",
+        "Volume increase +45% - Growing interest",
+        "Golden cross pattern - Bullish trend formation",
+        "Cybertruck delivery catalyst - Product cycle driver",
+        "Price consolidating above EMAs - Healthy pullback setup"
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "signal": "BUY",
+      "confidence": "MEDIUM",
+      "timestamp": "2025-01-08T15:30:00Z",
+      "price": 142.55,
+      "indicators": {
+        "momentum_score": 74.85,
+        "volume_trend": "STRONG",
+        "volume_zscore": 2.12,
+        "technical_pattern": "GOLDEN_CROSS",
+        "rsi": 65.43,
+        "catalyst_present": true,
+        "catalyst_type": "ai_chip_competition"
+      },
+      "reasoning": [
+        "Momentum score 74.85 - Strong bullish momentum",
+        "Volume surge +89% - Above average interest",
+        "Golden cross pattern - Bullish technical setup",
+        "AI chip competition catalyst - Market positioning",
+        "Price approaching resistance - Monitor for breakout"
+      ]
+    }
+  ],
+  "sell_signals": [],
+  "market_conditions": {
+    "overall_sentiment": "BULLISH",
+    "volatility_regime": "MODERATE",
+    "volume_profile": "ABOVE_AVERAGE",
+    "timestamp": "2025-01-08T15:30:00Z"
+  }
+}

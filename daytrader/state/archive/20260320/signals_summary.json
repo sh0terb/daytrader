@@ -1,0 +1,133 @@
+{
+  "timestamp": "2026-03-17T11:30:00Z",
+  "cycle_time_edt": "07:30",
+  "market_status": "OVERNIGHT",
+  "portfolio": {
+    "equity": 989.11,
+    "cash": 30.74,
+    "margin_used": 0,
+    "unrealized_pnl": 8.91,
+    "unrealized_pnl_pct": 0.9,
+    "positions_count": 7,
+    "status": "GREEN"
+  },
+  "positions": [
+    {
+      "symbol": "BONKUSD",
+      "quantity": 625000,
+      "value": 50,
+      "pnl_pct": 1.6,
+      "momentum_15m": 0.08,
+      "momentum_1h": 0.6,
+      "action": "HOLD"
+    },
+    {
+      "symbol": "MSFT",
+      "quantity": 0.59,
+      "value": 240,
+      "pnl_pct": 0.18,
+      "momentum_15m": 0,
+      "momentum_1h": 0,
+      "action": "HOLD"
+    },
+    {
+      "symbol": "MSTR",
+      "quantity": 0.26,
+      "value": 250,
+      "pnl_pct": 2.51,
+      "momentum_15m": 0,
+      "momentum_1h": 0,
+      "action": "WATCH"
+    },
+    {
+      "symbol": "NFLX",
+      "quantity": 0.54,
+      "value": 250,
+      "pnl_pct": -0.08,
+      "momentum_15m": 0,
+      "momentum_1h": 0,
+      "action": "HOLD"
+    },
+    {
+      "symbol": "NVDA",
+      "quantity": 2.07,
+      "value": 250,
+      "pnl_pct": -0.27,
+      "momentum_15m": 0,
+      "momentum_1h": 0,
+      "action": "HOLD"
+    },
+    {
+      "symbol": "PEPEUSD",
+      "quantity": 500000,
+      "value": 50,
+      "pnl_pct": 0.25,
+      "momentum_15m": 0.25,
+      "momentum_1h": 0.25,
+      "action": "HOLD"
+    },
+    {
+      "symbol": "SHIBUSD",
+      "quantity": 6250000,
+      "value": 50,
+      "pnl_pct": 0.08,
+      "momentum_15m": 0.24,
+      "momentum_1h": 0.89,
+      "action": "HOLD"
+    }
+  ],
+  "crypto_signals": {
+    "total": 9,
+    "new": 9,
+    "updated": 0,
+    "closed": 0,
+    "signals": [
+      { "symbol": "SKYUSD", "confidence": 78, "type": "SCALP", "direction": "LONG" },
+      { "symbol": "BTCUSD", "confidence": 72, "type": "SCALP", "direction": "LONG" },
+      { "symbol": "RENDERUSD", "confidence": 70, "type": "SCALP", "direction": "LONG" },
+      { "symbol": "CRVUSD", "confidence": 68, "type": "SCALP", "direction": "LONG" },
+      { "symbol": "DOGEUSD", "confidence": 65, "type": "SCALP", "direction": "LONG" },
+      { "symbol": "ETHUSD", "confidence": 65, "type": "SCALP", "direction": "LONG" },
+      { "symbol": "GRTUSD", "confidence": 63, "type": "SCALP", "direction": "LONG" },
+      { "symbol": "ONDOUSD", "confidence": 62, "type": "SCALP", "direction": "LONG" },
+      { "symbol": "AAVEUSDT", "confidence": 61, "type": "SCALP", "direction": "LONG" }
+    ]
+  },
+  "stock_signals": {
+    "total": 0,
+    "new": 0,
+    "pending": 2,
+    "signals": [],
+    "pending_signals": [
+      { "symbol": "NVDA", "direction": "LONG", "confidence": 58 },
+      { "symbol": "MSTR", "direction": "LONG", "confidence": 60 }
+    ]
+  },
+  "news_catalysts": {
+    "crypto_bullish": 4,
+    "crypto_bearish": 0,
+    "stock_bullish": 3,
+    "stock_bearish": 0,
+    "key_events": [
+      "BTC tops $75,000",
+      "ETH Tom Lee bottom signal",
+      "DOGE whale accumulation",
+      "SHIB burn event",
+      "US geopolitical tensions"
+    ]
+  },
+  "market_analysis": {
+    "crypto_sentiment": "BULLISH",
+    "stock_sentiment": "NEUTRAL",
+    "overall_sentiment": "CAUTIOUSLY_BULLISH",
+    "volatility": "MEDIUM",
+    "risk_level": "MEDIUM"
+  },
+  "actions_taken": {
+    "trades_executed": 0,
+    "positions_added": 0,
+    "positions_closed": 0,
+    "signals_generated": 9
+  },
+  "next_cycle": "2026-03-17T11:35:00Z"
+}

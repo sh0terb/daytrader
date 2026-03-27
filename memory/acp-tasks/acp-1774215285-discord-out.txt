@@ -1,0 +1,34 @@
+🏗️ **ACP Task:** `acp-1774215285`
+📋 **Request:** Review the current task management system
+🌿 **Branch:** `n/a (plan only)`
+🔧 **Repo:** `/home/sh0ter/.openclaw/workspace`
+
+---
+
+## Summary
+The implementation will formalize and upgrade the markdown-based task management system within the `tasks/` directory. It establishes a structured format for tracking project backlogs, current focus items, and historical task completion, ensuring that autonomous agents can reliably parse, update, and manage their own workloads without losing context.
+
+## Files to Modify
+*   `tasks/tasks.md`: Restructure into a standardized markdown table or strict list format with properties for `[Status]`, `[Priority]`, `[Assignee/Subagent]`, and `[Context Link]`.
+*   `tasks/focus.md`: Update to act as a strict single-item or active-sprint tracker that points directly to the highest priority item from `tasks.md`. 
+*   `AGENTS.md`: Update the "Context Recovery" and "Every Session" sections to instruct the agent on the exact syntax and lifecycle of the new task management workflow (e.g., how to mark a task as complete and rotate focus).
+
+## New Files
+*   `tasks/TEMPLATE.md`: A boilerplate markdown template for defining complex, multi-step tasks. Includes sections for Acceptance Criteria, Context, and Sub-tasks.
+*   `tasks/archive.md`: A historical log where completed items from `tasks.md` are moved. This keeps the active task list lean while preserving a searchable history of accomplishments for `MEMORY.md` curation.
+
+## Dependencies
+None. This relies entirely on standard Markdown parsing and local file system operations currently available to the agent.
+
+## Risk Assessment
+**Level:** Low
+**Rationale:** The changes are purely structural and process-oriented, involving markdown files. There is no code execution risk or external dependency risk. The main unknown is ensuring the agent's parsing logic consistently adheres to the new markdown structure without breaking existing workflows.
+
+## Suggested Test Cases
+1.  **Parse Active Focus:** The agent can accurately read `tasks/focus.md` and output the current primary objective and its associated context without human intervention.
+2.  **Task Instantiation:** The agent can create a new task file or entry using `tasks/TEMPLATE.md` and correctly link it in `tasks/tasks.md`.
+3.  **Task Lifecycle Completion:** Simulate a completed task; verify that the agent correctly removes the entry from `tasks/tasks.md`, appends it to `tasks/archive.md`, and clears/updates `tasks/focus.md`.
+4.  **Format Adherence:** Intentionally add a malformed task entry to `tasks.md` and verify the agent can either self-correct the formatting or gracefully ignore it without crashing its context-gathering loop.
+
+---
+✅ Reply `!approve acp-1774215285` to execute  |  ❌ Reply `!reject acp-1774215285` to cancel

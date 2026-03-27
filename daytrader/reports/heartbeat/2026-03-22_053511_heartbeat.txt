@@ -1,0 +1,27 @@
+HEARTBEAT REPORT - 2026-03-22T05:35:11.190719+00:00
+==================================================
+
+SYSTEM STATUS: ✓ HEALTHY
+- Circuit Breaker: CLOSED (Tier 0) - Trading enabled
+- Last Heartbeat: 2026-03-22T05:35:01Z
+- Market Status: OVERNIGHT (Crypto 24/7)
+
+ACCOUNT OVERVIEW:
+- Equity: $851.74
+- Cash: $265.72
+- Buying Power: $265.72
+- Active Positions: 12
+- Total Unrealized PnL: -$63.68
+
+PORTFOLIO CONCERNS:
+⚠ Critical: F260327C00010500 option -38.89% (-$49.00)
+⚠ High: SMCI -8.64% (-$7.08)
+⚠ Moderate: Multiple crypto positions showing losses
+
+TRADING OPPORTUNITIES:
+- 22 scalp opportunities identified
+- 21 LONG signals, 1 SHORT signal
+- Top signals: BTCUSD (3.55), HYPEUSD (3.53), JUPUSD (3.48)
+
+NO IMMEDIATE ACTION REQUIRED
+Next heartbeat scheduled in 5 minutes.

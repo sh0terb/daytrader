@@ -1,0 +1,21 @@
+{
+  "symbol": "AAPL",
+  "signal_type": "SWING_ENTRY",
+  "direction": "LONG",
+  "confidence": 0.74,
+  "entry_price_target": 210.00,
+  "stop_loss": 202.00,
+  "take_profit_1": 225.00,
+  "take_profit_2": 240.00,
+  "position_size_pct": 0.04,
+  "rationale": "Apple Intelligence launch driving upgrade cycle. Services revenue hitting new highs. China weakness priced in.",
+  "confluence_factors": [
+    "iPhone 16/AI features catalyst",
+    "Services revenue compounder",
+    "Buyback yield ~3%",
+    "Dividend aristocrat"
+  ],
+  "timestamp": "2025-07-14T10:30:00Z",
+  "status": "ACTIVE",
+  "expires": "2025-07-15T10:30:00Z"
+}

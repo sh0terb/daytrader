@@ -1,0 +1,21 @@
+{
+  "symbol": "RDDT",
+  "signal_type": "ENTRY",
+  "direction": "LONG",
+  "confidence": 0.82,
+  "entry_price_target": 145.50,
+  "stop_loss": 138.00,
+  "take_profit_1": 152.00,
+  "take_profit_2": 160.00,
+  "position_size_pct": 0.04,
+  "rationale": "Reddit showing strong momentum post-IPO. Social media sentiment bullish. Weekly breakout pattern forming.",
+  "confluence_factors": [
+    "Breakout above recent consolidation",
+    "Strong volume accumulation",
+    "Sentiment shift positive",
+    "Options flow showing call interest"
+  ],
+  "timestamp": "2025-07-14T10:30:00Z",
+  "status": "ACTIVE",
+  "expires": "2025-07-15T10:30:00Z"
+}

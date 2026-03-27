@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-03-26T10:49:37Z",
+  "options_flow": [],
+  "market_conditions": {
+    "vix": 18.5,
+    "spy_volatility": 0.12,
+    "market_sentiment": "neutral"
+  },
+  "last_updated": "2026-03-26T10:49:37Z"
+}

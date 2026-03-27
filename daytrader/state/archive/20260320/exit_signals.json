@@ -1,0 +1,10 @@
+[
+  {
+    "ticker": "BONK",
+    "action": "PARTIAL_EXIT",
+    "confidence": 65,
+    "rationale": "P&L +2.92% approaching +3% profit target. Lock in partial profits while maintaining core position.",
+    "percentage": 50,
+    "timestamp": "2026-03-17T19:35:00Z"
+  }
+]

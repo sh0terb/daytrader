@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-03-28T12:45:00.000Z",
+  "overall_status": "CRITICAL",
+  "services": {
+    "docker_containers": {
+      "status": "DOWN",
+      "message": "No containers running",
+      "containers": []
+    },
+    "agent_processes": {
+      "status": "DOWN",
+      "message": "No agent processes detected",
+      "processes": []
+    },
+    "trading_engine": {
+      "status": "DOWN",
+      "message": "Trading engine not running",
+      "active_trades": 0
+    },
+    "database": {
+      "status": "UNKNOWN",
+      "message": "Cannot connect - services down"
+    },
+    "market_data_feed": {
+      "status": "DOWN",
+      "message": "Market data feed inactive"
+    }
+  },
+  "error_conditions": [
+    {
+      "severity": "CRITICAL",
+      "component": "system",
+      "message": "Complete system outage - all services down",
+      "timestamp": "2026-03-28T12:45:00.000Z"
+    }
+  ],
+  "performance_metrics": {
+    "cpu_usage": 0,
+    "memory_usage": 0,
+    "disk_usage": 0,
+    "network_io": 0
+  },
+  "last_heartbeat": "2026-03-28T12:21:00.000Z",
+  "uptime_seconds": 0
+}

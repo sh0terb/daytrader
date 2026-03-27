@@ -1,0 +1,88 @@
+{
+  "timestamp": "2026-03-23T09:50:00-04:00",
+  "market_status": "OPEN",
+  "geopolitical_risk_level": "HIGH",
+  "signals": [
+    {
+      "symbol": "SPY",
+      "side": "buy",
+      "quantity": 0.5,
+      "price": 425.0,
+      "signal_type": "LIMIT_BUY",
+      "stop_loss": 420.0,
+      "take_profit": 435.0,
+      "confidence": 75,
+      "status": "NEW",
+      "timestamp": "2026-03-23T09:50:00-04:00",
+      "reason": "SPY approaching key support at $425. If level holds, expect bounce to $435 resistance. Risk: Geopolitical tensions could break support. Entry on limit order at support test.",
+      "tags": ["etf", "sp500", "support_bounce", "geopolitical_hedge"],
+      "signal_id": "SIG-SPY-001-425support"
+    },
+    {
+      "symbol": "SPY",
+      "side": "sell",
+      "quantity": 0.5,
+      "price": 420.0,
+      "signal_type": "STOP_LOSS_BREAKDOWN",
+      "stop_loss": 425.0,
+      "take_profit": 410.0,
+      "confidence": 80,
+      "status": "NEW",
+      "timestamp": "2026-03-23T09:50:00-04:00",
+      "reason": "If SPY breaks below $420, expect acceleration to $410. This is a breakdown short signal - only trigger if critical support fails. Iran escalation likely catalyst.",
+      "tags": ["etf", "sp500", "breakdown_short", "geopolitical_risk"],
+      "signal_id": "SIG-SPY-002-420breakdown"
+    },
+    {
+      "symbol": "QQQ",
+      "side": "buy",
+      "quantity": 0.5,
+      "price": 345.0,
+      "signal_type": "LIMIT_BUY",
+      "stop_loss": 340.0,
+      "take_profit": 355.0,
+      "confidence": 70,
+      "status": "NEW",
+      "timestamp": "2026-03-23T09:50:00-04:00",
+      "reason": "QQQ at swing low support $345. Tech oversold on geopolitical fears. If support holds, target $355. Tighter stop due to higher volatility vs SPY.",
+      "tags": ["etf", "nasdaq", "tech", "oversold_bounce"],
+      "signal_id": "SIG-QQQ-001-345support"
+    },
+    {
+      "symbol": "F",
+      "side": "buy",
+      "quantity": 5,
+      "price": 10.5,
+      "signal_type": "LIMIT_BUY",
+      "stop_loss": 10.2,
+      "take_profit": 11.2,
+      "confidence": 65,
+      "status": "NEW",
+      "timestamp": "2026-03-23T09:50:00-04:00",
+      "reason": "Ford showing relative strength vs other automakers. Looking for dip to $10.50 for entry. Target 6.6% gain. Existing option position underwater - this stock position hedges if equity recovers.",
+      "tags": ["stock", "automotive", "relative_strength", "hedge"],
+      "signal_id": "SIG-F-001-dipbuy"
+    },
+    {
+      "symbol": "F",
+      "side": "sell",
+      "quantity": 5,
+      "price": 10.0,
+      "signal_type": "STOP_LOSS_BREAKDOWN",
+      "stop_loss": 10.25,
+      "take_profit": 9.5,
+      "confidence": 70,
+      "status": "NEW",
+      "timestamp": "2026-03-23T09:50:00-04:00",
+      "reason": "If Ford breaks below psychological $10 support, expect further downside to $9.50. Automotive sector vulnerable in risk-off environment.",
+      "tags": ["stock", "automotive", "breakdown", "risk_off"],
+      "signal_id": "SIG-F-002-breakdown"
+    }
+  ],
+  "risk_management": {
+    "max_position_size": 100,
+    "max_portfolio_exposure": 0.5,
+    "geopolitical_risk_note": "Iran situation fluid - maintain 50% cash reserve minimum",
+    "recommended_cash_reserve": 200
+  }
+}

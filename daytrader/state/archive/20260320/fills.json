@@ -1,0 +1,24 @@
+[
+  {
+    "order_id": "ORDER_001",
+    "symbol": "BONKUSD",
+    "direction": "LONG",
+    "order_type": "MARKET",
+    "quantity_usd": 28.60,
+    "status": "FILLED",
+    "fill_price": 0.0000245,
+    "fill_time": "2026-03-16T08:51:15.123456+00:00",
+    "signal_confidence": 60
+  },
+  {
+    "order_id": "ORDER_002",
+    "symbol": "SHIBUSD",
+    "direction": "LONG",
+    "order_type": "MARKET",
+    "quantity_usd": 28.61,
+    "status": "FILLED",
+    "fill_price": 0.0000168,
+    "fill_time": "2026-03-16T08:51:15.234567+00:00",
+    "signal_confidence": 58
+  }
+]

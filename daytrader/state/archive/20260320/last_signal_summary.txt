@@ -1,0 +1,60 @@
+TRADING SIGNAL SUMMARY - 2026-03-19 23:20 UTC
+================================================
+Market Status: OVERNIGHT (Crypto Active)
+Equity: $921.90 | Cash: $227.45 | Circuit: GREEN
+
+CURRENT POSITIONS (8):
+┌──────────┬────────┬──────────┬──────────┬──────────┐
+│ Symbol   │ Type   │ P&L      │ 15m Mom  │ 1h Mom   │
+├──────────┼────────┼──────────┼──────────┼──────────┤
+│ BONKUSD  │ CRYPTO │ +2.56%   │ 0.0%     │ -0.32%   │
+│ BTCUSD   │ CRYPTO │ -0.55%   │ -0.1%    │ -0.36%   │
+│ DOGEUSD  │ CRYPTO │ +3.29%   │ 0.0%     │ -0.22%   │
+│ LINKUSD  │ CRYPTO │ -0.05%   │ -0.06%   │ -0.11%   │
+│ MSFT     │ STOCK  │ -2.22%   │ 0.0%     │ 0.0%     │
+│ NFLX     │ STOCK  │ -3.17%   │ 0.0%     │ 0.0%     │
+│ PEPEUSD  │ CRYPTO │ +2.99%   │ +0.14%   │ -0.14%   │
+│ SOLUSD   │ CRYPTO │ +1.51%   │ +0.26%   │ +0.34%   │
+└──────────┴────────┴──────────┴──────────┴──────────┘
+
+NEW SIGNALS:
+============
+
+🟢 LONG SIGNALS:
+─────────────────
+• TRUMPUSD - LONG (Confidence: 61%)
+  Price: $3.52 | 15m Mom: +0.63% | 1h Mom: +1.21%
+  Rationale: Strong positive momentum, both thresholds exceeded
+
+🔴 SHORT SIGNALS:
+─────────────────
+• HYPEUSD - SHORT (Confidence: 64%)
+  Price: $41.48 | 15m Mom: -0.96% | 1h Mom: -1.36%
+  Rationale: Strong negative momentum, top 24h loser (-6.37%)
+
+⚠️ EXIT SIGNALS:
+─────────────────
+• DOGEUSD - PARTIAL EXIT (Confidence: 70%)
+  Price: $0.095 | P&L: +3.29%
+  Rationale: Profit target +3% reached
+
+📊 MARKET OVERVIEW:
+───────────────────
+• BTC Dominance: 56.49%
+• Total Market Cap: $2.49T
+• 24h Change: -1.12%
+• Top Gainers: BCH/BTC (+1.43%), LTC/BTC (+0.71%)
+• Top Losers: HYPE (-6.37%), WIF (-4.24%), TRUMP (-4.06%)
+
+📰 CATALYST WATCH:
+───────────────────
+• Bitcoin slides to $70k as inflation outlook weighs
+• Gold selling off despite geopolitical tension
+• Hyperliquid oil futures hit $1.7B volume (Iran war)
+• Strive enters top 10 BTC treasury rankings
+
+PENDING ACTIONS:
+1. Monitor DOGEUSD partial exit execution
+2. Consider TRUMPUSD long entry
+3. Consider HYPEUSD short entry
+4. Review stock positions at market open

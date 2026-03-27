@@ -1,0 +1,6 @@
+{
+  "signals": [],
+  "last_updated": "2026-03-22T09:00:00Z",
+  "enabled": true,
+  "pairs": ["BTCUSD", "ETHUSD", "DOTUSD", "BATUSD", "ADAUSD", "XRPUSD"]
+}

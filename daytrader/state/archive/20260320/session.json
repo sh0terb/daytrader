@@ -1,0 +1,9 @@
+{
+  "session_id": "march_2025_trading",
+  "initial_capital": 100,
+  "currency": "USD",
+  "start_date": "2025-03-24",
+  "status": "active",
+  "strategy": "aggressive_meme_alt_rotation",
+  "target_tokens": ["SOL", "WIF", "BONK", "PEPE", "DOGE"]
+}

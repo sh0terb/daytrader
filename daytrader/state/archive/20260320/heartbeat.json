@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-03-20T01:20:30Z",
+  "component": "signal_generator",
+  "status": "ok",
+  "signals_generated": 5,
+  "sell_signals": 0,
+  "market_status": "OVERNIGHT",
+  "circuit_breaker": "GREEN",
+  "position_warning": "OVER_LIMIT"
+}

@@ -1,0 +1,273 @@
+{
+  "generated_at": "2025-03-17T08:00:00Z",
+  "market_regime": "BEARISH",
+  "summary": "Risk-off tone persists. SPY failed at 200 DMA resistance ($537). VIX elevated at 21+. Focus on hedged long positions and earnings setups. GOOGL breaking out on AI news - leader in current environment.",
+  "key_levels": {
+    "SPY": {
+      "resistance": [538, 542, 550],
+      "support": [525, 520, 515],
+      "current": 528.69,
+      "trend": "BEARISH"
+    },
+    "QQQ": {
+      "resistance": [455, 460, 470],
+      "support": [440, 432, 420],
+      "current": 445.83,
+      "trend": "BEARISH"
+    },
+    "TLT": {
+      "resistance": [95, 98],
+      "support": [90, 88],
+      "current": 92.55,
+      "trend": "NEUTRAL"
+    }
+  },
+  "signals": [
+    {
+      "ticker": "SPY",
+      "direction": "BEARISH",
+      "signal_type": "EMA_CROSS",
+      "strength": 5,
+      "notes": "50-day EMA crossed below 200-day EMA - death cross forming"
+    },
+    {
+      "ticker": "SPY",
+      "direction": "BEARISH",
+      "signal_type": "RESISTANCE_REJECT",
+      "strength": 4,
+      "notes": "Rejected at 200 DMA twice in 2 weeks"
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "BEARISH",
+      "signal_type": "MOMENTUM_DIVERGENCE",
+      "strength": 4,
+      "notes": "Lower highs on RSI while price made marginal new highs"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "BULLISH",
+      "signal_type": "SUPPORT_BOUNCE",
+      "strength": 5,
+      "notes": "Held $875 support multiple times - institutional accumulation"
+    },
+    {
+      "ticker": "GOOGL",
+      "direction": "BULLISH",
+      "signal_type": "BREAKOUT",
+      "strength": 5,
+      "notes": "Broke above $155 resistance on Gemini AI news - momentum acceleration"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "BEARISH",
+      "signal_type": "MACD_NEGATIVE",
+      "strength": 3,
+      "notes": "Weekly MACD histogram contracting - momentum slowing"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "NEUTRAL",
+      "signal_type": "RANGE_BOUND",
+      "strength": 4,
+      "notes": "Choppy between $240-$260 - waiting for catalyst"
+    },
+    {
+      "ticker": "META",
+      "direction": "NEUTRAL",
+      "signal_type": "CONSOLIDATION",
+      "strength": 3,
+      "notes": "Digesting gains after 20% run - healthy pause"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "BEARISH",
+      "signal_type": "LOWER_HIGHS",
+      "strength": 4,
+      "notes": "Lower highs since January - downtrend intact"
+    },
+    {
+      "ticker": "TLT",
+      "direction": "NEUTRAL",
+      "signal_type": "OVERSOLD_BOUNCE",
+      "strength": 3,
+      "notes": "Oversold daily RSI but trend still down - bounce not trend change"
+    }
+  ],
+  "watchlist": [
+    {
+      "ticker": "NVDA",
+      "action": "WATCH",
+      "entry_target": 870,
+      "stop_loss": 845,
+      "notes": "Key support at $875. Below $850 = trend break. Long with 3-month put hedge."
+    },
+    {
+      "ticker": "GOOGL",
+      "action": "WATCH",
+      "entry_target": 158,
+      "stop_loss": 148,
+      "notes": "Breakout above $155. Pullback to $153-155 = ideal entry. Keep on radar."
+    },
+    {
+      "ticker": "TSLA",
+      "action": "WATCH",
+      "entry_target": 250,
+      "stop_loss": 235,
+      "notes": "Choppy range. Below $240 = breakdown. Above $260 = next leg up."
+    },
+    {
+      "ticker": "META",
+      "action": "WATCH",
+      "entry_target": 472,
+      "stop_loss": 455,
+      "notes": "Consolidating after run. Pullback to $470-475 = decent entry."
+    },
+    {
+      "ticker": "AAPL",
+      "action": "WATCH",
+      "entry_target": 195,
+      "stop_loss": 185,
+      "notes": "Holding $195 support. Below = retest $180s. Recovery needs volume."
+    },
+    {
+      "ticker": "AMD",
+      "action": "AVOID",
+      "notes": "Downtrend intact. Lower highs. NVDA outperforms. Wait for bottom."
+    },
+    {
+      "ticker": "MSFT",
+      "action": "WATCH",
+      "entry_target": 380,
+      "stop_loss": 368,
+      "notes": "Correction from $430 high. $380 area = 38% fib. Could bounce there."
+    },
+    {
+      "ticker": "NFLX",
+      "action": "WATCH",
+      "entry_target": 570,
+      "stop_loss": 550,
+      "notes": "Strong subscriber data. Pullback to $570 = opportunity."
+    },
+    {
+      "ticker": "AMZN",
+      "action": "WATCH",
+      "entry_target": 178,
+      "stop_loss": 168,
+      "notes": "Holding above $175. Break below = $165. Recovery needs catalyst."
+    }
+  ],
+  "earnings_plays": [
+    {
+      "ticker": "MU",
+      "date": "2025-03-22",
+      "action": "HIGH RISK - WATCH",
+      "thesis": "AI demand remains strong but HBM supply concerns. Stock pulled back from highs.",
+      "bullish_scenario": "Beat on AI revenue, raise guidance. Target $115-120.",
+      "bearish_scenario": "Miss or guide down on HBM issues. Support at $95.",
+      "play": "Straddle or wait for post-earnings vol crush. Too risky pre-earnings in current market."
+    },
+    {
+      "ticker": "LULU",
+      "date": "2025-03-20",
+      "action": "SPECULATIVE",
+      "thesis": "Gap fill from January drop. $300 is key level.",
+      "bullish_scenario": "Reclaim $300 and hold. Target $320+.",
+      "bearish_scenario": "Reject at $300 again. Back to $280.",
+      "play": "Watch reaction at $300. Not a high conviction setup."
+    },
+    {
+      "ticker": "NKE",
+      "date": "2025-03-21",
+      "action": "TURTLE EGG",
+      "thesis": "At support, bounce candidate before earnings. High risk given trends.",
+      "bullish_scenario": "Hold $85 support. Bounce to $90-92.",
+      "bearish_scenario": "Break $85. Next support $75.",
+      "play": "Small position only. Earnings roulette in this environment."
+    },
+    {
+      "ticker": "PANW",
+      "date": "2025-03-18",
+      "action": "HIGH RISK",
+      "thesis": "Cybersecurity leader but expensive. Market headwinds.",
+      "bullish_scenario": "Beat and raise. Break above $320.",
+      "bearish_scenario": "Guide down. Reject at $300.",
+      "play": "Options expensive. Wait for post-earnings."
+    }
+  ],
+  "hedging_ideas": [
+    {
+      "type": "ETF_PUT",
+      "target": "SPY",
+      "strike": "520P",
+      "expiry": "April",
+      "reason": "Hedge against breakdown. 200 DMA rejection = likely test of $520."
+    },
+    {
+      "type": "CASH_POSITION",
+      "allocation": "20-30%",
+      "reason": "Elevated VIX. Risk-off environment. Be selective."
+    },
+    {
+      "type": "TLT_LONG",
+      "target": "TLT",
+      "allocation": "10%",
+      "reason": "Portfolio hedge. Works when equities sell off."
+    }
+  ],
+  "actionable_summary": {
+    "HIGH_CONVICTION": [
+      {
+        "ticker": "NVDA",
+        "action": "HOLD / ADD ON PULLBACKS",
+        "entry": "$870-875",
+        "stop": "$845",
+        "thesis": "AI secular growth, support holding, not trend broken."
+      },
+      {
+        "ticker": "GOOGL",
+        "action": "WATCH FOR ENTRY",
+        "entry": "$153-155",
+        "stop": "$148",
+        "thesis": "Gemini AI catalyst, breakout momentum, quality AI play."
+      }
+    ],
+    "MODERATE_CONVICTION": [
+      {
+        "ticker": "TLT",
+        "action": "SMALL LONG",
+        "thesis": "Oversold bounce, portfolio hedge, VIX elevated."
+      }
+    ],
+    "AVOID": [
+      {
+        "ticker": "AMD",
+        "reason": "Downtrend intact, NVDA outperforming, no setup."
+      },
+      {
+        "ticker": "RIVN",
+        "reason": "Pre-earnings speculation - EV sector headwinds."
+      }
+    ],
+    "EARNINGS_PLAY": [
+      {
+        "ticker": "MU",
+        "date": "Mar 22",
+        "action": "WATCH",
+        "strategy": "Wait for vol crush post-earnings. Too risky pre-event."
+      }
+    ]
+  },
+  "risk_factors": [
+    "Trump tariffs creating market uncertainty",
+    "Bearish SPY signals - death cross forming",
+    "VIX elevated - geopolitical risks",
+    "High interest rates weighing on tech valuations"
+  ],
+  "opportunities": [
+    "GOOGL breakout momentum on AI",
+    "NVDA support holding - institutional accumulation",
+    "Earnings plays on MU, LULU (high risk)",
+    "TLT as portfolio hedge"
+  ]
+}

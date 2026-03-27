@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-03-26T13:10:07",
+  "market_status": "OVERNIGHT",
+  "circuit_breaker_tier": "GREEN",
+  "cash_available": 135.84,
+  "buying_power": 135.84,
+  "current_positions": 6,
+  "max_positions": 10,
+  "portfolio_value": 834.04,
+  "daily_pnl": -10.81,
+  "daily_pnl_percent": -1.26,
+  "signals": [
+    {
+      "action": "EXIT",
+      "symbol": null,
+      "reason": "No positions require exit at this time. All positions within stop_loss and take_profit parameters."
+    },
+    {
+      "action": "ENTRY",
+      "symbol": "RENDERUSD",
+      "direction": "SHORT",
+      "position_size_usd": 100,
+      "confidence": 0.61,
+      "strategy": "scalp_momentum",
+      "stop_loss_percent": 2.0,
+      "take_profit_percent": 2.0,
+      "reason": "Scalp opportunity identified with negative momentum and 61% confidence. Sufficient buying power available ($135.84)."
+    }
+  ]
+}

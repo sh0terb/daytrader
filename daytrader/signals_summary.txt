@@ -1,0 +1,87 @@
+# TRADING SIGNALS SUMMARY
+**Generated:** March 26, 2025 @ 9:45 AM EDT  
+**Mode:** AGGRESSIVE  
+**Market Status:** OPEN  
+**Circuit Breaker:** GREEN  
+
+## 🚀 TOP PRIORITY SIGNALS
+
+### **TSLA - LONG** ⭐⭐⭐⭐⭐
+- **Confidence:** 72% | **Strength:** 5/5
+- **Entry:** $280.00 | **Target:** $295.00
+- **Size:** 20% of available cash ($27.17)
+- **Reason:** Quant model WATCH status, strong EV momentum, pre-market accumulation
+
+### **BTCUSD - LONG** ⭐⭐⭐⭐⭐  
+- **Confidence:** 84% | **Strength:** 5/5
+- **Entry:** $96,200 | **Target:** $102,500 | **Stop:** $92,500
+- **Size:** 25% of available cash ($33.96)
+- **Reason:** Quant model WATCH status, institutional adoption, ETF inflows, breakout above resistance
+
+### **IWM - LONG** ⭐⭐⭐⭐
+- **Confidence:** 71% | **Strength:** 4/5
+- **Entry:** $238.50 | **Target:** $242.00
+- **Size:** 15% of available cash ($20.38)
+- **Reason:** Small cap strength vs large caps, rotation play, breaking above range
+
+## 📊 STOCK SIGNALS
+
+| Symbol | Signal | Conf | Strength | Entry | Target | Size |
+|--------|--------|------|----------|-------|--------|------|
+| **TSLA** | LONG | 72% | 5/5 | $280.00 | $295.00 | 20% |
+| **IWM** | LONG | 71% | 4/5 | $238.50 | $242.00 | 15% |
+| **AAPL** | LONG | 69% | 3/5 | $245.00 | $252.00 | 12% |
+| **NVDA** | SHORT | 67% | 4/5 | $140.00 | $133.00 | 10% |
+| **MSFT** | HOLD | 62% | 2/5 | - | - | 0% |
+| **SPY** | HOLD | 68% | 3/5 | - | - | 0% |
+| **QQQ** | HOLD | 65% | 2/5 | - | - | 0% |
+
+## ₿ CRYPTO SIGNALS
+
+| Symbol | Signal | Conf | Strength | Entry | Target | Stop | Size |
+|--------|--------|------|----------|-------|--------|------|------|
+| **BTCUSD** | LONG | 84% | 5/5 | $96,200 | $102,500 | $92,500 | 25% |
+| **XRPUSD** | LONG | 66% | 3/5 | $2.85 | $3.25 | $2.65 | 10% |
+| **ADAUSD** | SHORT | 64% | 3/5 | $0.92 | $0.82 | $0.98 | 8% |
+| **ETHUSD** | HOLD | 70% | 3/5 | - | - | - | 0% |
+| **SOLUSD** | HOLD | 68% | 2/5 | - | $190.00 | $160.00 | 0% |
+| **LTCUSD** | EXIT | 73% | 4/5 | - | $125.00 | - | 0% |
+| **AVAXUSD** | HOLD | 60% | 2/5 | - | - | - | 0% |
+
+## 💼 PORTFOLIO ACTIONS
+
+### Immediate Actions (Priority Order):
+1. **EXIT LTCUSD** - Weakness vs BTC/ETH, limited catalysts
+2. **ENTER TSLA** - Highest conviction, quant model support  
+3. **ENTER BTCUSD** - Strongest crypto signal, institutional tailwinds
+4. **ENTER IWM** - Diversification, small cap strength
+5. **ENTER XRPUSD** - Regulatory clarity improving
+
+### Position Management:
+- **Hold:** SPY, QQQ, NFLX (existing positions), ETHUSD, SOLUSD
+- **Add Stop to SOLUSD:** $160.00 (take profits at $190)
+- **Reduce Crypto Allocation:** From 40% → 45% (rebalance from LTC to BTC)
+
+## ⚠️ RISK MANAGEMENT
+
+- **Max New Positions:** 2-3 (due to limited cash: $135.84)
+- **Total Risk Exposure:** ~67% of available cash ($91.47)
+- **Circuit Breaker:** GREEN - Trading enabled
+- **Aggressive Mode:** Position sizes 15-25% (vs 5-15% normal)
+
+## 🎯 MARKET CONDITIONS
+
+**Stocks:** Mixed trend, tech weakness (NVDA drag), small caps outperforming  
+**Crypto:** Bullish, BTC dominance rising, institutional adoption accelerating  
+**Volatility:** Moderate regime, manageable risk environment  
+
+**Key Levels:**
+- SPY: Support $585, Resistance $595
+- QQQ: Support $480, Resistance $490  
+- BTC: Support $92,500, Resistance $102,500
+
+---
+**Total Signals Generated:** 14 (7 Stock, 7 Crypto)  
+**High Confidence (>70%):** 3 signals  
+**Ready to Execute:** 5 signals (TSLA, BTC, IWM, XRP, ADA)  
+**Hold Existing:** 5 positions

@@ -1,0 +1,94 @@
+# Quant Trading Signals - March 27, 2026
+## Morning Pre-Market Session
+
+### 🚀 **HIGH PRIORITY SIGNALS** (Execute First)
+
+#### **1. NVDA - LONG** ⭐ *Highest Confidence*
+- **Entry**: $105.98
+- **Target**: $110.00 (+3.8%)
+- **Stop**: $103.50 (-2.3%)
+- **Confidence**: 80%
+- **Position**: 20% of capital
+- **Why**: Clean breakout, relative strength, AI leader
+
+#### **2. TSLA - LONG** ⚡ *Momentum Play*
+- **Entry**: $264.25
+- **Target**: $275.00 (+4.1%)
+- **Stop**: $255.00 (-3.5%)
+- **Confidence**: 75%
+- **Position**: 15% of capital
+- **Why**: +20.6% pre-market on earnings, potential continuation
+- **⚠️ Warning**: High volatility - use smaller position
+
+#### **3. QQQ - LONG** 🎯 *Core Position*
+- **Entry**: $518.75
+- **Target**: $525.00 (+1.2%)
+- **Stop**: $513.00 (-1.1%)
+- **Confidence**: 75%
+- **Position**: 25% of capital
+- **Why**: Broad tech rally, lower volatility, stable
+
+---
+
+### 📊 **SECONDARY SIGNALS**
+
+#### **4. TQQQ - LONG** 🔥 *Leveraged Play*
+- **Entry**: $47.50
+- **Target**: $49.50 (+4.2%)
+- **Stop**: $46.00 (-3.2%)
+- **Confidence**: 70%
+- **Position**: 15% of capital
+- **Why**: 3x QQQ exposure for aggressive traders
+
+#### **5. MSFT - LONG** 💼 *Quality Play*
+- **Entry**: $449.25
+- **Target**: $455.00 (+1.3%)
+- **Stop**: $445.00 (-0.9%)
+- **Confidence**: 72%
+- **Position**: 15% of capital
+- **Why**: Cloud/AI leader, stable, good fundamentals
+
+#### **6. AAPL - LONG** 🍎 *Conservative Play*
+- **Entry**: $258.50
+- **Target**: $262.00 (+1.4%)
+- **Stop**: $256.00 (-1.0%)
+- **Confidence**: 70%
+- **Position**: 15% of capital
+- **Why**: Portfolio stability, lower volatility
+
+---
+
+## 📈 **Market Context**
+
+**What's Driving the Rally:**
+- TSLA earnings beat (+20.6% pre-market)
+- Broad tech sector strength
+- QQQ/SPY/IWM all up ~1.25% pre-market
+- Support levels held from yesterday
+
+**Risk Factors:**
+- VIX elevated at 23-25 (caution)
+- Gap fill risk if momentum fades
+- TSLA volatility could affect sentiment
+
+**Total Capital Deployment**: 85%
+**Cash Reserve**: 15%
+
+---
+
+## ⚡ **Execution Notes**
+
+1. **Wait for open** - Don't chase pre-market extremes
+2. **Scale in** - Enter 50% at open, add on confirmation
+3. **Watch VIX** - If VIX spikes above 28, tighten stops
+4. **TSLA caution** - Consider waiting 15min for volatility to settle
+5. **Take profits** - Scale out at 50% target, move stops to breakeven
+
+**Best Setup**: NVDA (cleanest, highest confidence)
+**Riskiest**: TSLA (highest reward, highest risk)
+**Safest**: QQQ (broad exposure, lower volatility)
+
+---
+
+*Generated: March 27, 2026 9:00 AM EST*
+*Market Data: Pre-market session*

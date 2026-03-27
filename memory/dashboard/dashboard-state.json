@@ -1,0 +1,30 @@
+{
+  "state": "IDLE",
+  "timestamp": "2026-03-18T21:35:00Z",
+  "lastActiveSummary": null,
+  "sessionsChecked": 35,
+  "activeSessions": 0,
+  "activeSessionKeys": [],
+  "runningSubagents": 0,
+  "previousState": "IDLE",
+  "stateChanged": false,
+  "notificationSent": false,
+  "issues": [
+    {
+      "type": "auth",
+      "service": "gog",
+      "status": "already_alerted"
+    },
+    {
+      "type": "node",
+      "node": "janus-node",
+      "status": "already_alerted"
+    },
+    {
+      "type": "cron",
+      "job": "start-my-day",
+      "status": "already_alerted"
+    }
+  ],
+  "notes": "Heartbeat at 5:35 PM ET (Wed). IDLE→IDLE, no change. No stale locks. No new issues detected. Previous issues still pending (GOG auth, janus-node, start-my-day cron). System stable."
+}

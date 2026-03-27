@@ -1,0 +1,22 @@
+{
+  "orderId": "ORD-SUSHI-001",
+  "symbol": "SUSHI",
+  "orderType": "BUY",
+  "quantity": 6.633,
+  "price": 1.50,
+  "stopLoss": 1.35,
+  "takeProfit": 1.85,
+  "orderStatus": "PENDING",
+  "timeInForce": "GTC",
+  "createdAt": "2025-01-10T00:15:00Z",
+  "updatedAt": "2025-01-10T00:15:00Z",
+  "signalMetadata": {
+    "confidence": 0.71,
+    "positionSize": "10% of portfolio",
+    "signalTimestamp": "2026-03-23T14:15:00Z",
+    "reasoning": "Trendline breakout from descending wedge. Volume spike on recent candles.",
+    "timeframe": "4H",
+    "marketCondition": "REGULAR",
+    "riskLevel": "MEDIUM-HIGH"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "timestamp": "2026-03-19T09:00:00Z",
+  "signals": [
+    {
+      "symbol": "XLE",
+      "name": "Energy Select Sector SPDR Fund",
+      "type": "LONG",
+      "confidence": 72,
+      "strategy": "momentum_breakout",
+      "reasoning": "Energy sector showing strong momentum on 1h timeframe (+0.68%). Breaking above descending trendline resistance. RSI at 58, MACD histogram turning positive. Volume 15% above 20-day average. Catalyst: Morning briefing identified energy sector momentum with XLE leading. Crude oil futures showing strength, supporting energy names.",
+      "entry_price": 89.45,
+      "stop_loss": 87.20,
+      "take_profit": 93.80,
+      "position_size": 0.15,
+      "timeframe": "1h",
+      "indicators": {
+        "rsi": 58,
+        "macd": "bullish_cross",
+        "volume_trend": "increasing",
+        "support": 88.10,
+        "resistance": 90.50
+      },
+      "market_cap_category": "large_cap",
+      "avg_volume": 25000000,
+      "pre_market_change_pct": 0.68,
+      "risk_level": "medium",
+      "setup_quality": "A-"
+    },
+    {
+      "symbol": "XOM",
+      "name": "Exxon Mobil Corporation",
+      "type": "LONG",
+      "confidence": 70,
+      "strategy": "trend_continuation",
+      "reasoning": "XOM showing relative strength within energy sector. 15m momentum +0.55%, holding above VWAP. Price action forming ascending triangle pattern. RSI 61, above 50-day moving average. Energy sector catalyst supporting individual names. Crude correlation high at 0.82.",
+      "entry_price": 115.30,
+      "stop_loss": 112.80,
+      "take_profit": 120.50,
+      "position_size": 0.10,
+      "timeframe": "15m",
+      "indicators": {
+        "rsi": 61,
+        "macd": "bullish",
+        "volume_trend": "stable",
+        "support": 114.20,
+        "resistance": 116.80
+      },
+      "market_cap_category": "mega_cap",
+      "avg_volume": 18000000,
+      "pre_market_change_pct": 0.55,
+      "risk_level": "low",
+      "setup_quality": "B+"
+    },
+    {
+      "symbol": "CVX",
+      "name": "Chevron Corporation",
+      "type": "LONG",
+      "confidence": 71,
+      "strategy": "momentum_breakout",
+      "reasoning": "CVX breaking out of 3-day consolidation range. 1h momentum +0.62%. Strong volume confirmation (20% above average). RSI 59, stochastic crossing up from oversold. Energy sector tailwind. Company-specific: refining margins improving.",
+      "entry_price": 148.75,
+      "stop_loss": 145.90,
+      "take_profit": 154.20,
+      "position_size": 0.10,
+      "timeframe": "1h",
+      "indicators": {
+        "rsi": 59,
+        "macd": "bullish_cross",
+        "volume_trend": "spiking",
+        "support": 147.30,
+        "resistance": 150.00
+      },
+      "market_cap_category": "mega_cap",
+      "avg_volume": 8500000,
+      "pre_market_change_pct": 0.62,
+      "risk_level": "medium",
+      "setup_quality": "A-"
+    },
+    {
+      "symbol": "GLD",
+      "name": "SPDR Gold Shares",
+      "type": "LONG",
+      "confidence": 75,
+      "strategy": "safe_haven_momentum",
+      "reasoning": "GLD acting as safe haven with strong momentum. 1h timeframe showing +0.72% with increasing volume. Breaking above $295 resistance level. RSI 64, MACD bullish divergence. Real yields declining, dollar weakening. Perfect setup for safe haven trade identified in morning briefing. Gold futures at 3-week highs.",
+      "entry_price": 295.80,
+      "stop_loss": 291.50,
+      "take_profit": 303.40,
+      "position_size": 0.12,
+      "timeframe": "1h",
+      "indicators": {
+        "rsi": 64,
+        "macd": "bullish_divergence",
+        "volume_trend": "increasing",
+        "support": 293.20,
+        "resistance": 297.50
+      },
+      "market_cap_category": "large_cap",
+      "avg_volume": 12000000,
+      "pre_market_change_pct": 0.72,
+      "risk_level": "low",
+      "setup_quality": "A"
+    }
+  ]
+}

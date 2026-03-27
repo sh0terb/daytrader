@@ -1,0 +1,13 @@
+{
+  "MANUAL-QQQ-PARTIAL-20240326": {
+    "symbol": "QQQ",
+    "order_type": "market",
+    "side": "sell",
+    "qty": 0.144,
+    "asset_type": "stock",
+    "confidence": 100,
+    "status": "NEW",
+    "reason": "Manual partial exit - 50% of position",
+    "manual_execution": false
+  }
+}

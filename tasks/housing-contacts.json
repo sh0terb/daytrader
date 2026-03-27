@@ -1,0 +1,68 @@
+{
+  "listings": [
+    {
+      "name": "Solvay - Woods Rd",
+      "post_id": "7917467913",
+      "email": "f4be4abc91eb386e99d1848306f5da85@hous.craigslist.org",
+      "type": "1BR/1BA",
+      "rent": "$1,600/month",
+      "highlights": "Newly renovated, central air, in-unit laundry, off-street parking"
+    },
+    {
+      "name": "Liverpool - Candlelight Lane",
+      "post_id": "7911581000",
+      "email": "69de2fa8c72f338684ca727c477b7fa0@hous.craigslist.org",
+      "type": "1BR",
+      "rent": "$1,050-$1,150/month",
+      "highlights": "Heat/hot water included, pool, on-site laundry"
+    },
+    {
+      "name": "Eastwood - N. Midler",
+      "post_id": "7912846529",
+      "email": "193e3a45df0f3135b0d8d74f8fc92129@hous.craigslist.org",
+      "type": "2BR/1BA",
+      "rent": "$1,350/month",
+      "highlights": "Near downtown, SU, LeMoyne, on bus route"
+    },
+    {
+      "name": "Eastwood - Burnet Ave",
+      "post_id": "7912845478",
+      "email": "874a0df315093e8fb83d5d99b05f94c8@hous.craigslist.org",
+      "type": "1BR/1BA",
+      "rent": "$1,100/month",
+      "highlights": "ALL UTILITIES INCLUDED, FOB security"
+    },
+    {
+      "name": "Allen Meadows - Bear Rd",
+      "post_id": "7912586443",
+      "email": "ee184426592f36e19d13814f5bf9bcc8@hous.craigslist.org",
+      "type": "2BR/1BA",
+      "rent": "$1,138+",
+      "highlights": "Internet & cable included, pet-friendly, professional management"
+    },
+    {
+      "name": "Park Ave Neighborhood",
+      "post_id": "7917961255",
+      "email": "0ed90134b4e7340497de3992a202b6ef@hous.craigslist.org",
+      "type": "2BR/1BA",
+      "rent": "$1,050/month + utilities",
+      "highlights": "Quiet brick building, near Leavenworth Park, pets OK"
+    },
+    {
+      "name": "Tipp Hill - Bryant Ave",
+      "post_id": "7918490771",
+      "email": "c43d8b5d82a23d68a283e459c7d574e2@hous.craigslist.org",
+      "type": "3BR/1BA",
+      "rent": "$1,700/month",
+      "highlights": "Remodeled, granite, new appliances, OPEN SHOWING TODAY 5:30PM"
+    },
+    {
+      "name": "Union Ave",
+      "post_id": "7917257122",
+      "email": "28bb2d7a9172344085dfec536e91dec7@hous.craigslist.org",
+      "type": "3BR/1BA",
+      "rent": "$1,600/month",
+      "highlights": "Modern, parking included, near St Joseph's hospital"
+    }
+  ]
+}

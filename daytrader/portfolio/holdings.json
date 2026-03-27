@@ -1,0 +1,64 @@
+{
+  "positions": [
+    {
+      "symbol": "AAPL",
+      "quantity": 50,
+      "avg_cost": 175.25,
+      "current_price": 185.92,
+      "market_value": 9296.00,
+      "unrealized_gain": 533.50,
+      "unrealized_gain_percent": 6.09,
+      "weight": 7.39
+    },
+    {
+      "symbol": "MSFT",
+      "quantity": 30,
+      "avg_cost": 380.50,
+      "current_price": 388.72,
+      "market_value": 11661.60,
+      "unrealized_gain": 246.60,
+      "unrealized_gain_percent": 2.16,
+      "weight": 9.27
+    },
+    {
+      "symbol": "GOOGL",
+      "quantity": 20,
+      "avg_cost": 2850.00,
+      "current_price": 2925.50,
+      "market_value": 58510.00,
+      "unrealized_gain": 1510.00,
+      "unrealized_gain_percent": 2.65,
+      "weight": 46.49
+    },
+    {
+      "symbol": "TSLA",
+      "quantity": 25,
+      "avg_cost": 245.80,
+      "current_price": 238.45,
+      "market_value": 5961.25,
+      "unrealized_gain": -183.75,
+      "unrealized_gain_percent": -2.99,
+      "weight": 4.74
+    },
+    {
+      "symbol": "NVDA",
+      "quantity": 40,
+      "avg_cost": 485.30,
+      "current_price": 495.20,
+      "market_value": 19808.00,
+      "unrealized_gain": 396.00,
+      "unrealized_gain_percent": 2.04,
+      "weight": 15.74
+    },
+    {
+      "symbol": "AMZN",
+      "quantity": 15,
+      "avg_cost": 3150.00,
+      "current_price": 3210.80,
+      "market_value": 48162.00,
+      "unrealized_gain": 912.00,
+      "unrealized_gain_percent": 1.93,
+      "weight": 38.27
+    }
+  ]
+}

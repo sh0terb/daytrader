@@ -1,0 +1,120 @@
+{
+  "timestamp": "2026-03-27T09:30:00Z",
+  "market_regime": "Bullish Momentum",
+  "total_signals": 5,
+  "signals": [
+    {
+      "symbol": "SOLUSD",
+      "direction": "LONG",
+      "confidence": 82,
+      "entry_price": 91.80,
+      "stop_loss": 88.50,
+      "take_profit": 95.00,
+      "position_size": 0.05,
+      "timeframe": "15m",
+      "indicators": {
+        "rsi": 58,
+        "macd": "bullish_cross",
+        "volume": "above_avg",
+        "support": 88.50,
+        "resistance": 95.00
+      },
+      "reasoning": "SOL leading crypto recovery. Outperforming BTC/ETH with +1.76% vs entry. Retail interest building (#8 trending score). Strong momentum reversal setup with clear support/resistance levels.",
+      "risk_reward": 1.2,
+      "market_cap_category": "large"
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "LONG",
+      "confidence": 78,
+      "entry_price": 582.50,
+      "stop_loss": 575.00,
+      "take_profit": 590.00,
+      "position_size": 0.15,
+      "timeframe": "30m",
+      "indicators": {
+        "rsi": 45,
+        "macd": "converging",
+        "volume": "normal",
+        "support": 575.00,
+        "resistance": 590.00
+      },
+      "reasoning": "Tech ETF at support level $575. SPY holding above $650 psychological level. No negative tech catalysts despite crypto weakness. Well-diversified position with bounce potential.",
+      "risk_reward": 1.0,
+      "market_cap_category": "etf"
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "LONG",
+      "confidence": 75,
+      "entry_price": 148.00,
+      "stop_loss": 143.50,
+      "take_profit": 155.00,
+      "position_size": 0.10,
+      "timeframe": "15m",
+      "indicators": {
+        "rsi": 52,
+        "macd": "bullish",
+        "volume": "high",
+        "support": 145.00,
+        "resistance": 155.00
+      },
+      "reasoning": "High IV due to earnings proximity. Strong liquidity and tight spreads. Leading AI/tech stock with institutional support. Pre-market showing consolidation at $148 support.",
+      "risk_reward": 1.4,
+      "market_cap_category": "large"
+    },
+    {
+      "symbol": "LINKUSD",
+      "direction": "LONG",
+      "confidence": 73,
+      "entry_price": 18.20,
+      "stop_loss": 17.40,
+      "take_profit": 19.50,
+      "position_size": 0.08,
+      "timeframe": "15m",
+      "indicators": {
+        "rsi": 55,
+        "macd": "bullish_cross",
+        "volume": "above_avg",
+        "support": 17.50,
+        "resistance": 19.00
+      },
+      "reasoning": "Chainlink showing relative strength vs broader crypto market. Oracle demand increasing with DeFi activity. Holding above key support despite market selloff. Awaiting capital slot.",
+      "risk_reward": 1.5,
+      "market_cap_category": "mid"
+    },
+    {
+      "symbol": "SPY",
+      "direction": "LONG",
+      "confidence": 71,
+      "entry_price": 652.00,
+      "stop_loss": 648.00,
+      "take_profit": 660.00,
+      "position_size": 0.12,
+      "timeframe": "30m",
+      "indicators": {
+        "rsi": 48,
+        "macd": "converging",
+        "volume": "normal",
+        "support": 648.00,
+        "resistance": 660.00
+      },
+      "reasoning": "SPY at psychological support $650. Market showing resilience despite crypto headwinds. Broad market ETF with tight spreads. Good for portfolio hedge and core position.",
+      "risk_reward": 2.0,
+      "market_cap_category": "etf"
+    }
+  ],
+  "market_context": {
+    "spy_trend": "neutral_cautious",
+    "crypto_trend": "bearish",
+    "volatility": "moderate",
+    "premarket_movement": "mixed",
+    "key_risk": "Crypto contagion into tech stocks"
+  },
+  "signal_quality_metrics": {
+    "average_confidence": 75.8,
+    "high_confidence_signals": 3,
+    "sector_diversification": ["crypto", "tech", "etf"],
+    "risk_adjusted_opportunities": 4
+  }
+}

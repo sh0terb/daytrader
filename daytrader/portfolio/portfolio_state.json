@@ -1,0 +1,53 @@
+{
+  "timestamp": "2025-03-28T16:00:00Z",
+  "portfolio_value": 855.13,
+  "cash": 87.44,
+  "positions": [
+    {
+      "symbol": "NFLX",
+      "quantity": 5,
+      "avg_cost": 50.0,
+      "current_price": 50.0,
+      "market_value": 250.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "strategy": "momentum_breakout",
+      "stop_loss": 47.5,
+      "take_profit": 55.0,
+      "time_in_position": "2025-03-28T14:30:00Z"
+    },
+    {
+      "symbol": "SOLUSD",
+      "quantity": 100,
+      "avg_cost": 2.0,
+      "current_price": 2.0,
+      "market_value": 200.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "strategy": "mean_reversion",
+      "stop_loss": 1.9,
+      "take_profit": 2.2,
+      "time_in_position": "2025-03-28T14:45:00Z"
+    },
+    {
+      "symbol": "ETHUSD",
+      "quantity": 20,
+      "avg_cost": 15.0,
+      "current_price": 15.0,
+      "market_value": 300.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "strategy": "trend_following",
+      "stop_loss": 14.25,
+      "take_profit": 16.5,
+      "time_in_position": "2025-03-28T15:00:00Z"
+    }
+  ],
+  "total_positions": 3,
+  "total_market_value": 750.0,
+  "day_trades_remaining": 3,
+  "margin_used": 0.0,
+  "margin_available": 855.13,
+  "portfolio_health": "HEALTHY",
+  "violations": []
+}

@@ -1,0 +1,83 @@
+{
+  "lastUpdated": "2026-03-05T00:00:00Z",
+  "agents": {
+    "geoffrey": {
+      "status": "idle",
+      "workload": 0.0,
+      "lastHeartbeat": null,
+      "currentTask": null
+    },
+    "tech-agent": {
+      "status": "idle",
+      "workload": 0.0,
+      "lastHeartbeat": null,
+      "currentTask": null
+    },
+    "dev-agent": {
+      "status": "idle",
+      "workload": 0.0,
+      "lastHeartbeat": null,
+      "currentTask": null
+    },
+    "devops-agent": {
+      "status": "idle",
+      "workload": 0.0,
+      "lastHeartbeat": null,
+      "currentTask": null
+    },
+    "qa-agent": {
+      "status": "idle",
+      "workload": 0.0,
+      "lastHeartbeat": null,
+      "currentTask": null
+    },
+    "doc-agent": {
+      "status": "idle",
+      "workload": 0.0,
+      "lastHeartbeat": null,
+      "currentTask": null
+    },
+    "legal-agent": {
+      "status": "idle",
+      "workload": 0.0,
+      "lastHeartbeat": null,
+      "currentTask": null
+    },
+    "ops-agent": {
+      "status": "idle",
+      "workload": 0.0,
+      "lastHeartbeat": null,
+      "currentTask": null
+    },
+    "finance-agent": {
+      "status": "idle",
+      "workload": 0.0,
+      "lastHeartbeat": null,
+      "currentTask": null
+    },
+    "hr-agent": {
+      "status": "idle",
+      "workload": 0.0,
+      "lastHeartbeat": null,
+      "currentTask": null
+    },
+    "compliance-agent": {
+      "status": "idle",
+      "workload": 0.0,
+      "lastHeartbeat": null,
+      "currentTask": null
+    },
+    "focus-agent": {
+      "status": "idle",
+      "workload": 0.0,
+      "lastHeartbeat": null,
+      "currentTask": null
+    },
+    "media-agent": {
+      "status": "idle",
+      "workload": 0.0,
+      "lastHeartbeat": null,
+      "currentTask": null
+    }
+  }
+}

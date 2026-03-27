@@ -1,0 +1,23 @@
+{
+  "orderId": "ORD-SHIB-001",
+  "timestamp": "2025-01-10T00:05:00Z",
+  "action": "BUY",
+  "symbol": "SHIB",
+  "assetType": "crypto",
+  "side": "buy",
+  "type": "market",
+  "positionSize": 9.95,
+  "positionSizePercent": 10.0,
+  "reason": "High priority BUY signal - Strong momentum: 15m +3.5%, 1h +4.2% (highest in watchlist)",
+  "priority": "HIGH",
+  "riskManagement": {
+    "stopLoss": -5.0,
+    "takeProfit": 10.0,
+    "maxPositionSize": 9.95,
+    "trailingStop": false
+  },
+  "circuitBreakerStatus": "GREEN",
+  "accountValueAtOrder": 99.52,
+  "totalDeployedAtOrder": 29.33,
+  "expectedTotalAfterOrder": 39.28
+}

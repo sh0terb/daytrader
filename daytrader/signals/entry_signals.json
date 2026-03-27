@@ -1,0 +1,101 @@
+{
+  "timestamp": "2025-03-21T14:30:00Z",
+  "signals": [
+    {
+      "ticker": "SHIB",
+      "signal": "LONG",
+      "confidence": 85,
+      "entry_price": 0.00001420,
+      "stop_loss": 0.00001380,
+      "take_profit": 0.00001480,
+      "position_size": 1000000,
+      "reasoning": "Strong momentum: 1h +1.05%, 15m +0.35%. RSI at 58 (room to run). MACD showing bullish crossover on 15m timeframe. Breaking above recent resistance at $0.00001410 with increasing volume.",
+      "technical_summary": {
+        "rsi": 58,
+        "macd": "Bullish crossover",
+        "momentum_15m": 0.35,
+        "momentum_1h": 1.05,
+        "support": 0.00001380,
+        "resistance": 0.00001480
+      }
+    },
+    {
+      "ticker": "FIL",
+      "signal": "LONG",
+      "confidence": 75,
+      "entry_price": 3.85,
+      "stop_loss": 3.72,
+      "take_profit": 4.15,
+      "position_size": 15,
+      "reasoning": "Moderate momentum: 1h +0.69%. RSI at 52 (neutral). MACD histogram turning positive. Testing resistance at $3.88 - break above confirms bullish move. Support holding at $3.72.",
+      "technical_summary": {
+        "rsi": 52,
+        "macd": "Histogram turning positive",
+        "momentum_15m": -0.02,
+        "momentum_1h": 0.69,
+        "support": 3.72,
+        "resistance": 3.88
+      }
+    },
+    {
+      "ticker": "AVAX",
+      "signal": "NO_SIGNAL",
+      "confidence": 0,
+      "reasoning": "Weak momentum: 1h only +0.11%, 15m -0.12%. RSI at 48 (neutral-bearish). MACD flat. Needs more conviction above $27.50 resistance.",
+      "technical_summary": {
+        "rsi": 48,
+        "macd": "Flat",
+        "momentum_15m": -0.12,
+        "momentum_1h": 0.11,
+        "support": 26.80,
+        "resistance": 27.50
+      }
+    },
+    {
+      "ticker": "SUSHI",
+      "signal": "NO_SIGNAL",
+      "confidence": 0,
+      "reasoning": "Insufficient data in current state. Based on watchlist setup, awaiting momentum confirmation above +0.5% on 1h timeframe.",
+      "technical_summary": {
+        "rsi": null,
+        "macd": null,
+        "momentum_15m": null,
+        "momentum_1h": null,
+        "support": null,
+        "resistance": null
+      }
+    },
+    {
+      "ticker": "PAXG",
+      "signal": "SHORT",
+      "confidence": 80,
+      "entry_price": 3600.00,
+      "stop_loss": 3675.00,
+      "take_profit": 3450.00,
+      "position_size": 0.02,
+      "reasoning": "Bearish momentum: 1h -1.92% (strong downtrend). RSI at 62 (overbought on pullback). MACD showing bearish divergence. Acting as risk-off asset but crypto market strength suggests continued downside. CASH ACCOUNT: Using PAXG short directly as it's a tokenized asset.",
+      "technical_summary": {
+        "rsi": 62,
+        "macd": "Bearish divergence",
+        "momentum_15m": 0.14,
+        "momentum_1h": -1.92,
+        "support": 3450.00,
+        "resistance": 3675.00
+      }
+    }
+  ],
+  "market_context": {
+    "market_status": "OPEN",
+    "account_equity": 854.75,
+    "cash_available": 64.31,
+    "buying_power": 64.31,
+    "generated_at": "2025-03-21T14:30:00Z"
+  },
+  "summary": {
+    "total_signals": 3,
+    "long_signals": 2,
+    "short_signals": 1,
+    "no_signals": 2,
+    "highest_confidence": "SHIB at 85%"
+  }
+}

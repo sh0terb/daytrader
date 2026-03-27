@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-03-14T14:45:03Z",
+  "signals": [],
+  "reason": "CAPITAL_DEPLOYMENT_LIMIT_EXCEEDED",
+  "details": {
+    "current_equity": 98.56,
+    "cash_available": 12.76,
+    "deployed_value": 85.79,
+    "deployment_pct": 87.0,
+    "max_deployment_pct": 50.0,
+    "status": "BLOCKED"
+  },
+  "required_action": "Free up capital by closing positions before opening new ones",
+  "scalp_opportunities_available": false,
+  "note": "System is over-deployed at 87% vs 50% limit. No new positions can be opened until capital is freed."
+}

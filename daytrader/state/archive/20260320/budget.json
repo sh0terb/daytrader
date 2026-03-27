@@ -1,0 +1,30 @@
+{
+  "total_budget": 100.0,
+  "allocated": {
+    "requirements_agent": 5.0,
+    "design_agent": 4.0,
+    "coding_agent": 5.0,
+    "testing_agent": 2.5,
+    "deployment_agent": 2.0
+  },
+  "used": {
+    "requirements_agent": 4.85,
+    "design_agent": 1.20,
+    "coding_agent": 0.0,
+    "testing_agent": 0.0,
+    "deployment_agent": 0.0
+  },
+  "remaining": 86.45,
+  "last_agent": "requirements_agent",
+  "notes": [
+    "Requirements analysis in progress",
+    "Design agent allocated but mostly unused"
+  ],
+  "history": [
+    {"timestamp": "2025-01-09T10:00:00Z", "action": "initial_allocation", "agents": ["requirements", "design", "coding", "testing", "deployment"]},
+    {"timestamp": "2025-01-09T10:15:00Z", "action": "requirements_analysis_started", "cost": 0.0},
+    {"timestamp": "2025-01-09T10:30:00Z", "action": "requirements_phase1_complete", "cost": 2.50},
+    {"timestamp": "2025-01-09T10:45:00Z", "action": "requirements_phase2_started", "cost": 0.0},
+    {"timestamp": "2025-01-09T11:00:00Z", "action": "context_compaction", "notes": "Memory archived due to context pressure"}
+  ]
+}

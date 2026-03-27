@@ -1,0 +1,100 @@
+# Trading Signal Generation Summary
+
+**Timestamp:** 2026-03-19 17:05:14 UTC  
+**Market Status:** OPEN  
+**Circuit Breaker Status:** YELLOW (Equity: $919.21, 91.9% of starting capital)  
+**Buying Power:** $188.39  
+**Max Position Size:** 5% per trade (YELLOW tier limit)
+
+---
+
+## CRYPTO SIGNALS
+
+### EXIT Signals (None)
+- No crypto positions meet the dual momentum exit criteria (15m < -0.5% AND 1h < -1%)
+
+### PARTIAL PROFIT TAKING
+1. **PEPEUSD** - PARTIAL_EXIT 50%
+   - P&L: +4.30% (exceeds +3% threshold)
+   - Momentum: 15m +0.14%, 1h -0.14%
+   - Confidence: 70%
+   - Action: Lock in gains on half position
+
+### NEW LONG Signals
+1. **SOLUSD** - LONG 5%
+   - Momentum: 15m +0.26% (✓ >0.2%), 1h +0.34% (✓ >0.3%)
+   - P&L: +2.69%
+   - Confidence: 72%
+   - Rationale: Strong dual-timeframe momentum confirmation
+
+2. **TRUMPUSD** - LONG 5%
+   - Momentum: 15m +0.63% (✓ >0.2%), 1h +1.21% (✓ >0.3%)
+   - Confidence: 75%
+   - Rationale: Excellent momentum across both timeframes, high conviction
+
+3. **DOGEUSD** - LONG 5%
+   - Momentum: 15m 0.0% (neutral), 1h -0.22%
+   - Confidence: 60%
+   - Rationale: Memecoin rule triggered by news catalyst (bullish pattern mentioned)
+
+---
+
+## STOCK SIGNALS
+
+### EXIT Signals
+1. **NVDA** - EXIT FULL POSITION
+   - P&L: -3.31% (approaching -5% stop)
+   - Position Size: $52.70 (large relative to portfolio)
+   - Confidence: 65%
+   - Rationale: Capital preservation in YELLOW circuit breaker zone
+
+### NEW LONG Signals (All 5% position size)
+1. **CEG** - LONG + CALL
+   - Catalyst: Energy sector "in focus" due to oil price surge
+   - Confidence: 62-63%
+   - Strategy: Equity + Options (slightly OTM weekly calls)
+
+2. **CAL** - LONG + CALL
+   - Catalyst: Q4 earnings beat on e-commerce strength
+   - Revenue beat expectations
+   - Confidence: 64-65%
+   - Strategy: Equity + Options (slightly OTM weekly calls)
+
+3. **COSM** - LONG + CALL
+   - Catalyst: Record revenue, $12M annualized sales projected, 75% gross margins
+   - Strong growth pipeline and M&A activity
+   - Confidence: 61-62%
+   - Strategy: Equity + Options (slightly OTM weekly calls)
+
+### PUT Signal
+1. **NVDA** - PUT 5%
+   - Rationale: Bearish hedge for existing large position
+   - Strategy: BUY slightly OTM weekly puts for downside protection
+   - Confidence: 68%
+
+---
+
+## RISK MANAGEMENT NOTES
+
+- **YELLOW Circuit Breaker Rules Applied:**
+  - Max 5% position size per trade (reduced from 10%)
+  - Conservative signal generation
+  - Emphasis on capital preservation
+  
+- **Total Capital at Risk:** ~35-40% if all signals executed
+  - Within YELLOW tier limit of 50% max deployment
+  - Leaves room for additional signals
+
+- **Key Priorities:**
+  1. Protect existing capital (NVDA exit)
+  2. Take profits where available (PEPE partial)
+  3. Enter high-conviction momentum plays (SOL, TRUMP)
+  4. Capture news-driven opportunities (CEG, CAL, COSM)
+
+---
+
+## NEXT STEPS
+1. Execute crypto signals (PEPE partial, SOL long, TRUMP long, DOGE long)
+2. Execute stock signals (NVDA exit + put, CEG/CAL/COSM longs + calls)
+3. Monitor positions for continued momentum deterioration
+4. Reassess if equity drops below $900 (RED circuit breaker)

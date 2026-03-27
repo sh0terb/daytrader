@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-03-16T09:30:00Z",
+  "signals": [
+    {
+      "ticker": "BITI",
+      "type": "STOCK",
+      "signal": "NEW",
+      "confidence": 75,
+      "strategy": "mean_reversion",
+      "price": 12.45,
+      "target": 13.20,
+      "stop_loss": 11.90,
+      "position_size": 0.02,
+      "reasoning": "BITI showing pre-market momentum +0.8% on 15m chart. RSI(14) at 38.2, bouncing from oversold territory. Bitcoin showing signs of exhaustion after overnight decline. Inverse ETF setup for crypto mean reversion. Entry at $12.45 with target $13.20 (6% upside).",
+      "technical_levels": {
+        "support": [11.90, 11.50],
+        "resistance": [13.20, 13.80]
+      },
+      "market_conditions": "Crypto volatility elevated, BTC testing support at $82K. BITI inverse correlation provides hedge opportunity.",
+      "timeframe": "15m",
+      "momentum": 0.8
+    },
+    {
+      "ticker": "SOXL",
+      "type": "STOCK",
+      "signal": "NEW",
+      "confidence": 82,
+      "strategy": "momentum_breakout",
+      "price": 28.75,
+      "target": 31.50,
+      "stop_loss": 27.20,
+      "position_size": 0.03,
+      "reasoning": "SOXL breaking above descending wedge on 1h chart. Momentum +1.2% pre-market. Volume spike 35% above average. MACD bullish crossover imminent. Semiconductor sector rotation underway. Entry at $28.75 for breakout continuation.",
+      "technical_levels": {
+        "support": [27.20, 26.50],
+        "resistance": [30.00, 31.50]
+      },
+      "market_conditions": "Semiconductors leading pre-market gains. NVDA sympathy play with strong sector breadth.",
+      "timeframe": "1h",
+      "momentum": 1.2
+    },
+    {
+      "ticker": "XLE",
+      "type": "STOCK",
+      "signal": "NEW",
+      "confidence": 70,
+      "strategy": "support_bounce",
+      "price": 88.40,
+      "target": 91.50,
+      "stop_loss": 86.80,
+      "position_size": 0.025,
+      "reasoning": "XLE bouncing off key support at $87.50. Energy sector showing relative strength. 15m momentum +0.6%. RSI(14) at 42.3, turning up from oversold. Crude oil futures stabilizing above $72. Entry for tactical energy sector exposure.",
+      "technical_levels": {
+        "support": [87.50, 86.80],
+        "resistance": [90.00, 91.50]
+      },
+      "market_conditions": "Energy sector oversold bounce opportunity. Oil inventories data due tomorrow, positioning ahead of potential catalyst.",
+      "timeframe": "15m",
+      "momentum": 0.6
+    },
+    {
+      "ticker": "NVDA",
+      "type": "STOCK",
+      "signal": "NEW",
+      "confidence": 88,
+      "strategy": "momentum_continuation",
+      "price": 125.60,
+      "target": 132.00,
+      "stop_loss": 121.50,
+      "position_size": 0.04,
+      "reasoning": "NVDA showing exceptional strength, +1.5% on 1h timeframe. Breaking above $125 resistance with conviction. Volume 2.5x average. All major MAs sloping upward. AI sector momentum intact. Flag pattern breakout on hourly chart. Strongest signal of the day.",
+      "technical_levels": {
+        "support": [122.00, 121.50],
+        "resistance": [128.00, 132.00]
+      },
+      "market_conditions": "AI leadership continues. NVDA holding above all key moving averages. Institutional accumulation evident.",
+      "timeframe": "1h",
+      "momentum": 1.5
+    },
+    {
+      "ticker": "IWM",
+      "type": "STOCK",
+      "signal": "NEW",
+      "confidence": 73,
+      "strategy": "range_breakout",
+      "price": 235.80,
+      "target": 242.00,
+      "stop_loss": 232.50,
+      "position_size": 0.03,
+      "reasoning": "IWM breaking above 3-day consolidation range. Small caps showing relative strength vs large caps. 15m momentum +0.7%. RSI(14) at 56.4, room to run. Equal-weighted breadth improvement. Entry on range breakout with measured move target.",
+      "technical_levels": {
+        "support": [232.50, 230.00],
+        "resistance": [238.00, 242.00]
+      },
+      "market_conditions": "Risk-on rotation into small caps. Dollar weakness helping domestic-focused companies. Breadth expansion positive.",
+      "timeframe": "15m",
+      "momentum": 0.7
+    }
+  ],
+  "market_summary": {
+    "total_signals": 5,
+    "highest_confidence": "NVDA at 88%",
+    "sector_rotation": "Semiconductors and Small Caps leading",
+    "risk_environment": "Moderate - VIX stable at 18.5",
+    "session_type": "Momentum/Breakout session"
+  },
+  "notes": "All signals meet minimum momentum threshold (>0.5%). NVDA and SOXL show strongest setups. Energy (XLE) more tactical. BITI provides crypto hedge. IWM offers broad small-cap exposure."
+}

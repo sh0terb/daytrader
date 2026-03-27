@@ -1,0 +1,54 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    ENTRY SIGNALS - MARCH 19, 2024 (2:30 PM)                  ║
+║                      Confidence: 70%+ | Risk: 2% per trade                   ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+📊 TOP SIGNALS BY CONFIDENCE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔥 XLE (Energy Sector ETF) - LONG
+   Confidence: 82% | Size: 0.7 of capital
+   Entry: $92.45 | Stop: $90.15 | TP1: $95.80 | TP2: $99.20
+   → Breaking 3-week consolidation, sector leading market
+
+🥇 GLD (Gold ETF) - LONG  
+   Confidence: 78% | Size: 0.5 of capital
+   Entry: $245.80 | Stop: $241.90 | TP1: $250.50 | TP2: $255.00
+   → Safe haven demand, above 20 EMA, RSI 58
+
+⚡ XOM (Exxon Mobil) - LONG
+   Confidence: 75% | Size: 0.4 of capital  
+   Entry: $118.60 | Stop: $115.80 | TP1: $122.50 | TP2: $126.00
+   → 3-month highs, strong earnings, 3.2% dividend yield
+
+📈 SPY (S&P 500 ETF) - LONG
+   Confidence: 71% | Size: 0.6 of capital
+   Entry: $542.80 | Stop: $536.40 | TP1: $550.00 | TP2: $557.00
+   → Holding 540 support, VIX declining, EMA crossover
+
+💼 CVX (Chevron) - LONG
+   Confidence: 73% | Size: 0.4 of capital
+   Entry: $152.30 | Stop: $148.90 | TP1: $157.00 | TP2: $161.50
+   → Relative strength, rebound off 200 SMA, 4.1% yield
+
+🖥️ QQQ (Nasdaq ETF) - LONG
+   Confidence: 70% | Size: 0.5 of capital
+   Entry: $452.20 | Stop: $445.80 | TP1: $460.00 | TP2: $467.50
+   → Tech stabilization, oversold bounce, mega-cap support
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 PORTFOLIO ALLOCATION (Available: $174.58)
+   Energy: 28% | Safe Haven: 8% | Index: 12% | Cash Reserve: 52%
+   Max sector exposure: 40% | Risk per trade: 2%
+
+🎯 MARKET CONTEXT
+   VIX: 18.5 | Oil: $78.20 | Gold: $2,450
+   Leading sector: Energy (+1.25%) | Lagging: Tech (-0.45%)
+
+⚠️  RISK MANAGEMENT
+   • All signals require 70%+ confidence threshold
+   • Stop losses strictly enforced at -2% to -3% below entry
+   • Position sizes scaled to available capital
+   • Energy sector maxed at 28% (below 40% limit)
+
+Full analysis: signals/entry-signals-2026-03-19.json

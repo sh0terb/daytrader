@@ -1,0 +1,12 @@
+{
+  "timestamp": "2025-06-12T13:16:00.000Z",
+  "status": "healthy",
+  "checks": {
+    "urgent_emails": 0,
+    "calendar_conflicts": 0,
+    "overdue_tasks": 0,
+    "crypto_prices_checked": true
+  },
+  "alerts": [],
+  "next_check": "2025-06-12T14:16:00.000Z"
+}

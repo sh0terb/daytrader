@@ -1,0 +1,57 @@
+{
+  "strategies": {
+    "momentum_breakout": {
+      "enabled": true,
+      "timeframes": ["1m", "5m", "15m"],
+      "parameters": {
+        "volume_spike_threshold": 2.5,
+        "price_change_threshold_pct": 3.0,
+        "rsi_threshold": 65,
+        "entry_strength_min": 0.7
+      },
+      "position_sizing": "dynamic",
+      "max_positions": 3
+    },
+    "mean_reversion": {
+      "enabled": true,
+      "timeframes": ["5m", "15m", "1h"],
+      "parameters": {
+        "rsi_oversold": 30,
+        "rsi_overbought": 70,
+        "bb_std_dev": 2.0,
+        "mean_reversion_threshold": 0.85
+      },
+      "position_sizing": "fixed",
+      "max_positions": 2
+    },
+    "scalping": {
+      "enabled": false,
+      "timeframes": ["1m"],
+      "parameters": {
+        "quick_profit_target_pct": 0.5,
+        "tight_stop_loss_pct": 0.3,
+        "minimum_spread": 0.01
+      },
+      "position_sizing": "aggressive",
+      "max_positions": 5
+    },
+    "trend_following": {
+      "enabled": true,
+      "timeframes": ["15m", "1h", "4h"],
+      "parameters": {
+        "sma_fast_period": 20,
+        "sma_slow_period": 50,
+        "trend_confirmation_periods": 3,
+        "pullback_threshold_pct": 2.0
+      },
+      "position_sizing": "trend_based",
+      "max_positions": 4
+    }
+  },
+  "default_strategy": "momentum_breakout",
+  "strategy_rotation": {
+    "enabled": true,
+    "rotation_criteria": "market_volatility",
+    "adjustment_interval": "daily"
+  }
+}

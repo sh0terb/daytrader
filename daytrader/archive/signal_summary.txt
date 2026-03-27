@@ -1,0 +1,91 @@
+🚀 SIGNAL GENERATION COMPLETE - OVERNIGHT CRYPTO OPPORTUNITIES
+================================================================
+
+Generated: 2025-01-15 05:19 AM EST
+Market Status: OVERNIGHT (Stocks Closed) | Circuit Breaker: 🟢 GREEN
+
+PORTFOLIO SUMMARY:
+==================
+- Starting Equity: $101.00
+- Current Equity: $101.27 (+0.27%)
+- Cash: $57.21
+- Available to Trade: ~$57.21
+
+ACTIVE POSITIONS:
+=================
+1. CVX (Chevron) - Stocks
+   - P&L: +4.53% ✅
+   - Status: HOLD (market closed)
+   - Action: Cannot trade until 9:30 AM EST
+
+2. ETHUSD (Ethereum) - Crypto
+   - P&L: +2.75% ✅
+   - Status: HOLD
+   - Action: No exit signal generated (momentum still positive)
+
+3. TSLA (Tesla) - Stocks
+   - P&L: -1.00% ❌
+   - Status: HOLD (market closed)
+   - Action: Cannot trade until 9:30 AM EST
+
+BUY SIGNALS GENERATED (3):
+==========================
+
+🥇 TOP PICK: BONKUSD
+---------------------
+Confidence: 85% ⭐⭐⭐
+Momentum: 15m: +0.57% | 1h: +0.82%
+Current Price: $0.00000618
+Strategy: Memecoin scalp with exceptional momentum
+Rationale: Trending in crypto news, strong positive catalyst
+Action: BUY with position size ~$19 (1/3 of available cash)
+
+🥈 PEPEUSD
+----------
+Confidence: 75% ⭐⭐
+Momentum: 15m: +0.29% | 1h: +0.58%
+Current Price: $0.00000349
+Strategy: Memecoin momentum play
+Rationale: Strong signal, positive catalyst
+Action: BUY with position size ~$19 (1/3 of available cash)
+
+🥉 HYPEUSD
+----------
+Confidence: 60% ⭐
+Momentum: 15m: +0.24% | 1h: +0.51%
+Current Price: $37.68
+Strategy: Hyperliquid trending crypto
+Rationale: Moderate confidence scalp opportunity
+Action: BUY with position size ~$19 (1/3 of available cash)
+
+SELL SIGNALS: NONE
+==================
+ETHUSD momentum not low enough to trigger exit signal.
+Hold position and monitor for potential exit.
+
+RISK MANAGEMENT:
+================
+- Max Concurrent Positions: 3
+- Position Sizing: ~$19 per trade (1/3 of available cash)
+- Memecoin Focus: Higher volatility, requires tighter stops
+- Circuit Breaker: GREEN (trading enabled)
+
+OVERNIGHT TRADING PLAN:
+=======================
+1. ✅ Execute crypto buy signals (BONKUSD, PEPEUSD, HYPEUSD)
+2. ⏰ Wait for market open (9:30 AM EST) for stock opportunities
+3. 👀 Monitor ETHUSD for potential exit if momentum drops
+4. 🔄 Re-evaluate signals every 15 minutes during active trading
+
+STOCK SIGNALS (FOR REFERENCE - MARKET CLOSED):
+===============================================
+No stock signals generated during overnight session.
+Stock trading will resume at 9:30 AM EST.
+
+FILES UPDATED:
+==============
+- signals.json (master signals file)
+- crypto_signals.json (crypto-specific signals)
+- stock_signals.json (stock-specific signals, empty for overnight)
+
+Next Signal Generation: 05:34 AM EST (15 minutes)

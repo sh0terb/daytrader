@@ -1,0 +1,10 @@
+{
+  "order_id": "ENTRY_BTCUSD_001",
+  "symbol": "BTCUSD",
+  "side": "BUY",
+  "type": "LIMIT",
+  "price": "64850.00",
+  "quantity": "0.0154",
+  "reason": "New entry signal on breakout, holding 3.4% allocation",
+  "timestamp": "2026-03-23T14:45:00Z"
+}

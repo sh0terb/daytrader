@@ -1,0 +1,105 @@
+{
+  "timestamp": "2026-03-20T10:40:35Z",
+  "market_status": "OVERNIGHT",
+  "can_trade": true,
+  "sell_signals": [],
+  "buy_signals": [
+    {
+      "symbol": "SHIBUSD",
+      "action": "BUY",
+      "max_shares": 15662,
+      "reason": "Strong momentum breakout: 15m +0.34%, 1h +0.86%. SHIB leads gainers at +3.27% daily.",
+      "momentum_15m": 0.34,
+      "momentum_1h": 0.86,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "symbol": "POLUSD",
+      "action": "BUY",
+      "max_shares": 940,
+      "reason": "Strong momentum breakout: 15m +0.31%, 1h +0.91%. Rallying +2.25% daily.",
+      "momentum_15m": 0.31,
+      "momentum_1h": 0.91,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "symbol": "RENDERUSD",
+      "action": "BUY",
+      "max_shares": 53,
+      "reason": "Momentum breakout: 15m +0.24%, 1h +0.75%. Rallying +2.68% daily.",
+      "momentum_15m": 0.24,
+      "momentum_1h": 0.75,
+      "risk_level": "MEDIUM"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "action": "BUY",
+      "max_shares": 0.0013,
+      "reason": "Momentum breakout: 15m +0.13%, 1h +0.62%. BTC approaching $70K psychological level.",
+      "momentum_15m": 0.13,
+      "momentum_1h": 0.62,
+      "risk_level": "LOW"
+    },
+    {
+      "symbol": "DOTUSD",
+      "action": "BUY",
+      "max_shares": 60,
+      "reason": "Momentum breakout: 15m +0.11%, 1h +0.48%. DOT showing recovery momentum.",
+      "momentum_15m": 0.11,
+      "momentum_1h": 0.48,
+      "risk_level": "MEDIUM"
+    }
+  ],
+  "hold_signals": [
+    {
+      "symbol": "BONKUSD",
+      "action": "HOLD",
+      "reason": "Neutral momentum: 15m 0.0%, 1h 0.5%. Small -0.17% unrealized loss.",
+      "unrealized_pnl_pct": -0.17
+    },
+    {
+      "symbol": "DOGEUSD",
+      "action": "HOLD",
+      "reason": "Positive momentum: 15m 0.02%, 1h 0.43%. +2.1% gain. Musk Dogefather catalyst active.",
+      "unrealized_pnl_pct": 2.1
+    },
+    {
+      "symbol": "PEPEUSD",
+      "action": "HOLD",
+      "reason": "Neutral 15m momentum but positive 1h at 0.44%. +0.15% gain. Hold for momentum to build.",
+      "unrealized_pnl_pct": 0.15
+    },
+    {
+      "symbol": "SOLUSD",
+      "action": "HOLD",
+      "reason": "Good momentum: 15m 0.11%, 1h 0.5%. +0.37% gain. Strong Solana ecosystem play.",
+      "unrealized_pnl_pct": 0.37
+    },
+    {
+      "symbol": "LINKUSD",
+      "action": "HOLD",
+      "reason": "Small loss -1.57% with positive momentum 15m 0.05%, 1h 0.37%. Hold for recovery.",
+      "unrealized_pnl_pct": -1.57
+    }
+  ],
+  "partial_profit_signals": [
+    {
+      "symbol": "DOGEUSD",
+      "action": "PARTIAL_SELL",
+      "percentage": 50,
+      "reason": "DOGE at +2.1% gain with Musk Dogefather catalyst. Take partial profits on 50% of position.",
+      "current_gain_pct": 2.1,
+      "target_exit_gain_pct": 3.0
+    }
+  ],
+  "warnings": [
+    {
+      "type": "MARKET_TENSION",
+      "message": "Iran tensions elevated - S&P futures down. Triple witching day. Trade small."
+    },
+    {
+      "type": "OVERNIGHT_ONLY",
+      "message": "Stocks MSFT and NFLX cannot be traded until market opens. Losses within acceptable range."
+    }
+  ]
+}

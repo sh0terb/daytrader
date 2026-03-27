@@ -1,0 +1,38 @@
+🤖 TRADING BOT SIGNALS GENERATED
+Timestamp: 2025-01-09 14:30:00 UTC
+
+📊 MARKET CONDITIONS:
+• Circuit Breaker: 🟢 GREEN (Equity: $83.90)
+• Market Status: OPEN
+• Trading Bias: BULLISH
+
+💰 AVAILABLE CAPITAL: $83.90
+
+🎯 ACTIVE SIGNALS:
+
+1. **BTC-USD** - LONG (HIGH Confidence)
+   Position: $60 | Entry: ~$97,000
+   TP: $102,000 | SL: $93,500
+   Catalyst: ETF approval + strong momentum
+
+2. **ETH-USD** - LONG (MEDIUM Confidence)  
+   Position: $40 | Entry: ~$3,450
+   TP: $3,650 | SL: $3,320
+   Catalyst: Crypto sector strength
+
+3. **NVDA** - LONG (MEDIUM Confidence)
+   Position: $50 | Entry: ~$147.50
+   TP: $152.00 | SL: $141.50
+   Catalyst: Fed decision positive for tech
+
+4. **TSLA** - SHORT (MEDIUM Confidence)
+   Position: $40 | Entry: ~$380.50
+   TP: $368.00 | SL: $390.50
+   Catalyst: Delivery miss news
+
+⚠️  RISK MANAGEMENT:
+• Total position risk: $190 (2.3x leverage on cash)
+• Circuit breaker monitoring: ACTIVE
+• Stop losses set on all positions
+
+Next update: 15:00 UTC

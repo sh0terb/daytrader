@@ -1,0 +1,138 @@
+{
+  "timestamp": "2026-03-27T12:33:00-04:00",
+  "signals": [
+    {
+      "id": "stock_001",
+      "type": "stock",
+      "ticker": "NVDA",
+      "direction": "LONG",
+      "confidence": 78,
+      "entry_price": 152.25,
+      "target_price": 158.50,
+      "stop_loss": 149.20,
+      "position_size": 0.15,
+      "strategy": "momentum_breakout",
+      "indicators": {
+        "rsi": 67,
+        "macd": "bullish_cross",
+        "volume_trend": "increasing",
+        "sma_20": 148.90,
+        "sma_50": 145.30
+      },
+      "reasoning": "Strong momentum continuation post-morning briefing levels. Breakout above $152 resistance with volume confirmation. MACD bullish cross on 15m timeframe.",
+      "status": "active",
+      "timestamp": "2026-03-27T12:33:00-04:00",
+      "timeframe": "15m"
+    },
+    {
+      "id": "stock_002",
+      "type": "stock",
+      "ticker": "TSLA",
+      "direction": "SHORT",
+      "confidence": 72,
+      "entry_price": 312.80,
+      "target_price": 305.50,
+      "stop_loss": 316.40,
+      "position_size": 0.12,
+      "strategy": "mean_reversion",
+      "indicators": {
+        "rsi": 73,
+        "macd": "bearish_divergence",
+        "volume_trend": "decreasing",
+        "sma_20": 308.20,
+        "sma_50": 301.50
+      },
+      "reasoning": "Overbought conditions on hourly chart. RSI at 73 showing divergence from price action. Rejection at $315 resistance level. Volume declining on upswing.",
+      "status": "active",
+      "timestamp": "2026-03-27T12:33:00-04:00",
+      "timeframe": "1h"
+    },
+    {
+      "id": "stock_003",
+      "type": "stock",
+      "ticker": "QQQ",
+      "direction": "LONG",
+      "confidence": 71,
+      "entry_price": 586.40,
+      "target_price": 592.00,
+      "stop_loss": 583.80,
+      "position_size": 0.18,
+      "strategy": "trend_following",
+      "indicators": {
+        "rsi": 62,
+        "macd": "bullish",
+        "volume_trend": "stable",
+        "sma_20": 582.10,
+        "sma_50": 575.30
+      },
+      "reasoning": "Tech sector strength continuing. Holding above morning support at $583. Gradual uptrend with shallow pullbacks. Strong AAPL and MSFT performance lifting QQQ.",
+      "status": "active",
+      "timestamp": "2026-03-27T12:33:00-04:00",
+      "timeframe": "15m"
+    },
+    {
+      "id": "crypto_001",
+      "type": "crypto",
+      "ticker": "SOLUSD",
+      "direction": "LONG",
+      "confidence": 81,
+      "entry_price": 93.80,
+      "target_price": 98.50,
+      "stop_loss": 91.50,
+      "position_size": 0.20,
+      "strategy": "momentum_breakout",
+      "indicators": {
+        "rsi": 68,
+        "macd": "bullish_cross",
+        "volume_trend": "spiking",
+        "sma_20": 89.20,
+        "sma_50": 85.40
+      },
+      "reasoning": "SOL showing strongest momentum in crypto space. +2.3% move since morning briefing with accelerating volume. Breaking above $93 resistance. Altcoin season signal strengthening.",
+      "status": "active",
+      "timestamp": "2026-03-27T12:33:00-04:00",
+      "timeframe": "15m"
+    },
+    {
+      "id": "crypto_002",
+      "type": "crypto",
+      "ticker": "ETHUSD",
+      "direction": "LONG",
+      "confidence": 74,
+      "entry_price": 2185.00,
+      "target_price": 2240.00,
+      "stop_loss": 2155.00,
+      "position_size": 0.16,
+      "strategy": "trend_following",
+      "indicators": {
+        "rsi": 64,
+        "macd": "bullish",
+        "volume_trend": "increasing",
+        "sma_20": 2130.00,
+        "sma_50": 2080.00
+      },
+      "reasoning": "ETH following BTC's lead with lag. +0.9% move showing steady accumulation. Institutional buying spotted in order flow. Support at $2150 holding firm.",
+      "status": "active",
+      "timestamp": "2026-03-27T12:33:00-04:00",
+      "timeframe": "1h"
+    }
+  ],
+  "market_context": {
+    "overall_sentiment": "bullish",
+    "volatility_index": 18.5,
+    "volume_analysis": "above_average",
+    "correlation_strength": "moderate",
+    "key_drivers": [
+      "Tech earnings optimism",
+      "Crypto institutional inflows",
+      "Fed dovish commentary",
+      "Options expiration Friday"
+    ]
+  },
+  "risk_metrics": {
+    "max_portfolio_exposure": 0.81,
+    "max_correlation_risk": 0.65,
+    "avg_confidence": 75.2,
+    "sharpe_estimate": 2.1
+  }
+}

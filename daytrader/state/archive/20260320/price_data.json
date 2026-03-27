@@ -1,0 +1,15 @@
+{
+  "error": true,
+  "error_type": "api_quota_exhausted",
+  "message": "web_search API quota exhausted - unable to fetch prices",
+  "fetch_time": "2026-03-13T14:00:00-04:00",
+  "previous_data_available": false,
+  "prices": {},
+  "price_changes_24h": {},
+  "system_status": {
+    "price_fetch": "failed",
+    "discord_notification": "failed - channel unavailable",
+    "state_updated": true
+  },
+  "note": "Price fetch failed due to API quota limits. Per system rules, no prices were estimated or guessed. Trading logic requiring current price data is suspended until data services are restored."
+}

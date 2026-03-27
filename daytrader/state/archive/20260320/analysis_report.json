@@ -1,0 +1,91 @@
+{
+  "report_time": "2026-03-14T03:15:03Z",
+  "cycle": 8,
+  "market_status": "OVERNIGHT",
+  "circuit_breaker": "GREEN",
+  "api_status": {
+    "price_verification": "FAILED - Gemini API quota exhausted (429)",
+    "trading_api": "OK",
+    "discord_notifications": "FAILED - Unknown Channel"
+  },
+  "portfolio_summary": {
+    "equity": 99.48,
+    "cash": 12.76,
+    "positions_value": 86.72,
+    "total_pnl": -0.52,
+    "pnl_pct": -0.52
+  },
+  "position_analysis": {
+    "winners": {
+      "ARBUSD": {
+        "pnl_pct": 5.5,
+        "value": 8.43,
+        "momentum_15m": 0.0,
+        "momentum_1h": 0.0,
+        "recommendation": "HOLD - Strong performer, momentum neutral"
+      },
+      "CVX": {
+        "pnl_pct": 3.58,
+        "value": 10.36,
+        "momentum_15m": 0.0,
+        "momentum_1h": 0.0,
+        "recommendation": "HOLD - Good performer, overnight stock (no momentum)"
+      },
+      "SOLUSD": {
+        "pnl_pct": 2.5,
+        "value": 10.09,
+        "momentum_15m": 0.1,
+        "momentum_1h": -0.07,
+        "recommendation": "HOLD - Positive performance, momentum slightly negative 1h"
+      },
+      "ETHUSD": {
+        "pnl_pct": 0.02,
+        "value": 10.05,
+        "momentum_15m": 0.1,
+        "momentum_1h": -0.16,
+        "recommendation": "HOLD - Flat performance, momentum weakening 1h"
+      }
+    },
+    "losers": {
+      "XRPUSD": {
+        "pnl_pct": -0.14,
+        "value": 27.95,
+        "momentum_15m": 0.0,
+        "momentum_1h": 0.0,
+        "recommendation": "HOLD - Minimal loss, largest position, momentum neutral"
+      },
+      "DOGEUSD": {
+        "pnl_pct": -2.68,
+        "value": 10.02,
+        "momentum_15m": 0.14,
+        "momentum_1h": -0.31,
+        "recommendation": "WATCH - Negative momentum 1h, but improving 15m"
+      },
+      "TSLA": {
+        "pnl_pct": -1.9,
+        "value": 9.81,
+        "momentum_15m": 0.0,
+        "momentum_1h": 0.0,
+        "recommendation": "HOLD - Overnight stock, will reassess at market open"
+      },
+      "DOTUSD": {
+        "pnl_pct": -1.76,
+        "value": 0.007,
+        "momentum_15m": 0.0,
+        "momentum_1h": 0.0,
+        "recommendation": "HOLD - Minimal position size, negligible impact"
+      }
+    }
+  },
+  "trading_decisions": {
+    "actions": [],
+    "rationale": "HOLD ALL POSITIONS - Price verification unavailable due to API quota exhaustion. Conservative approach during OVERNIGHT market. Winners maintaining positive positions. Losers have small losses not triggering exit rules. Cash buffer adequate at 12.8%."
+  },
+  "risk_assessment": {
+    "api_risk": "ELEVATED - Gemini quota exhausted, using unverified exchange prices",
+    "overnight_risk": "MODERATE - Lower liquidity for crypto, stocks frozen",
+    "portfolio_risk": "LOW - Circuit breaker GREEN, 12.8% cash buffer",
+    "overall_risk": "MODERATE"
+  },
+  "next_cycle_notes": "Price verification should resume when Gemini API quota resets. Monitor Discord notification channel connection."
+}

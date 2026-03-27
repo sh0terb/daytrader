@@ -1,0 +1,160 @@
+{
+  "timestamp": "2025-01-17T14:30:00Z",
+  "signals": [
+    {
+      "symbol": "NVDA",
+      "action": "BUY",
+      "signal_type": "momentum_breakout",
+      "confidence": 80,
+      "entry_price": 1025.00,
+      "stop_loss": 975.00,
+      "take_profit": 1125.00,
+      "stop_loss_pct": 4.88,
+      "take_profit_pct": 9.76,
+      "position_size": 4,
+      "position_value": 4100.00,
+      "risk_per_share": 50.00,
+      "risk_per_trade": 200.00,
+      "risk_reward_ratio": 2.0,
+      "reason": "Bullish momentum with high relative strength, breaking above resistance on elevated volume. RSI at 62 with room to run.",
+      "timeframe": "Short-term (1-2 weeks)",
+      "technical_setup": {
+        "trend": "Bullish",
+        "pattern": "Breakout consolidation",
+        "rsi": 62,
+        "macd": "Bullish crossover",
+        "volume": "Above average",
+        "support": 975.00,
+        "resistance": 1050.00
+      },
+      "risk_management": {
+        "max_loss_per_share": 50.00,
+        "trailing_stop_trigger": 1075.00,
+        "trailing_stop_distance": 40.00,
+        "partial_exit_target": 1050.00
+      },
+      "execution_notes": "Use limit order at $1025.00. Avoid chase above $1030.00."
+    },
+    {
+      "symbol": "AAPL",
+      "action": "BUY",
+      "signal_type": "momentum_pullback",
+      "confidence": 75,
+      "entry_price": 194.50,
+      "stop_loss": 192.00,
+      "take_profit": 204.50,
+      "stop_loss_pct": 1.28,
+      "take_profit_pct": 5.14,
+      "position_size": 20,
+      "position_value": 3890.00,
+      "risk_per_share": 2.50,
+      "risk_per_trade": 50.00,
+      "risk_reward_ratio": 4.0,
+      "reason": "Bullish trend pullback to support at $193.50-$194.00 zone. Strong volume profile suggests institutional accumulation. RSI recovering from oversold.",
+      "timeframe": "Short-medium term (2-4 weeks)",
+      "technical_setup": {
+        "trend": "Bullish",
+        "pattern": "Pullback to support",
+        "rsi": 55,
+        "macd": "Neutral, turning up",
+        "volume": "Average",
+        "support": 192.00,
+        "resistance": 200.00
+      },
+      "risk_management": {
+        "max_loss_per_share": 2.50,
+        "trailing_stop_trigger": 199.00,
+        "trailing_stop_distance": 3.00,
+        "partial_exit_target": 200.00
+      },
+      "execution_notes": "Use limit order at $194.50 or better. Scale in if price tests $193.50 support."
+    },
+    {
+      "symbol": "TSLA",
+      "action": "WATCH",
+      "signal_type": "oversold_bounce",
+      "confidence": 65,
+      "entry_price": 181.00,
+      "stop_loss": 177.00,
+      "take_profit": 189.00,
+      "stop_loss_pct": 2.21,
+      "take_profit_pct": 4.42,
+      "position_size": 0,
+      "position_value": 0,
+      "risk_per_share": 4.00,
+      "risk_per_trade": 0,
+      "risk_reward_ratio": 2.0,
+      "reason": "Insufficient capital after NVDA and AAPL allocations. Wait for capital availability or signal confirmation. Oversold conditions present but momentum remains weak.",
+      "timeframe": "Short-term (1-2 weeks)",
+      "technical_setup": {
+        "trend": "Neutral/Bearish",
+        "pattern": "Oversold consolidation",
+        "rsi": 42,
+        "macd": "Bearish, flattening",
+        "volume": "Below average",
+        "support": 175.00,
+        "resistance": 190.00
+      },
+      "risk_management": {
+        "max_loss_per_share": 4.00,
+        "trailing_stop_trigger": 185.00,
+        "trailing_stop_distance": 3.00,
+        "partial_exit_target": 185.00
+      },
+      "execution_notes": "Monitor for entry confirmation. Consider adding capital from NVDA/AAPL profits."
+    }
+  ],
+  "portfolio_allocation": {
+    "total_capital": 10000.00,
+    "cash_reserve_min": 2000.00,
+    "available_for_positions": 8000.00,
+    "allocated_capital": 7990.00,
+    "remaining_cash": 2010.00,
+    "utilization_pct": 79.90,
+    "positions_count": 2,
+    "pending_positions": 1
+  },
+  "risk_summary": {
+    "per_trade_risk_limit": 200.00,
+    "total_risk_deployed": 250.00,
+    "portfolio_risk_limit": 3000.00,
+    "portfolio_risk_used_pct": 8.33,
+    "max_positions": 5,
+    "current_positions": 0,
+    "pending_positions": 2,
+    "cash_reserve_compliance": true
+  },
+  "next_actions": [
+    {
+      "priority": 1,
+      "action": "Execute NVDA buy order at $1025.00 limit",
+      "symbol": "NVDA",
+      "reason": "Highest confidence signal with proper risk/reward"
+    },
+    {
+      "priority": 2,
+      "action": "Execute AAPL buy order at $194.50 limit",
+      "symbol": "AAPL",
+      "reason": "Strong pullback setup with excellent risk/reward"
+    },
+    {
+      "priority": 3,
+      "action": "Monitor TSLA for entry confirmation or capital availability",
+      "symbol": "TSLA",
+      "reason": "Signal present but insufficient capital; await profits from other positions"
+    }
+  ],
+  "market_conditions": {
+    "overall_sentiment": "Neutral",
+    "volatility": "Moderate",
+    "trend": "Mixed",
+    "notes": "Selective long entries on high-conviction setups. Maintain strict risk management."
+  },
+  "execution_guidelines": [
+    "Use limit orders for all entries",
+    "Set stop-loss orders immediately after entry",
+    "Do not chase prices above recommended entry points",
+    "Scale out of winning positions at take-profit levels",
+    "Move stops to breakeven after 1R profit achieved"
+  ]
+}

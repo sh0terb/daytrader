@@ -1,0 +1,32 @@
+[
+  {
+    "ticker": "TSLA",
+    "direction": "BUY_CALL",
+    "strike": "BTO",
+    "expiration": "2026-03-21",
+    "type": "call",
+    "confidence": 0.70,
+    "rationale": "Earnings catalyst play, weekly options to capture TSLA rally momentum",
+    "timestamp": "2026-03-20T14:05:00-04:00"
+  },
+  {
+    "ticker": "NVDA",
+    "direction": "BUY_CALL",
+    "strike": "ATM",
+    "expiration": "2026-03-28",
+    "type": "call",
+    "confidence": 0.75,
+    "rationale": "Strong earnings beat momentum, ATM calls for max leverage on NVDA AI rally",
+    "timestamp": "2026-03-20T14:05:00-04:00"
+  },
+  {
+    "ticker": "AAPL",
+    "direction": "BUY_PUT",
+    "strike": "OTM_5",
+    "expiration": "2026-03-28",
+    "type": "put",
+    "confidence": 0.55,
+    "rationale": "Hedge existing position, slight downside protection given market volatility",
+    "timestamp": "2026-03-20T14:05:00-04:00"
+  }
+]

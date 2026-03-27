@@ -1,0 +1,49 @@
+{
+  "recent_trades": [
+    {
+      "symbol": "AAPL",
+      "date": "2024-01-12",
+      "type": "buy",
+      "quantity": 10,
+      "price": 182.50,
+      "value": 1825.00,
+      "commission": 0.00
+    },
+    {
+      "symbol": "NVDA",
+      "date": "2024-01-11",
+      "type": "buy",
+      "quantity": 15,
+      "price": 490.00,
+      "value": 7350.00,
+      "commission": 0.00
+    },
+    {
+      "symbol": "TSLA",
+      "date": "2024-01-09",
+      "type": "sell",
+      "quantity": 5,
+      "price": 242.00,
+      "value": 1210.00,
+      "commission": 0.00
+    },
+    {
+      "symbol": "AMZN",
+      "date": "2024-01-08",
+      "type": "buy",
+      "quantity": 5,
+      "price": 3180.00,
+      "value": 15900.00,
+      "commission": 0.00
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2024-01-05",
+      "type": "buy",
+      "quantity": 8,
+      "price": 2900.00,
+      "value": 23200.00,
+      "commission": 0.00
+    }
+  ]
+}

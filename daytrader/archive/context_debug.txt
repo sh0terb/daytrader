@@ -1,0 +1,13 @@
+=== Context Debug Info ===
+Time: 2025-01-09
+Status: All tool outputs being compacted
+User request: "continue"
+
+Attempted actions:
+- State checks (compacted)
+- Position queries (compacted)
+- Discord messages (compacted)
+- File reads (compacted)
+
+This is a protective mechanism after context archival.
+The bot may still be running in the background.

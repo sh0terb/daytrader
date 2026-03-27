@@ -1,0 +1,53 @@
+[
+  {
+    "action": "HOLD",
+    "symbol": "MSFT",
+    "side": "hold",
+    "signal_reason": "Down -2.46% but within tolerance; 15m momentum zeroed; market closed; re-evaluate open",
+    "entry_price": 398.57,
+    "current_price": 388.77,
+    "unrealized_pnl_pct": -2.46,
+    "unrealized_pnl": -9.8,
+    "take_profit": null,
+    "stop_loss": 378.64,
+    "momentum_15m": 0.0,
+    "momentum_1h": 0.0,
+    "confidence": 85,
+    "risk_score": 4,
+    "note": "Stop loss at -5% ($378.64) not triggered; watching morning open",
+    "timestamp": "2026-03-20T07:21:00Z"
+  },
+  {
+    "action": "HOLD",
+    "symbol": "NFLX",
+    "side": "hold",
+    "signal_reason": "Down -3.39% but within tolerance; momentum zeroed; market closed; re-evaluate open",
+    "entry_price": 95.068,
+    "current_price": 91.85,
+    "unrealized_pnl_pct": -3.39,
+    "unrealized_pnl": -0.201589,
+    "take_profit": null,
+    "stop_loss": 90.31,
+    "momentum_15m": 0.0,
+    "momentum_1h": 0.0,
+    "confidence": 80,
+    "risk_score": 4,
+    "note": "Stop loss at -5% ($90.31) not triggered; near -3% warning threshold",
+    "timestamp": "2026-03-20T07:21:00Z"
+  },
+  {
+    "action": "WATCH",
+    "symbol": "NVDA",
+    "side": "watch",
+    "signal_reason": "AI/tech bellwether; market in Extreme Fear; BTC struggling at $70K; NVDA likely correlated to crypto risk-off",
+    "current_price": null,
+    "take_profit": null,
+    "stop_loss": null,
+    "momentum_15m": null,
+    "momentum_1h": null,
+    "confidence": 65,
+    "risk_score": 3,
+    "note": "Add on dip below key support; watch pre-market on Iran de-escalation news",
+    "timestamp": "2026-03-20T07:21:00Z"
+  }
+]

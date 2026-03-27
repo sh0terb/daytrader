@@ -1,0 +1,11 @@
+=== GAME PHASE SUMMARY ===
+
+Turn: unknown
+Phase: unknown
+Season: unknown
+Year: unknown
+Active Player: unknown
+Is Complete: False
+
+=== CURRENT STATE DETAILS ===
+

@@ -1,0 +1,133 @@
+{
+  "reportGenerated": "2025-01-10T00:10:00Z",
+  "reportType": "BROKEN_ORDERS_ANALYSIS",
+  "summary": {
+    "totalIssues": 5,
+    "criticalIssues": 2,
+    "warnings": 3,
+    "estimatedImpact": "Medium - Multiple unfilled signals and potential capital overdeployment"
+  },
+  "issues": [
+    {
+      "issueId": "ISSUE-001",
+      "severity": "CRITICAL",
+      "type": "MISSING_ORDER",
+      "description": "Entry signal exists but no corresponding order created",
+      "details": {
+        "symbol": "AVAX",
+        "signalConfidence": 0.72,
+        "positionSize": "15% of portfolio",
+        "estimatedValue": 14.93,
+        "signalTimestamp": "2026-03-23T14:15:00Z",
+        "reasoning": "Reclaiming key support at $31.50. RSI bullish divergence and increasing volume."
+      },
+      "impact": "Missing potential profitable trade, signal may become stale",
+      "recommendedAction": "Create BUY order for AVAX immediately if signal still valid"
+    },
+    {
+      "issueId": "ISSUE-002",
+      "severity": "CRITICAL",
+      "type": "MISSING_ORDER",
+      "description": "Entry signal exists but no corresponding order created",
+      "details": {
+        "symbol": "FIL",
+        "signalConfidence": 0.70,
+        "positionSize": "12% of portfolio",
+        "estimatedValue": 11.94,
+        "signalTimestamp": "2026-03-23T14:15:00Z",
+        "reasoning": "Double bottom formation at $3.60 support. Breaking resistance at $3.85 with confirmation."
+      },
+      "impact": "Missing potential profitable trade, signal may become stale",
+      "recommendedAction": "Create BUY order for FIL immediately if signal still valid"
+    },
+    {
+      "issueId": "ISSUE-003",
+      "severity": "WARNING",
+      "type": "MISSING_ORDER",
+      "description": "Entry signal exists but no corresponding order created",
+      "details": {
+        "symbol": "SUSHI",
+        "signalConfidence": 0.71,
+        "positionSize": "10% of portfolio",
+        "estimatedValue": 9.95,
+        "signalTimestamp": "2026-03-23T14:15:00Z",
+        "reasoning": "Trendline breakout from descending wedge. Volume spike on recent candles."
+      },
+      "impact": "Missing potential trade opportunity",
+      "recommendedAction": "Create BUY order for SUSHI if signal still valid"
+    },
+    {
+      "issueId": "ISSUE-004",
+      "severity": "WARNING",
+      "type": "ORPHAN_ORDER",
+      "description": "Order exists without corresponding entry signal",
+      "details": {
+        "orderId": "ORD-DOGE-001",
+        "symbol": "DOGE",
+        "orderSize": 9.95,
+        "orderStatus": "PENDING",
+        "createdAt": "2025-01-10T00:05:01Z"
+      },
+      "impact": "Order may be based on outdated or invalid signal",
+      "recommendedAction": "Verify DOGE signal validity or cancel order"
+    },
+    {
+      "issueId": "ISSUE-005",
+      "severity": "WARNING",
+      "type": "POTENTIAL_CAPITAL_OVERDEPLOYMENT",
+      "description": "If all pending and missing orders execute, capital deployment may exceed limits",
+      "details": {
+        "currentDeployed": 19.10,
+        "currentDeployedPercent": 19.2,
+        "pendingOrdersValue": 19.90,
+        "missingOrdersValue": 36.82,
+        "totalPotentialDeployed": 75.82,
+        "totalPotentialPercent": 76.2,
+        "portfolioLimit": 50.0,
+        "excessOverLimit": 26.2
+      },
+      "impact": "Risk of exceeding capital deployment limits and reduced liquidity",
+      "recommendedAction": "Prioritize orders by confidence score and market conditions. Execute only highest priority orders within 50% limit."
+    }
+  ],
+  "currentState": {
+    "activePositions": 4,
+    "pendingOrders": 2,
+    "unfilledSignals": 3,
+    "orphanOrders": 1,
+    "totalPortfolioValue": 99.52,
+    "availableCash": 80.42
+  },
+  "recommendedPriorityOrder": [
+    {
+      "priority": 1,
+      "action": "CREATE_ORDER",
+      "symbol": "AVAX",
+      "reason": "Highest confidence (0.72) among missing signals, 15% position size"
+    },
+    {
+      "priority": 2,
+      "action": "CREATE_ORDER",
+      "symbol": "FIL",
+      "reason": "Second highest confidence (0.70), clear technical setup"
+    },
+    {
+      "priority": 3,
+      "action": "VERIFY_OR_CANCEL",
+      "symbol": "DOGE",
+      "reason": "Orphan order - verify signal validity before execution"
+    },
+    {
+      "priority": 4,
+      "action": "CREATE_ORDER",
+      "symbol": "SUSHI",
+      "reason": "Good confidence (0.71) but lower priority due to capital constraints"
+    },
+    {
+      "priority": 5,
+      "action": "REVIEW_SIGNAL",
+      "symbol": "PAXG",
+      "reason": "SHORT signal present but no order - review risk profile for short positions"
+    }
+  ]
+}

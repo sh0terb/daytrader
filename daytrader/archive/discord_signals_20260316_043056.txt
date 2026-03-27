@@ -1,0 +1,67 @@
+**🎯 TRADING SIGNALS - OVERNIGHT SESSION**
+**Generated:** 2026-03-16 04:30:56 UTC
+**Market Status:** OVERNIGHT (Crypto Only)
+**Circuit Breaker:** 🟢 GREEN
+**Account Equity:** $101.36 | Cash: $57.21
+
+---
+
+**📤 EXIT SIGNALS**
+
+**CVX** - PARTIAL EXIT ⬆️
+- **Confidence:** 70%
+- **Rationale:** Profit taking at +4.21%
+- **Action:** Sell 50% of position to lock in gains
+
+---
+
+**📥 CRYPTO BUY SIGNALS (OVERNIGHT SCALPING)**
+
+**1. BONKUSD** 🚀 **HIGHEST CONFIDENCE**
+- **Direction:** LONG
+- **Confidence:** 83%
+- **Momentum:** 15m: +0.57% | 1h: +0.82%
+- **Rationale:** Strong memecoin momentum - SCALP setup
+- **Position Size:** 10% equity ($10.14)
+
+**2. PEPEUSD** 🚀
+- **Direction:** LONG
+- **Confidence:** 77%
+- **Momentum:** 15m: +0.29% | 1h: +0.58%
+- **Rationale:** Strong momentum - SCALP setup
+- **Position Size:** 10% equity ($10.14)
+
+**3. HYPEUSD** 📈
+- **Direction:** LONG
+- **Confidence:** 67%
+- **Momentum:** 15m: +0.24% | 1h: +0.51%
+- **Rationale:** Trending crypto with solid momentum
+- **Position Size:** 10% equity ($10.14)
+
+**4. SHIBUSD** 🐕
+- **Direction:** LONG
+- **Confidence:** 59%
+- **Momentum:** 15m: +0.17% | 1h: +0.92%
+- **Rationale:** Memecoin momentum play
+- **Position Size:** 10% equity ($10.14)
+
+**5. DOGEUSD** 🐕
+- **Direction:** LONG
+- **Confidence:** 56%
+- **Momentum:** 15m: +0.21% | 1h: +0.05%
+- **Rationale:** Memecoin momentum play
+- **Position Size:** 10% equity ($10.14)
+
+---
+
+**⚠️ RISK MANAGEMENT**
+- **Max Position Size:** 10% equity per trade ($10.14)
+- **Total Deployed:** Will be ~93% if all positions taken
+- **No Stock/Options Signals:** Market is in overnight session
+- **Current Positions:** CVX (+4.21%), ETHUSD (+2.75%), TSLA (-0.82%)
+
+**🎯 STRATEGY NOTES**
+- Overnight focus on high-momentum memecoins and trending cryptos
+- BONK and PEPE showing strongest momentum signals
+- Take partial profits on CVX to free up capital
+- Monitor ETHUSD - momentum weakening (15m: -0.1%, 1h: -0.53%)

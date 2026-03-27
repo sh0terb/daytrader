@@ -1,0 +1,89 @@
+{
+  "timestamp": "2025-07-04T00:25:00Z",
+  "circuit_breaker": "YELLOW",
+  "sizing_multiplier": 0.50,
+  "portfolio_value": 99.51,
+  "buy_signals": [
+    {
+      "symbol": "BTC",
+      "action": "BUY",
+      "momentum": 0.67,
+      "pnl_percent": 0.52,
+      "catalyst": "Strong momentum above 0.50 threshold with positive PnL",
+      "position_size_recommendation": "HOLD existing - already in position",
+      "urgency": "MEDIUM"
+    },
+    {
+      "symbol": "ETH",
+      "action": "BUY",
+      "momentum": 0.62,
+      "pnl_percent": -0.01,
+      "catalyst": "Momentum above 0.50 threshold, holding well despite flat PnL",
+      "position_size_recommendation": "HOLD existing - already in position",
+      "urgency": "MEDIUM"
+    },
+    {
+      "symbol": "SOL",
+      "action": "BUY",
+      "momentum": 0.55,
+      "pnl_percent": -0.24,
+      "catalyst": "Momentum above 0.50 threshold",
+      "position_size_recommendation": "HOLD existing - already in position",
+      "urgency": "LOW"
+    },
+    {
+      "symbol": "SUI",
+      "action": "BUY",
+      "momentum": 0.51,
+      "pnl_percent": -0.10,
+      "catalyst": "Momentum just above 0.50 threshold",
+      "position_size_recommendation": "HOLD existing - already in position",
+      "urgency": "LOW"
+    }
+  ],
+  "sell_signals": [],
+  "hold_signals": [
+    {
+      "symbol": "ENA",
+      "momentum": 0.43,
+      "pnl_percent": -0.11,
+      "reason": "Momentum below 0.50 but above 0.35 sell threshold - hold"
+    },
+    {
+      "symbol": "AAVE",
+      "momentum": 0.46,
+      "pnl_percent": -0.02,
+      "reason": "Momentum below 0.50 but above 0.35 sell threshold - hold"
+    },
+    {
+      "symbol": "LINK",
+      "momentum": 0.45,
+      "pnl_percent": -0.02,
+      "reason": "Momentum below 0.50 but above 0.35 sell threshold - hold"
+    },
+    {
+      "symbol": "PENDLE",
+      "momentum": 0.44,
+      "pnl_percent": -0.03,
+      "reason": "Momentum below 0.50 but above 0.35 sell threshold - hold"
+    },
+    {
+      "symbol": "enausd",
+      "momentum": 0.43,
+      "pnl_percent": -0.01,
+      "reason": "Momentum below 0.50 but above 0.35 sell threshold - hold"
+    }
+  ],
+  "momentum_analysis": {
+    "strong_momentum_above_0.60": ["BTC (0.67)", "ETH (0.62)"],
+    "moderate_momentum_0.50_0.60": ["SOL (0.55)", "SUI (0.51)"],
+    "weak_momentum_0.35_0.50": ["ENA (0.43)", "AAVE (0.46)", "LINK (0.45)", "PENDLE (0.44)", "enausd (0.43)"],
+    "below_sell_threshold": []
+  },
+  "recommendations": [
+    "All crypto positions are above the 0.35 sell threshold - no sells triggered",
+    "4 positions (BTC, ETH, SOL, SUI) have momentum > 0.50 showing strength",
+    "5 positions are in the weak zone (0.35-0.50) but still above sell threshold",
+    "Consider adding to BTC and ETH given strongest momentum scores"
+  ]
+}

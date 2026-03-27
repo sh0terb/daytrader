@@ -1,0 +1,49 @@
+{
+  "by_sector": {
+    "technology": {
+      "value": 98540.85,
+      "percentage": 78.31
+    },
+    "consumer_discretionary": {
+      "value": 5961.25,
+      "percentage": 4.74
+    },
+    "communication_services": {
+      "value": 58510.00,
+      "percentage": 46.49
+    },
+    "cash": {
+      "value": 12473.21,
+      "percentage": 9.91
+    }
+  },
+  "by_market_cap": {
+    "large_cap": {
+      "value": 113374.11,
+      "percentage": 90.09
+    },
+    "cash": {
+      "value": 12473.21,
+      "percentage": 9.91
+    }
+  },
+  "by_type": {
+    "stocks": {
+      "value": 113374.11,
+      "percentage": 90.09
+    },
+    "cash": {
+      "value": 12473.21,
+      "percentage": 9.91
+    }
+  },
+  "concentration": {
+    "largest_position": {
+      "symbol": "GOOGL",
+      "value": 58510.00,
+      "percentage": 46.49
+    },
+    "top_5_concentration": 87.19,
+    "herfindahl_index": 0.2847
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "timestamp": "2025-01-12T00:00:00Z",
+  "signals": [
+    {
+      "asset": "NVDA",
+      "direction": "LONG",
+      "entry_price": 875,
+      "target_price": 1000,
+      "stop_loss": 830,
+      "confidence": 0.78,
+      "rationale": "AI infrastructure demand remains strong, Blackwell chip ramp, data center revenue growth. Strong earnings momentum.",
+      "timeframe": "2-4 weeks",
+      "risk_reward": "2.8:1"
+    },
+    {
+      "asset": "AAPL",
+      "direction": "LONG",
+      "entry_price": 185,
+      "target_price": 210,
+      "stop_loss": 175,
+      "confidence": 0.68,
+      "rationale": "iPhone 16 cycle potential, services revenue growth, AI features rollout. Valuation reasonable at current levels.",
+      "timeframe": "1-3 months",
+      "risk_reward": "2.5:1"
+    },
+    {
+      "asset": "TSLA",
+      "direction": "LONG",
+      "entry_price": 405,
+      "target_price": 480,
+      "stop_loss": 375,
+      "confidence": 0.65,
+      "rationale": "FSD progress, energy storage growth, potential robotaxi catalyst. Risk: EV demand slowdown in China.",
+      "timeframe": "1-2 months",
+      "risk_reward": "2.5:1"
+    }
+  ],
+  "market_bias": "BULLISH",
+  "key_levels": {
+    "SPY": {"support": [580, 565], "resistance": [605, 620]},
+    "QQQ": {"support": [500, 485], "resistance": [530, 550]}
+  }
+}

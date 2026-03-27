@@ -1,0 +1,147 @@
+{
+  "timestamp": "2026-03-24T18:45:00Z",
+  "account_value": 858.39,
+  "cash": 135.84,
+  "positions_value": 722.55,
+  "daily_pnl": -10.81,
+  "daily_pnl_percent": -1.26,
+  "total_positions": 8,
+  "max_positions": 10,
+  "open_positions": [
+    {
+      "symbol": "BTC",
+      "type": "crypto",
+      "side": "long",
+      "entry_price": 85491.23,
+      "current_price": 85491.23,
+      "quantity": 0.00234,
+      "position_value": 200.05,
+      "unrealized_pnl": 0.0,
+      "allocated_capital": 200.05,
+      "signal_id": "crypto_BTC_20260324_184500",
+      "entry_time": "2026-03-24T18:45:00Z"
+    },
+    {
+      "symbol": "ETH",
+      "type": "crypto",
+      "side": "long",
+      "entry_price": 2106.85,
+      "current_price": 2106.85,
+      "quantity": 0.0475,
+      "position_value": 100.08,
+      "unrealized_pnl": 0.0,
+      "allocated_capital": 100.08,
+      "signal_id": "crypto_ETH_20260324_184500",
+      "entry_time": "2026-03-24T18:45:00Z"
+    },
+    {
+      "symbol": "NVDA",
+      "type": "stock",
+      "side": "short",
+      "entry_price": 118.25,
+      "current_price": 118.25,
+      "quantity": -1.0,
+      "position_value": 118.25,
+      "unrealized_pnl": 0.0,
+      "allocated_capital": 118.25,
+      "signal_id": "stock_NVDA_20260324_184500",
+      "entry_time": "2026-03-24T18:45:00Z"
+    },
+    {
+      "symbol": "IWM",
+      "type": "stock",
+      "side": "long",
+      "entry_price": 232.15,
+      "current_price": 232.15,
+      "quantity": 0.86,
+      "position_value": 199.65,
+      "unrealized_pnl": 0.0,
+      "allocated_capital": 199.65,
+      "signal_id": "stock_IWM_20260324_184500",
+      "entry_time": "2026-03-24T18:45:00Z"
+    }
+  ],
+  "pending_signals": [
+    {
+      "symbol": "LINK",
+      "type": "crypto",
+      "side": "long",
+      "signal_id": "crypto_LINK_20260324_184500",
+      "signal_strength": 0.87,
+      "allocated_capital": 100.0,
+      "status": "awaiting_slot"
+    },
+    {
+      "symbol": "SOL",
+      "type": "crypto",
+      "side": "long",
+      "signal_id": "crypto_SOL_20260324_184500",
+      "signal_strength": 0.82,
+      "allocated_capital": 100.0,
+      "status": "awaiting_slot"
+    },
+    {
+      "symbol": "ADA",
+      "type": "crypto",
+      "side": "long",
+      "signal_id": "crypto_ADA_20260324_184500",
+      "signal_strength": 0.79,
+      "allocated_capital": 100.0,
+      "status": "awaiting_slot"
+    },
+    {
+      "symbol": "UNI",
+      "type": "crypto",
+      "side": "long",
+      "signal_id": "crypto_UNI_20260324_184500",
+      "signal_strength": 0.76,
+      "allocated_capital": 100.0,
+      "status": "awaiting_slot"
+    },
+    {
+      "symbol": "AVAX",
+      "type": "crypto",
+      "side": "long",
+      "signal_id": "crypto_AVAX_20260324_184500",
+      "signal_strength": 0.71,
+      "allocated_capital": 100.0,
+      "status": "awaiting_slot"
+    },
+    {
+      "symbol": "AAPL",
+      "type": "stock",
+      "side": "long",
+      "signal_id": "stock_AAPL_20260324_184500",
+      "signal_strength": 0.91,
+      "allocated_capital": 200.0,
+      "status": "awaiting_slot"
+    },
+    {
+      "symbol": "TSLA",
+      "type": "stock",
+      "side": "long",
+      "signal_id": "stock_TSLA_20260324_184500",
+      "signal_strength": 0.88,
+      "allocated_capital": 200.0,
+      "status": "awaiting_slot"
+    },
+    {
+      "symbol": "AMZN",
+      "type": "stock",
+      "side": "long",
+      "signal_id": "stock_AMZN_20260324_184500",
+      "signal_strength": 0.85,
+      "allocated_capital": 200.0,
+      "status": "awaiting_slot"
+    },
+    {
+      "symbol": "NFLX",
+      "type": "stock",
+      "side": "long",
+      "signal_id": "stock_NFLX_20260324_184500",
+      "signal_strength": 0.83,
+      "allocated_capital": 200.0,
+      "status": "awaiting_slot"
+    }
+  ]
+}

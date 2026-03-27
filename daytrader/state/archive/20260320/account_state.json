@@ -1,0 +1,43 @@
+{
+  "equity": 101.25,
+  "cash": 0.00,
+  "buying_power": 0.00,
+  "positions": [
+    {
+      "symbol": "CVX",
+      "type": "STOCK",
+      "value": 10.45,
+      "pnl_percent": 4.48,
+      "status": "market_closed"
+    },
+    {
+      "symbol": "ETHUSD",
+      "type": "CRYPTO",
+      "value": 23.69,
+      "pnl_percent": 2.75,
+      "status": "active"
+    },
+    {
+      "symbol": "TSLA",
+      "type": "STOCK",
+      "value": 9.90,
+      "pnl_percent": -0.98,
+      "status": "market_closed"
+    },
+    {
+      "symbol": "BONKUSD",
+      "type": "CRYPTO",
+      "value": 28.60,
+      "pnl_percent": 0.0,
+      "status": "active"
+    },
+    {
+      "symbol": "SHIBUSD",
+      "type": "CRYPTO",
+      "value": 28.61,
+      "pnl_percent": 0.0,
+      "status": "active"
+    }
+  ],
+  "last_updated": "2026-03-16T08:51:15.234567+00:00"
+}

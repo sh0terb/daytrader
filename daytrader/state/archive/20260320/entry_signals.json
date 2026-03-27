@@ -1,0 +1,134 @@
+{
+  "timestamp": "2026-03-19T18:50:30.000000",
+  "market_status": "OPEN",
+  "new_entry_signals": [
+    {
+      "symbol": "SOLUSD",
+      "type": "NEW_ENTRY",
+      "direction": "LONG",
+      "price": 90.35,
+      "confidence": 75,
+      "position_size_usd": 50.0,
+      "reason": "Relative strength leader - only major crypto with positive momentum (15m: +0.26%, 1h: +0.34%) during broad crypto selloff. Showing resilience with +3% P&L in existing position.",
+      "thesis": "SOL acting as safe haven within crypto ecosystem. Momentum divergence from BTC/ETH suggests institutional accumulation. Geopolitical risk-off flows seeking quality crypto assets.",
+      "technical_levels": {
+        "entry": 90.35,
+        "stop_loss": 85.50,
+        "target_1": 95.00,
+        "target_2": 98.50
+      },
+      "risk_metrics": {
+        "max_position_size": 50.0,
+        "risk_per_share": 4.85,
+        "risk_percentage": 5.4
+      },
+      "signal_id": "SIG-SOLUSD-ENTRY-20260319185030",
+      "status": "PENDING"
+    },
+    {
+      "symbol": "TRUMPUSD",
+      "type": "NEW_ENTRY",
+      "direction": "LONG",
+      "price": 3.52,
+      "confidence": 70,
+      "position_size_usd": 30.0,
+      "reason": "Exceptional momentum (15m: +0.63%, 1h: +1.21%) - strongest in watchlist. Political meme coin benefiting from war sentiment and media attention.",
+      "thesis": "War-time political token showing inverse correlation to traditional crypto. Momentum driven by social media sentiment and political news cycle. High risk/high reward setup.",
+      "technical_levels": {
+        "entry": 3.52,
+        "stop_loss": 3.20,
+        "target_1": 3.80,
+        "target_2": 4.20
+      },
+      "risk_metrics": {
+        "max_position_size": 30.0,
+        "risk_per_share": 0.32,
+        "risk_percentage": 9.1
+      },
+      "signal_id": "SIG-TRUMPUSD-ENTRY-20260319185030",
+      "status": "PENDING"
+    },
+    {
+      "symbol": "PAXGUSD",
+      "type": "NEW_ENTRY",
+      "direction": "LONG",
+      "price": 4849.56,
+      "confidence": 72,
+      "position_size_usd": 40.0,
+      "reason": "Gold-backed crypto showing safe-haven bid. Momentum turning positive (1h: +0.46%) while traditional crypto sells off. Geopolitical escalation catalyst.",
+      "thesis": "Iran conflict and LNG crisis driving flight to safety. PAXG offers crypto-native gold exposure without stock market correlation. Inflation hedge as Fed warns on geopolitical inflation.",
+      "technical_levels": {
+        "entry": 4849.56,
+        "stop_loss": 4700.00,
+        "target_1": 5000.00,
+        "target_2": 5150.00
+      },
+      "risk_metrics": {
+        "max_position_size": 40.0,
+        "risk_per_share": 149.56,
+        "risk_percentage": 3.1
+      },
+      "signal_id": "SIG-PAXGUSD-ENTRY-20260319185030",
+      "status": "PENDING"
+    },
+    {
+      "symbol": "XLE",
+      "type": "NEW_ENTRY",
+      "direction": "LONG",
+      "price": null,
+      "confidence": 68,
+      "position_size_usd": 35.0,
+      "reason": "Qatar LNG facility attack creates supply shock. Energy sector fundamental catalyst with Shell confirming production shutdown at Ras Laffan.",
+      "thesis": "LNG crisis + Iran conflict = energy supply constraints. XLE provides broad energy exposure. Oil volatility increasing, sector rotation likely into energy.",
+      "technical_levels": {
+        "entry": "MARKET",
+        "stop_loss": "-3%",
+        "target_1": "+5%",
+        "target_2": "+8%"
+      },
+      "risk_metrics": {
+        "max_position_size": 35.0,
+        "risk_per_share": null,
+        "risk_percentage": 3.0
+      },
+      "signal_id": "SIG-XLE-ENTRY-20260319185030",
+      "status": "PENDING"
+    }
+  ],
+  "market_context": {
+    "mood": "BEARISH",
+    "vix_level": "ELEVATED",
+    "key_catalysts": [
+      "US/Israel military operation against Iran - geopolitical escalation",
+      "Shell confirms attack on Qatar Ras Laffan LNG facility - production shutdown",
+      "Fed Powell warns Middle East conflict could push inflation higher",
+      "Bitcoin crashes below $71k, crypto broad selloff (-5% across majors)"
+    ],
+    "risk_factors": [
+      "Iran conflict escalation risk",
+      "Supply chain disruptions (LNG)",
+      "Fed hawkish stance on inflation",
+      "Crypto ETF outflows ($129.6M Wednesday)"
+    ],
+    "opportunities": [
+      "SOL showing relative strength - only positive momentum crypto",
+      "Political tokens (TRUMP) diverging from traditional crypto",
+      "Safe haven assets (PAXG/gold) attracting bids",
+      "Energy sector supply shock catalyst"
+    ]
+  },
+  "portfolio_allocation": {
+    "cash_available": 213.08,
+    "cash_percentage": 83.0,
+    "total_signals_value": 155.0,
+    "remaining_cash_after_signals": 58.08
+  },
+  "metadata": {
+    "generated_by": "stocks_agent",
+    "data_source": "current_state + morning_briefing",
+    "signals_count": 4,
+    "avg_confidence": 71.25,
+    "highest_confidence": "SOLUSD (75)",
+    "notes": "Signals generated during geopolitical crisis. Focus on relative strength (SOL), thematic plays (TRUMP), safe havens (PAXG), and fundamental catalysts (XLE). All signals require immediate execution due to rapidly evolving market conditions."
+  }
+}

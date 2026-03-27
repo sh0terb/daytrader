@@ -1,0 +1,27 @@
+{
+  "timestamp": "2025-01-15T05:19:00Z",
+  "market_status": "closed",
+  "market_session": "overnight",
+  "next_market_open": "2025-01-15T09:30:00Z",
+  "buy_signals": [],
+  "hold_signals": [
+    {
+      "symbol": "CVX",
+      "current_pnl": 4.53,
+      "action": "hold",
+      "rationale": "Market closed, position in profit"
+    },
+    {
+      "symbol": "TSLA",
+      "current_pnl": -1.0,
+      "action": "hold",
+      "rationale": "Market closed, no immediate action needed"
+    }
+  ],
+  "watchlist": [
+    "NVDA",
+    "AAPL",
+    "MSFT",
+    "META"
+  ]
+}

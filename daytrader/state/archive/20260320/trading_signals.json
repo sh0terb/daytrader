@@ -1,0 +1,261 @@
+{
+  "generated_at": "2025-05-28T14:30:00Z",
+  "market_context": {
+    "sp500": "Slightly bullish - rate pause supportive, tech strength",
+    "bitcoin": "Strong momentum",
+    "fed_stance": "Pause mode",
+    "breadth": "Tech-focused rally"
+  },
+  "signals": [
+    {
+      "ticker": "NVDA",
+      "action": "BUY",
+      "signal_type": "NEW_POSITION",
+      "entry_price": 137.12,
+      "target_price": 150.00,
+      "stop_loss": 128.00,
+      "confidence": "HIGH",
+      "risk_level": "MODERATE",
+      "max_allocation_pct": 15,
+      "technical_indicators": {
+        "price_vs_sma20": "Above (+5.2%)",
+        "price_vs_sma50": "Above (+10.6%)",
+        "volume": "Significantly above average",
+        "trend": "Strong uptrend"
+      },
+      "news_sentiment": "VERY_BULLISH",
+      "key_reasons": [
+        "Q1 FY26 earnings crushed estimates with $6.12B revenue (+73% YoY)",
+        "Data center revenue exploded 427% to $22.6B on Blackwell demand",
+        "Gross margins expanded to 73.8% - pricing power intact",
+        "CSP customers increasing capex with no slowdown in sight"
+      ],
+      "risk_factors": [
+        "Valuation stretched at 35x forward earnings",
+        "Antitrust concerns with DOJ scrutiny",
+        "Geopolitical tensions around Taiwan"
+      ],
+      "reasoning": "Blackwell architecture demand is exceeding already elevated expectations. The hyperscaler capex cycle has years to run as AI infrastructure buildout accelerates. Institutional accumulation on volume confirms conviction. Enter on pullbacks preferred."
+    },
+    {
+      "ticker": "AMD",
+      "action": "BUY",
+      "signal_type": "NEW_POSITION",
+      "entry_price": 163.50,
+      "target_price": 180.00,
+      "stop_loss": 152.00,
+      "confidence": "MEDIUM-HIGH",
+      "risk_level": "MODERATE",
+      "max_allocation_pct": 10,
+      "technical_indicators": {
+        "price_vs_sma20": "Above (+2.9%)",
+        "price_vs_sma50": "Above (+7.4%)",
+        "volume": "Above average",
+        "trend": "Uptrend"
+      },
+      "news_sentiment": "BULLISH",
+      "key_reasons": [
+        "MI300X gaining traction vs NVIDIA H100/H200 in enterprise AI",
+        "Zen 5 cores showing significant IPC gains over Intel",
+        "Data center GPU TAM expanding rapidly",
+        "Valuation discount to NVDA (~50%) makes it attractive"
+      ],
+      "risk_factors": [
+        "Still catching up to NVIDIA's ecosystem",
+        "NDA restrictions limit some customer announcements",
+        "Intel IFN gaining in data center"
+      ],
+      "reasoning": "AMD's MI300X momentum is real and gaining market share in enterprise AI deals. The Zen 5 launch strengthens their data center CPU position. While not the AI leader, AMD offers better risk/reward at current valuation. Watch for MI350 announcements."
+    },
+    {
+      "ticker": "AAPL",
+      "action": "BUY",
+      "signal_type": "NEW_POSITION",
+      "entry_price": 213.50,
+      "target_price": 235.00,
+      "stop_loss": 200.00,
+      "confidence": "MEDIUM-HIGH",
+      "risk_level": "LOW-MODERATE",
+      "max_allocation_pct": 12,
+      "technical_indicators": {
+        "price_vs_sma20": "Above (+1.5%)",
+        "price_vs_sma50": "Above (+4.1%)",
+        "volume": "Average",
+        "trend": "Gradual uptrend"
+      },
+      "news_sentiment": "BULLISH",
+      "key_reasons": [
+        "Apple Intelligence features impressed at WWDC",
+        "China iPhone sales recovering with gov't subsidy tailwinds",
+        "Strong services revenue growth continues",
+        "Warren Buffett endorsement (holding ~$135B)",
+        "History of patient capital deployment"
+      ],
+      "risk_factors": [
+        "AI features trailing competitors (Google, Samsung)",
+        "China geopolitical risks",
+        "Slower upgrade cycle"
+      ],
+      "reasoning": "Apple Intelligence differentiates the ecosystem. China recovery is tangible with subsidies. Warren Buffett's continued holding signals confidence. The stock trades at reasonable forward PE (~28x). Strong entry for long-term investors."
+    },
+    {
+      "ticker": "SOFI",
+      "action": "HOLD",
+      "signal_type": "NO_NEW_POSITION",
+      "entry_price": null,
+      "target_price": null,
+      "stop_loss": null,
+      "confidence": "LOW",
+      "risk_level": "HIGH",
+      "max_allocation_pct": 0,
+      "technical_indicators": {
+        "price_vs_sma20": "Above (+1.1%)",
+        "price_vs_sma50": "Above (+3.4%)",
+        "volume": "Below average",
+        "trend": "Neutral"
+      },
+      "news_sentiment": "MIXED",
+      "key_reasons": [
+        "Fed pause extends benefit to NII",
+        "Bank charter should drive growth",
+        "Recent student loan charge-offs concerning"
+      ],
+      "risk_factors": [
+        "Student loan charge-offs accelerating",
+        "Credit quality deteriorating",
+        "Highly competitive fintech space",
+        "Profitability path unclear"
+      ],
+      "reasoning": "Wait-and-see approach. The Fed pause helps net interest income, but rising charge-offs in student loans are a red flag. Credit quality metrics need to stabilize before initiating. Monitor next earnings for improvement."
+    },
+    {
+      "ticker": "TSLA",
+      "action": "HOLD",
+      "signal_type": "NO_NEW_POSITION",
+      "entry_price": null,
+      "target_price": null,
+      "stop_loss": null,
+      "confidence": "MEDIUM",
+      "risk_level": "HIGH",
+      "max_allocation_pct": 5,
+      "technical_indicators": {
+        "price_vs_sma20": "Above (+1.4%)",
+        "price_vs_sma50": "Above (+3.9%)",
+        "volume": "Above average",
+        "trend": "Neutral - volatile"
+      },
+      "news_sentiment": "MIXED",
+      "key_reasons": [
+        "Robotaxi unveiled at We, Robot event",
+        "Cybercab promises autonomous ride-hailing",
+        "Tesla's FSD/AI technology advancing",
+        "Existing long-term bull case intact"
+      ],
+      "risk_factors": [
+        "FTC + NHTSA regulatory scrutiny increasing",
+        "Fatal crashes under investigation",
+        "Autonomous timeline highly uncertain",
+        "Multiple law enforcement probes ongoing",
+        "Traditional auto sales under pressure"
+      ],
+      "reasoning": "The robotaxi unveil was positive but regulatory headwinds are intensifying. Multiple federal investigations create timing uncertainty for commercial launch. Hold existing positions but avoid new entries until regulatory clarity emerges. The risk/reward doesn't justify new capital at current valuation."
+    },
+    {
+      "ticker": "MSTR",
+      "action": "HOLD",
+      "signal_type": "HOLD_EXISTING",
+      "entry_price": null,
+      "target_price": null,
+      "stop_loss": null,
+      "confidence": "MEDIUM",
+      "risk_level": "HIGH",
+      "max_allocation_pct": 5,
+      "technical_indicators": {
+        "price_vs_sma20": "Above (+5.4%)",
+        "price_vs_sma50": "Above (+10.6%)",
+        "volume": "Average",
+        "trend": "Strong uptrend - Bitcoin correlated"
+      },
+      "news_sentiment": "NEUTRAL-BULLISH",
+      "key_reasons": [
+        "Bitcoin at $110K supports NAV premium",
+        "Strategy continues BTC accumulation",
+        "DeFi narrative supportive"
+      ],
+      "risk_factors": [
+        "Extreme premium to NAV (~2.5x)",
+        "Bitcoin volatility impacts directly",
+        "Not a pure Bitcoin play (overhead costs)",
+        "Dilution risk from equity raises"
+      ],
+      "reasoning": "Bitcoin strength is a tailwind, but MSTR trades at massive premium to underlying BTC. Existing holders maintain positions but avoid adding. The premium could compress if Bitcoin momentum fades or if equity raises dilute shares further."
+    },
+    {
+      "ticker": "ARKK",
+      "action": "SELL",
+      "signal_type": "EXIT_POSITION",
+      "entry_price": 46.50,
+      "target_price": 42.00,
+      "stop_loss": 49.50,
+      "confidence": "MEDIUM-HIGH",
+      "risk_level": "MODERATE",
+      "max_allocation_pct": 0,
+      "technical_indicators": {
+        "price_vs_sma20": "Below (-1.6%)",
+        "price_vs_sma50": "Below (-4.1%)",
+        "volume": "Below average",
+        "trend": "Downtrend"
+      },
+      "news_sentiment": "BEARISH",
+      "key_reasons": [
+        "No positive catalysts",
+        "Underperformance vs growth indices",
+        "Holding quality deteriorating"
+      ],
+      "risk_factors": [
+        "Rising rate environment hurts growth stocks",
+        "Innovation theme out of favor",
+        "Top holdings (Coinbase, CRISPR, etc.) under pressure",
+        "ETF experiencing redemptions"
+      ],
+      "reasoning": "ARKK has failed to participate in the recent tech rally. The fund trades below both key moving averages with declining volume - a sign of institutional disinterest. Innovation/growth themes are out of favor with the current Fed stance. Exit positions and redeploy capital into higher-conviction opportunities like NVDA or AAPL."
+    }
+  ],
+  "portfolio_adjustments": {
+    "new_buys": ["NVDA", "AMD", "AAPL"],
+    "hold_with_caution": ["SOFI", "TSLA", "MSTR"],
+    "reduce_or_eliminate": ["ARKK"],
+    "total_buy_signals": 3,
+    "total_sell_signals": 1,
+    "total_hold_signals": 3
+  },
+  "risk_management": {
+    "key_levels_to_watch": {
+      "NVDA": {
+        "support": 130.00,
+        "resistance": 145.00
+      },
+      "AMD": {
+        "support": 155.00,
+        "resistance": 170.00
+      },
+      "AAPL": {
+        "support": 205.00,
+        "resistance": 220.00
+      }
+    },
+    "portfolio_actions": [
+      "Take profits in ARKK if held",
+      "Trim TSLA if exceeding 5% portfolio weight",
+      "Add to NVDA on pullbacks to $130-132",
+      "Averaging AMD on dips to $155-158 attractive"
+    ]
+  },
+  "earnings_calendar_notes": {
+    "watch_for": [
+      "NVDA: Watch for Blackwell demand commentary in next earnings",
+      "AMD: MI300X customer announcements key catalyst",
+      "AAPL: Services growth deceleration a risk to monitor"
+    ]
+  }
+}

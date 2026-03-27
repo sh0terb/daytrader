@@ -1,0 +1,23 @@
+{
+  "errors": [
+    {
+      "timestamp": "2026-03-14T03:15:03Z",
+      "type": "api_quota_exhausted",
+      "source": "gemini_price_verification",
+      "error": "429 RESOURCE_EXHAUSTED",
+      "message": "Gemini API quota exhausted during price verification",
+      "impact": "Using unverified exchange prices",
+      "resolution": "Hold positions, wait for quota reset"
+    },
+    {
+      "timestamp": "2026-03-14T03:15:04Z",
+      "type": "discord_channel_unknown",
+      "source": "discord_notification",
+      "error": "Unknown Channel",
+      "message": "Discord channels (analysis and notifications) reporting as unknown",
+      "impact": "Cannot post analysis updates to Discord",
+      "resolution": "Document in state files instead"
+    }
+  ],
+  "last_updated": "2026-03-14T03:15:04Z"
+}

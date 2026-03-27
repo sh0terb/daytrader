@@ -1,0 +1,44 @@
+# Environment files
+.env
+*.env
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+target/
+build/
+*.ear
+*.war
+*.jar
+
+# Docker
+docker-compose.override.yml
+
+# Database files (Derby)
+derby/
+*.lck
+
+# WildFly
+standalone/tmp/
+standalone/data/
+standalone/log/
+standalone/deployments/

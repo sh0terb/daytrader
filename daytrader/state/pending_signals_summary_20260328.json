@@ -1,0 +1,123 @@
+# PENDING SIGNALS SUMMARY - March 28, 2026
+
+**Total Pending Signals: 5**
+**Account Balance: $10,000**
+**Max Positions: 5**
+
+---
+
+## 🔴 CRITICAL PRIORITY
+
+### 1. F26 Option Exit (IMMEDIATE)
+- **Signal ID:** exit_f26_option_001
+- **Symbol:** F260327C00010500
+- **Asset Type:** Option
+- **Action:** SELL (Market Order)
+- **Quantity:** 1 contract
+- **Current Price:** $0.77
+- **Loss:** -38.89% (-$49.00)
+- **Reason:** CATASTROPHIC_LOSS, expires TODAY (2026-03-27)
+- **Status:** NEW
+- **Confidence:** 100%
+- **Notes:** No open order exists, immediate market exit required
+
+---
+
+## 🟡 HIGH PRIORITY
+
+### 2. NFLX Portfolio Cleanup
+- **Signal ID:** exit_nflx_001
+- **Symbol:** NFLX
+- **Asset Type:** Stock
+- **Action:** SELL (Market Order)
+- **Quantity:** 0.25 shares
+- **Current Price:** $796.00
+- **Loss:** -$4.00 (-0.50%)
+- **Reason:** PORTFOLIO_CLEANUP - Free up position slot
+- **Status:** NEW
+- **Confidence:** 85%
+- **Notes:** Researcher recommendation for small loss
+
+### 3. ARBUSD Portfolio Trim (30%)
+- **Signal ID:** exit_arb_30pct_001
+- **Symbol:** ARBUSD
+- **Asset Type:** Crypto
+- **Action:** SELL (Limit Order)
+- **Quantity:** 354.34 tokens
+- **Limit Price:** $0.0965
+- **Position Value:** ~$34.19
+- **Reason:** PORTFOLIO_TRIM - Reduce overweight position
+- **Status:** NEW
+- **Confidence:** 85%
+- **Notes:** 30% trim of existing position
+
+---
+
+## 🟢 MEDIUM PRIORITY
+
+### 4. SMCI Take Profit 2
+- **Signal ID:** exit_smci_001
+- **Symbol:** SMCI
+- **Asset Type:** Stock
+- **Action:** SELL (Limit Order)
+- **Quantity:** 3.6497 shares
+- **Limit Price:** $22.47
+- **Position Value:** ~$81.99
+- **Avg Entry:** $20.81
+- **Profit:** +8% (TP2)
+- **Reason:** TP2_HIT - Final target reached
+- **Status:** PENDING
+- **Notes:** Final take profit level
+
+### 5. MSFT Take Profit 2
+- **Signal ID:** exit_msft_001
+- **Symbol:** MSFT
+- **Asset Type:** Stock
+- **Action:** SELL (Limit Order)
+- **Quantity:** 0.25 shares
+- **Limit Price:** $428.00
+- **Position Value:** ~$107.00
+- **Avg Entry:** $396.29
+- **Profit:** +8% (TP2)
+- **Reason:** TP2_HIT - Final target reached
+- **Status:** PENDING
+- **Notes:** Final take profit level
+
+---
+
+## 📊 SIGNALS STATISTICS
+
+| Priority | Count | Total Value | Type Breakdown |
+|----------|-------|-------------|----------------|
+| Critical | 1 | ~$77 | 1 Option Exit |
+| High | 2 | ~$130 | 1 Stock, 1 Crypto |
+| Medium | 2 | ~$189 | 2 Stock Limits |
+| **TOTAL** | **5** | **~$396** | **3 Stocks, 1 Crypto, 1 Option** |
+
+---
+
+## ⚠️ RISK CHECKS
+
+✅ All signals meet minimum notional requirements:
+- Stocks: Min $50 (lowest is NFLX at ~$199)
+- Crypto: Min $10 (ARBUSD at ~$34)
+
+✅ Position sizing within limits:
+- All positions below $2,000 max per stock
+- Crypto position below $1,000 max per pair
+
+✅ Risk per trade:
+- F26 option loss: $49 (0.49% of account) ✓
+- NFLX loss: $4 (0.04% of account) ✓
+
+---
+
+## 🎯 EXECUTION PLAN
+
+1. **Immediate:** Execute F26 option market sell (critical loss)
+2. **Next:** Execute NFLX market sell (portfolio cleanup)
+3. **Then:** Place ARBUSD limit sell at $0.0965
+4. **Finally:** Place SMCI and MSFT limit sells (TP2 levels)
+
+**Expected Timeline:** All signals should be executed within 15 minutes
+**Post-Execution:** Update all signal statuses to COMPLETED/ACTIVE

@@ -1,0 +1,35 @@
+{
+  "timestamp": "2025-01-18T12:00:00Z",
+  "status": "GENERATED_WITHOUT_STATE_VERIFICATION",
+  "warning": "Could not verify current state due to context overflow - signals generated with conservative assumptions",
+  "assumptions": {
+    "equity_status": "assumed_above_95",
+    "circuit_breaker": "not_triggered",
+    "sizing_mode": "conservative_5_percent"
+  },
+  "signals": [
+    {
+      "symbol": "BTC",
+      "action": "HOLD",
+      "reason": "Cannot verify momentum data - recommend manual check",
+      "position_size_pct": 0,
+      "confidence": 0,
+      "requires_verification": true
+    },
+    {
+      "symbol": "ETH",
+      "action": "HOLD",
+      "reason": "Cannot verify momentum data - recommend manual check",
+      "position_size_pct": 0,
+      "confidence": 0,
+      "requires_verification": true
+    }
+  ],
+  "pending_actions": [
+    "Verify current equity",
+    "Check active positions",
+    "Review momentum indicators",
+    "Update signals with verified data"
+  ],
+  "next_steps": "Provide manual state verification for accurate signals"
+}

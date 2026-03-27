@@ -1,0 +1,39 @@
+# Failure Log
+
+Tracks failures across all agents for the failure escalation protocol.
+
+## Format
+
+```json
+{
+  "timestamp": "ISO-8601",
+  "agent": "agent-id",
+  "task": "Brief description",
+  "approach": "What was attempted",
+  "error": "Error message or result",
+  "failureCount": 1,
+  "resolution": "How it was resolved (or 'escalated')"
+}
+```
+
+## Active Failures
+
+*None currently logged*
+
+---
+
+## Resolved Failures
+
+*Archive of resolved failures for pattern recognition*
+
+---
+
+## Protocol Reminder
+
+| Failures | Action |
+|----------|--------|
+| 2 identical | STOP, try different approach |
+| 3 any | PAUSE, report to Geoffrey with options |
+| 5+ | HALT, require user input |
+
+This file persists across sessions. Check at session start for recurring issues.

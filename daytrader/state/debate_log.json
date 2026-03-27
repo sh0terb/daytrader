@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-03-23T16:30:00Z",
+  "entries": [
+    {
+      "heartbeat": "2026-03-23T12:25 EDT",
+      "asset": "MSFT",
+      "verdict": "No arbitration needed — SL_NEAR signal is risk management, confidence 100%, no contestation zone applies."
+    },
+    {
+      "heartbeat": "2026-03-23T12:25 EDT",
+      "asset": "SHIBUSD",
+      "verdict": "No arbitration needed — 15m momentum 0.35% fails neutral entry threshold of >0.5%. Signal blocked before contested zone."
+    }
+  ]
+}

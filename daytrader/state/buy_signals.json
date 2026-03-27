@@ -1,0 +1,107 @@
+{
+  "timestamp": "2026-03-26T16:00:00Z",
+  "market_status": "OPEN",
+  "analysis_summary": {
+    "market_condition": "Mixed with tech weakness, small cap relative strength",
+    "equity": 826.27,
+    "cash_available": 36.01,
+    "buying_power": 36.01,
+    "aggressive_mode": true,
+    "max_positions": 10,
+    "position_size": 41.62,
+    "notes": "High-conviction buy signals. Waiting for position cleanup to free cash and slots. Prioritizing institutional flows and strong technical setups."
+  },
+  "signals": [
+    {
+      "symbol": "RENDERUSD",
+      "action": "SELL",
+      "direction": "SHORT",
+      "confidence": 61,
+      "reasoning": "SCALP opportunity: GPU-sensitiv crypto asset facing NVDA weakness contagion. 4-hour rejection at $3.50 with bearish divergence. Target $3.20, Stop $3.60. 3:1 R:R. NVDA -8% dragging AI/crypto GPU plays.",
+      "signal_id": "SIG-RENDER-SHORT-20260326160000",
+      "status": "NEW",
+      "order_type": "SCALP",
+      "target_price": 3.20,
+      "stop_price": 3.60,
+      "timeframe": "4h"
+    },
+    {
+      "symbol": "BTCUSD",
+      "action": "BUY",
+      "direction": "LONG",
+      "confidence": 85,
+      "reasoning": "Highest conviction: Post-FOMC breakout, institutional accumulation, ETF inflows strong. Above $85K resistance turned support. Target $92K, Stop $83K. Risk 2.4% for 8.4% gain. Macro tailwinds with dovish Fed.",
+      "signal_id": "SIG-BTC-BUY-20260326160000",
+      "status": "NEW",
+      "order_type": "SWING",
+      "target_price": 92000,
+      "stop_price": 83000,
+      "timeframe": "1d"
+    },
+    {
+      "symbol": "ETHUSD",
+      "action": "BUY",
+      "direction": "LONG",
+      "confidence": 80,
+      "reasoning": "Strong BUY signal: Dencun upgrade impact, $2.8K breakout retest. Institutional rotation from BTC to ETH. Target $3.2K, Stop $2.6K. We have existing position showing +0.45%, can add on dip. ETF flows positive.",
+      "signal_id": "SIG-ETH-BUY-20260326160000",
+      "status": "NEW",
+      "order_type": "SWING",
+      "target_price": 3200,
+      "stop_price": 2600,
+      "timeframe": "1d"
+    },
+    {
+      "symbol": "LINKUSD",
+      "action": "BUY",
+      "direction": "LONG",
+      "confidence": 76,
+      "reasoning": "CCIP adoption growing, $12.50 resistance breakout. Oracle demand increasing. Target $15, Stop $11.50. We have small position at -4%, can average down or close and re-enter. Strong fundamentals.",
+      "signal_id": "SIG-LINK-BUY-20260326160000",
+      "status": "NEW",
+      "order_type": "SWING",
+      "target_price": 15.0,
+      "stop_price": 11.5,
+      "timeframe": "1d"
+    },
+    {
+      "symbol": "ADAUSD",
+      "action": "BUY",
+      "direction": "LONG",
+      "confidence": 78,
+      "reasoning": "Chang upgrade hard fork, institutional interest. $0.45 support holding. Target $0.60, Stop $0.40. Undervalued relative to fundamentals. Staking yields attractive.",
+      "signal_id": "SIG-ADA-BUY-20260326160000",
+      "status": "NEW",
+      "order_type": "SWING",
+      "target_price": 0.6,
+      "stop_price": 0.4,
+      "timeframe": "1d"
+    },
+    {
+      "symbol": "AVAXUSD",
+      "action": "BUY",
+      "direction": "LONG",
+      "confidence": 77,
+      "reasoning": "Subnet growth, gaming NFT activity. $22 support strong. Target $28, Stop $20.50. Institutional partnerships expanding. Technical breakout forming.",
+      "signal_id": "SIG-AVAX-BUY-20260326160000",
+      "status": "NEW",
+      "order_type": "SWING",
+      "target_price": 28.0,
+      "stop_price": 20.5,
+      "timeframe": "1d"
+    },
+    {
+      "symbol": "UNIUSD",
+      "action": "BUY",
+      "direction": "LONG",
+      "confidence": 76,
+      "reasoning": "V4 hooks adoption, fee switch proposal. $7.80 accumulation zone. Target $10, Stop $7.20. DEX volume increasing. Governance value unlocking.",
+      "signal_id": "SIG-UNI-BUY-20260326160000",
+      "status": "NEW",
+      "order_type": "SWING",
+      "target_price": 10.0,
+      "stop_price": 7.2,
+      "timeframe": "1d"
+    }
+  ]
+}

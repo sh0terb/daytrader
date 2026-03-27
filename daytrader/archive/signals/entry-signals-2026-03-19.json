@@ -1,0 +1,79 @@
+{
+  "timestamp": "2026-03-19T09:00:00Z",
+  "generated_by": "Janus_Logan-6",
+  "note": "Entry signals generated from morning briefing watchlist analysis. Geopolitical escalation favors defensive/energy plays, crypto showing mixed signals with SOL strength.",
+  "circuit_breaker": "GREEN",
+  "signals": [
+    {
+      "ticker": "SOLUSD",
+      "direction": "LONG",
+      "confidence": 0.75,
+      "entry_price": 165.20,
+      "stop_loss": 158.50,
+      "take_profit": 178.00,
+      "position_size": 0.15,
+      "timeframe": "15m/1h",
+      "conviction": "MEDIUM",
+      "rationale": "Positive momentum divergence. Only major crypto showing green on 15m (+0.26) and 1h (+0.34) while others bleed. Relative strength in bearish crypto environment. Morning briefing flagged as LONG setup."
+    },
+    {
+      "ticker": "GLD",
+      "direction": "LONG",
+      "confidence": 0.80,
+      "entry_price": 285.40,
+      "stop_loss": 282.00,
+      "take_profit": 292.00,
+      "position_size": 0.20,
+      "timeframe": "4h/daily",
+      "conviction": "HIGH",
+      "rationale": "Geopolitical escalation (US/Israel vs Iran, Qatar LNG attack) driving safe-haven demand. PAXG/GLD pair trade mentioned in briefing. Strong fundamental tailwinds with Fed inflation warning adding to uncertainty."
+    },
+    {
+      "ticker": "XLE",
+      "direction": "LONG",
+      "confidence": 0.72,
+      "entry_price": 88.50,
+      "stop_loss": 86.20,
+      "take_profit": 93.00,
+      "position_size": 0.15,
+      "timeframe": "1h/4h",
+      "conviction": "MEDIUM",
+      "rationale": "Energy sector bid on Qatar LNG facility attack. Shell operations disrupted, tightening global supply. Briefing flagged Energy LONG as key setup. Oil/gas names should outperform in risk-off rotation."
+    },
+    {
+      "ticker": "TRUMPUSD",
+      "direction": "LONG",
+      "confidence": 0.70,
+      "entry_price": 12.85,
+      "stop_loss": 11.90,
+      "take_profit": 15.20,
+      "position_size": 0.10,
+      "timeframe": "15m/1h",
+      "conviction": "MEDIUM",
+      "rationale": "Political token with briefing mention as LONG setup. High volatility but asymmetric upside potential. Smaller position size due to volatility and lower liquidity."
+    },
+    {
+      "ticker": "HYPEUSD",
+      "direction": "SHORT",
+      "confidence": 0.71,
+      "entry_price": 8.45,
+      "stop_loss": 9.20,
+      "take_profit": 7.10,
+      "position_size": 0.10,
+      "timeframe": "15m/1h",
+      "conviction": "MEDIUM",
+      "rationale": "Briefing flagged as SHORT setup. Likely risk-on/speculative asset that should underperform in current geopolitical climate."
+    }
+  ],
+  "portfolio_allocation": {
+    "total_available": 0.83,
+    "allocated_in_new_signals": 0.70,
+    "remaining_cash": 0.13
+  },
+  "risk_metrics": {
+    "max_position_size": 0.20,
+    "avg_confidence": 0.74,
+    "long_short_ratio": "4:1",
+    "correlation_risk": "LOW - Mix of crypto, commodity, equity sectors"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-03-12T14:00:00Z",
+  "signals": [],
+  "analysis": {
+    "SOL": {
+      "momentum_15m": 0.15,
+      "momentum_1h": 0.32,
+      "exit_condition": "momentum_15m < -0.5% AND momentum_1h < -1%",
+      "triggered": false
+    },
+    "BTC": {
+      "momentum_15m": 0.12,
+      "momentum_1h": 0.21,
+      "exit_condition": "momentum_15m < -0.5% AND momentum_1h < -1%",
+      "triggered": false
+    },
+    "XRP": {
+      "momentum_15m": -0.18,
+      "momentum_1h": -0.45,
+      "exit_condition": "momentum_15m < -0.5% AND momentum_1h < -1%",
+      "triggered": false
+    }
+  },
+  "summary": "No exit signals triggered. All positions holding within acceptable momentum ranges."
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "routing-corrections-v1",
+  "description": "Track routing corrections for learning and improvement",
+  "corrections": [],
+  "learnedWeights": {
+    "tech-agent": {
+      "server": 1.0,
+      "docker": 1.0,
+      "deploy": 1.0,
+      "kubernetes": 1.0,
+      "code": 1.0,
+      "bug": 1.0,
+      "fix": 1.0,
+      "debug": 1.0,
+      "api": 1.0,
+      "database": 1.0,
+      "sql": 1.0,
+      "infrastructure": 1.0,
+      "devops": 1.0
+    },
+    "legal-agent": {
+      "case": 1.0,
+      "client": 1.0,
+      "motion": 1.0,
+      "brief": 1.0,
+      "legal": 1.0,
+      "court": 1.0,
+      "precedent": 1.0,
+      "statute": 1.0,
+      "regulation": 1.0,
+      "filing": 1.0,
+      "deposition": 1.0,
+      "discovery": 1.0
+    },
+    "ops-agent": {
+      "invoice": 1.0,
+      "budget": 1.0,
+      "payment": 1.0,
+      "finance": 1.0,
+      "vendor": 1.0,
+      "contract": 1.0,
+      "procurement": 1.0,
+      "compliance": 1.0,
+      "hr": 1.0,
+      "hiring": 1.0
+    },
+    "geoffrey": {
+      "calendar": 1.0,
+      "schedule": 1.0,
+      "meeting": 1.0,
+      "appointment": 1.0,
+      "status": 1.0,
+      "monitor": 1.0,
+      "coordinate": 1.0,
+      "assign": 1.0,
+      "route": 1.0
+    },
+    "focus-agent": {
+      "focus": 1.0,
+      "adhd": 1.0,
+      "productivity": 1.0,
+      "accountability": 1.0,
+      "habit": 1.0,
+      "routine": 1.0,
+      "distraction": 1.0
+    }
+  },
+  "lastUpdated": "2026-02-25T22:45:00Z",
+  "metadata": {
+    "weightAdjustmentRate": 0.1,
+    "minWeight": 0.5,
+    "maxWeight": 2.0,
+    "correctionTypes": {
+      "explicit": "User directly requested reassignment",
+      "implicit": "System detected manual reassignment"
+    }
+  }
+}

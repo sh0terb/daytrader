@@ -1,0 +1,78 @@
+{
+  "timestamp": "2026-03-15T07:45:03Z",
+  "account": {
+    "equity": 99.63,
+    "cash": 59.34,
+    "buying_power": 59.34,
+    "positions_value": 40.29,
+    "deployment_pct": 40.4
+  },
+  "circuit_breaker": {
+    "tier": "GREEN",
+    "can_trade": true
+  },
+  "market_status": "OVERNIGHT",
+  "positions": [
+    {
+      "symbol": "CVX",
+      "type": "STOCK",
+      "quantity": 0.0526,
+      "entry_price": 190.01,
+      "current_price": 196.82,
+      "market_value": 10.36,
+      "unrealized_pnl": 0.36,
+      "unrealized_pnl_pct": 3.58,
+      "action": "HOLD",
+      "reason": "Green position, no exit signals"
+    },
+    {
+      "symbol": "ETHUSD",
+      "type": "CRYPTO",
+      "quantity": 0.0048,
+      "entry_price": 2043.44,
+      "current_price": 2088.60,
+      "market_value": 10.08,
+      "unrealized_pnl": 0.30,
+      "unrealized_pnl_pct": 2.2,
+      "momentum_15m": 0.03,
+      "momentum_1h": -0.28,
+      "action": "HOLD",
+      "reason": "Above exit thresholds, position positive"
+    },
+    {
+      "symbol": "SOLUSD",
+      "type": "CRYPTO",
+      "quantity": 0.1139,
+      "entry_price": 85.79,
+      "current_price": 87.90,
+      "market_value": 10.04,
+      "unrealized_pnl": 0.27,
+      "unrealized_pnl_pct": 2.5,
+      "momentum_15m": 0.06,
+      "momentum_1h": -0.10,
+      "action": "HOLD",
+      "reason": "Above exit thresholds, position positive"
+    },
+    {
+      "symbol": "TSLA",
+      "type": "STOCK",
+      "quantity": 0.0251,
+      "entry_price": 398.77,
+      "current_price": 391.20,
+      "market_value": 9.81,
+      "unrealized_pnl": -0.19,
+      "unrealized_pnl_pct": -1.9,
+      "action": "HOLD",
+      "reason": "Above stop loss (-5%), overnight hold"
+    }
+  ],
+  "signals": {
+    "new_entries": [],
+    "exits": [],
+    "summary": "No new signals generated. Crypto momentum mixed (15m positive, 1h negative). Stocks in overnight session. All positions holding with positive P&L except TSLA small loss."
+  },
+  "total_pnl": {
+    "unrealized": 0.74,
+    "unrealized_pct": 0.74
+  }
+}

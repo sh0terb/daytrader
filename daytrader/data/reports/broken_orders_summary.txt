@@ -1,0 +1,61 @@
+BROKEN ORDERS REPORT - EXECUTIVE SUMMARY
+========================================
+
+Report Generated: 2025-01-10 00:10:00 UTC
+Total Issues Found: 5 (2 Critical, 3 Warnings)
+
+CURRENT STATE OVERVIEW:
+-----------------------
+- Portfolio Value: $99.52
+- Available Cash: $80.42 (80.8%)
+- Active Positions: 4 ($19.10 deployed)
+- Pending Orders: 2 ($19.90 pending)
+- Capital Deployment: 19.2% (well within 50% limit)
+
+CRITICAL ISSUES REQUIRING IMMEDIATE ACTION:
+===========================================
+
+1. MISSING ORDER: AVAX (Priority: HIGH)
+   - Signal Confidence: 72%
+   - Position Size: 15% of portfolio ($14.93)
+   - Issue: Entry signal received but no order created
+   - Action: Create BUY order for AVAX immediately if signal still valid
+   - Reasoning: RSI bullish divergence, reclaiming key support at $31.50
+
+2. MISSING ORDER: FIL (Priority: HIGH)
+   - Signal Confidence: 70%
+   - Position Size: 12% of portfolio ($11.94)
+   - Issue: Entry signal received but no order created
+   - Action: Create BUY order for FIL immediately if signal still valid
+   - Reasoning: Double bottom formation, breaking resistance at $3.85
+
+WARNINGS:
+=========
+
+3. MISSING ORDER: SUSHI (Priority: MEDIUM)
+   - Signal Confidence: 71%
+   - Position Size: 10% of portfolio ($9.95)
+   - Issue: Entry signal exists but no order created
+   - Action: Create BUY order if capital allows after higher priority orders
+
+4. ORPHAN ORDER: DOGE (Priority: MEDIUM)
+   - Order Value: $9.95 (PENDING)
+   - Issue: Order exists without corresponding entry signal
+   - Action: Verify signal validity or cancel order to free capital
+
+5. CAPITAL DEPLOYMENT RISK (Priority: LOW)
+   - Current: 19.2% | If all pending execute: 39.2%
+   - If ALL missing orders created: 76.2% (EXCEEDS 50% limit by 26.2%)
+   - Action: Prioritize by confidence score, execute only highest conviction trades
+
+RECOMMENDED EXECUTION ORDER:
+============================
+1. Create AVAX order (15% - $14.93) → Total: 34.2%
+2. Create FIL order (12% - $11.94) → Total: 46.2%
+3. Verify DOGE order validity → Keep or cancel
+4. STOP - Reassess capital before SUSHI
+5. Review PAXG short signal separately
+
+Note: The agent log mentioned 87% capital deployment with 8 positions, but current
+state shows only 19.2% deployment with 4 positions. This discrepancy should be
+investigated - possibly due to stale data or simulation vs. production state mismatch.

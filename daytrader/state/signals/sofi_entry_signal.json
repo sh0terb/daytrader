@@ -1,0 +1,21 @@
+{
+  "symbol": "SOFI",
+  "signal_type": "ENTRY",
+  "direction": "LONG",
+  "confidence": 0.76,
+  "entry_price_target": 18.50,
+  "stop_loss": 17.00,
+  "take_profit_1": 21.00,
+  "take_profit_2": 24.00,
+  "position_size_pct": 0.025,
+  "rationale": "SoFi fintech disruption thesis. Member growth accelerating. Path to GAAP profitability clear. Undervalued growth.",
+  "confluence_factors": [
+    "Member growth 40%+ YoY",
+    "Galileo + Technisys integration",
+    "Bank charter tailwind",
+    "Short interest elevated - squeeze potential"
+  ],
+  "timestamp": "2025-07-14T10:30:00Z",
+  "status": "ACTIVE",
+  "expires": "2025-07-15T10:30:00Z"
+}

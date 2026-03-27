@@ -1,0 +1,9 @@
+{
+  "order_id": "EXIT_F26_001",
+  "symbol": "F26",
+  "side": "SELL",
+  "type": "MARKET",
+  "quantity": "ALL",
+  "reason": "Cutting exposure to rate uncertainty, VIX at 26.2",
+  "timestamp": "2026-03-23T14:45:00Z"
+}

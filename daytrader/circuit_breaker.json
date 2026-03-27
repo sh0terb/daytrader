@@ -1,0 +1,51 @@
+{
+  "timestamp": "2025-12-21T08:30:00Z",
+  "trigger_reason": "Stop-loss signals from portfolio monitoring",
+  "stop_loss_signals": [
+    {
+      "symbol": "BONK",
+      "action": "SELL",
+      "reason": "Critical loss -30% - Stop loss hit but holding for recovery - oversold condition",
+      "current_loss_percent": -30.0,
+      "priority": "CRITICAL",
+      "order_type": "MARKET",
+      "quantity": "all"
+    },
+    {
+      "symbol": "PEPE",
+      "action": "SELL",
+      "reason": "Loss -7.14% exceeds crypto stop-loss threshold",
+      "current_loss_percent": -7.14,
+      "priority": "HIGH",
+      "order_type": "MARKET",
+      "quantity": "all"
+    },
+    {
+      "symbol": "TSLA",
+      "action": "SELL",
+      "reason": "Loss -2.20% exceeds STOP_LOSS_PERCENTAGE (2.0%)",
+      "current_loss_percent": -2.20,
+      "priority": "HIGH",
+      "order_type": "MARKET",
+      "quantity": "all"
+    }
+  ],
+  "hold_positions": [
+    {
+      "symbol": "BTC",
+      "reason": "Loss -1.18% within tolerance",
+      "current_loss_percent": -1.18,
+      "monitor": true
+    }
+  ],
+  "cancelled_pending": [
+    {
+      "symbol": "SHIB",
+      "reason": "Circuit breaker triggered - pending orders cancelled"
+    },
+    {
+      "symbol": "DOGE",
+      "reason": "Circuit breaker triggered - pending orders cancelled"
+    }
+  ]
+}

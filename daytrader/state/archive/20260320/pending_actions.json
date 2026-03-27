@@ -1,0 +1,38 @@
+{
+  "timestamp": "2025-01-06T16:00:00Z",
+  "action": "BUY_ON_DIP",
+  "trades": [
+    {
+      "symbol": "NVDA",
+      "action": "BUY",
+      "quantity": 30,
+      "reason": "Buying NVDA on weakness - AI leader, strong fundamentals"
+    },
+    {
+      "symbol": "AAPL",
+      "action": "BUY",
+      "quantity": 50,
+      "reason": "Buying AAPL on weakness - quality company, reasonable valuation"
+    },
+    {
+      "symbol": "MSFT",
+      "action": "BUY",
+      "quantity": 20,
+      "reason": "Buying MSFT on weakness - cloud leader, diversified revenue"
+    },
+    {
+      "symbol": "GOOGL",
+      "action": "BUY",
+      "quantity": 15,
+      "reason": "Buying GOOGL on weakness - AI and cloud growth"
+    },
+    {
+      "symbol": "AMZN",
+      "action": "BUY",
+      "quantity": 15,
+      "reason": "Buying AMZN on weakness - e-commerce and AWS strength"
+    }
+  ],
+  "strategy_notes": "Buying quality tech stocks on market weakness. These are core positions for long-term growth.",
+  "total_estimated_cost": 45000
+}

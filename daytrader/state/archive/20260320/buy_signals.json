@@ -1,0 +1,65 @@
+{
+  "timestamp": "2026-03-17T22:49:00Z",
+  "signals": [
+    {
+      "symbol": "GME",
+      "type": "STOCK",
+      "entry_price": null,
+      "stop_loss": null,
+      "signal_strength": "HIGH",
+      "momentum_pct": 16.08,
+      "catalyst": "SHORT_SQUEEZE",
+      "thesis": "GME up 16% with Ortex SI at 101.64%, S3 SI at 92.88%. Days to cover 5.86. Classic short squeeze setup - high short interest + momentum spike.",
+      "risk_rating": "HIGH",
+      "position_size_recommendation": "Small (1-2% portfolio) given high volatility and meme nature",
+      "entry_strategy": "Wait for pullback to $24-25 range or breakout above $27"
+    },
+    {
+      "symbol": "PLTR",
+      "type": "STOCK",
+      "entry_price": null,
+      "stop_loss": null,
+      "signal_strength": "MEDIUM",
+      "momentum_pct": 6.52,
+      "catalyst": "MOMENTUM",
+      "thesis": "Strong tech momentum despite XLK sector down 2%. Showing relative strength in weak market.",
+      "risk_rating": "MEDIUM",
+      "position_size_recommendation": "Standard (2-3% portfolio)"
+    },
+    {
+      "symbol": "COIN",
+      "type": "STOCK",
+      "entry_price": null,
+      "stop_loss": null,
+      "signal_strength": "MEDIUM",
+      "momentum_pct": 6.46,
+      "catalyst": "CORRELATED",
+      "thesis": "Crypto exchange strength correlating with BTC at $83,805. MSTR also up 5%.",
+      "risk_rating": "MEDIUM",
+      "position_size_recommendation": "Standard (2-3% portfolio)"
+    }
+  ],
+  "market_context": {
+    "spy_price": 541.47,
+    "spy_change_pct": -1.54,
+    "spy_200sma": 553.73,
+    "spy_below_200sma": true,
+    "vix": 23.28,
+    "regime": "NEUTRAL",
+    "recommendation": "Cautious position sizing. Market below 200 SMA with elevated VIX. Focus on relative strength plays only."
+  },
+  "rejected_signals": [
+    {
+      "symbol": "MSTR",
+      "reason": "Already tracking COIN for crypto exposure, avoid overlap"
+    },
+    {
+      "symbol": "NVDA",
+      "reason": "Down 3.21% - top loser, negative momentum"
+    },
+    {
+      "symbol": "AAPL",
+      "reason": "Down 2.45% - negative momentum"
+    }
+  ]
+}

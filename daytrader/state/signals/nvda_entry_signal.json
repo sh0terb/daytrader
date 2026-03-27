@@ -1,0 +1,21 @@
+{
+  "symbol": "NVDA",
+  "signal_type": "SCALP_ENTRY",
+  "direction": "LONG",
+  "confidence": 0.88,
+  "entry_price_target": 158.50,
+  "stop_loss": 155.00,
+  "take_profit_1": 163.00,
+  "take_profit_2": 168.00,
+  "position_size_pct": 0.06,
+  "rationale": "NVIDIA maintaining AI leadership. Data center growth accelerating. Near ATH consolidation breakout setup.",
+  "confluence_factors": [
+    "AI infrastructure buildout",
+    "Blackwell demand strong",
+    "Options flow very bullish",
+    "Institutional accumulation ongoing"
+  ],
+  "timestamp": "2025-07-14T10:30:00Z",
+  "status": "ACTIVE",
+  "expires": "2025-07-15T10:30:00Z"
+}

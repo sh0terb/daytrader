@@ -1,0 +1,123 @@
+{
+  "timestamp": "2026-03-20T15:49:00-04:00",
+  "signal_type": "momentum_breakout",
+  "trading_session": "Friday Afternoon",
+  "signals": [
+    {
+      "symbol": "NVDA",
+      "momentum_score": 85,
+      "trend_strength": "strong",
+      "breakout_level": 876.00,
+      "volume_confirmation": true,
+      "avg_volume_ratio": 1.35,
+      "rsi": 62,
+      "macd_signal": "bullish_crossover",
+      "catalyst": "semiconductor_sector_strength",
+      "urgency": "high",
+      "expected_move": "2-3% within 2 hours"
+    },
+    {
+      "symbol": "AMD",
+      "momentum_score": 78,
+      "trend_strength": "moderate",
+      "breakout_level": 118.50,
+      "volume_confirmation": true,
+      "avg_volume_ratio": 1.15,
+      "rsi": 58,
+      "macd_signal": "turning_positive",
+      "catalyst": "peer_strength_NVDA",
+      "urgency": "medium",
+      "expected_move": "1.5-2.5% within 2 hours"
+    },
+    {
+      "symbol": "SMH",
+      "momentum_score": 82,
+      "trend_strength": "strong",
+      "breakout_level": 259.00,
+      "volume_confirmation": true,
+      "avg_volume_ratio": 1.25,
+      "rsi": 60,
+      "macd_signal": "bullish",
+      "catalyst": "sector_wide_rally",
+      "urgency": "high",
+      "expected_move": "2-2.5% within 2 hours"
+    },
+    {
+      "symbol": "TSLA",
+      "momentum_score": 72,
+      "trend_strength": "moderate",
+      "breakout_level": 203.50,
+      "volume_confirmation": true,
+      "avg_volume_ratio": 1.05,
+      "rsi": 57,
+      "macd_signal": "bullish_crossover",
+      "catalyst": "energy_rotation",
+      "urgency": "medium",
+      "expected_move": "2-4% within 2 hours"
+    },
+    {
+      "symbol": "META",
+      "momentum_score": 75,
+      "trend_strength": "moderate",
+      "breakout_level": 643.00,
+      "volume_confirmation": false,
+      "avg_volume_ratio": 0.95,
+      "rsi": 55,
+      "macd_signal": "bullish",
+      "catalyst": "sector_sentiment",
+      "urgency": "low",
+      "expected_move": "1-2% within 2 hours"
+    },
+    {
+      "symbol": "AAPL",
+      "momentum_score": 68,
+      "trend_strength": "moderate",
+      "breakout_level": 179.00,
+      "volume_confirmation": false,
+      "avg_volume_ratio": 0.90,
+      "rsi": 54,
+      "macd_signal": "bullish_crossover",
+      "catalyst": "technical_setup",
+      "urgency": "low",
+      "expected_move": "1-2% within 2 hours"
+    }
+  ],
+  "sector_momentum_rankings": {
+    "semiconductors": {
+      "score": 88,
+      "leading_symbols": ["NVDA", "AMD", "SMH"],
+      "trend": "strong_uptrend"
+    },
+    "technology": {
+      "score": 75,
+      "leading_symbols": ["META", "AAPL", "MSFT"],
+      "trend": "moderate_uptrend"
+    },
+    "energy": {
+      "score": 70,
+      "leading_symbols": ["TSLA", "XLE"],
+      "trend": "moderate_uptrend"
+    }
+  },
+  "risk_indicators": {
+    "vix_level": 14.5,
+    "vix_trend": "compressing",
+    "put_call_ratio": 0.85,
+    "market_breadth": "moderate",
+    "new_highs_new_lows": "positive"
+  },
+  "hedge_opportunities": [
+    {
+      "symbol": "SQQQ",
+      "setup": "weekend_hedge",
+      "confidence": 70,
+      "position_size": "0.5x_normal"
+    },
+    {
+      "symbol": "UVXY",
+      "setup": "volatility_hedge",
+      "confidence": 70,
+      "position_size": "0.3x_normal"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "max_daily_loss_usd": 500.0,
+  "max_position_size_usd": 100.0,
+  "max_positions": 10,
+  "trading_enabled": false,
+  "reason": "Watcher down - manual intervention required"
+}

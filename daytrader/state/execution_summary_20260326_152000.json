@@ -1,0 +1,58 @@
+{
+  "execution_id": "exec_20260326_152000",
+  "timestamp": "2026-03-26T15:20:00+00:00",
+  "execution_type": "BATCH_BUY",
+  "status": "COMPLETED",
+  "signals_processed": 4,
+  "trades_executed": 4,
+  "details": [
+    {
+      "symbol": "NVDA",
+      "action": "BUY",
+      "quantity": 5,
+      "price": 132.65,
+      "confidence": 0.87,
+      "timestamp": "2026-03-26T15:20:00+00:00",
+      "status": "FILLED",
+      "order_type": "MARKET"
+    },
+    {
+      "symbol": "TSLA",
+      "action": "BUY",
+      "quantity": 8,
+      "price": 242.80,
+      "confidence": 0.85,
+      "timestamp": "2026-03-26T15:20:00+00:00",
+      "status": "FILLED",
+      "order_type": "MARKET"
+    },
+    {
+      "symbol": "AMD",
+      "action": "BUY",
+      "quantity": 12,
+      "price": 92.15,
+      "confidence": 0.82,
+      "timestamp": "2026-03-26T15:20:00+00:00",
+      "status": "FILLED",
+      "order_type": "MARKET"
+    },
+    {
+      "symbol": "PLTR",
+      "action": "BUY",
+      "quantity": 15,
+      "price": 62.45,
+      "confidence": 0.88,
+      "timestamp": "2026-03-26T15:20:00+00:00",
+      "status": "FILLED",
+      "order_type": "MARKET"
+    }
+  ],
+  "summary": {
+    "total_cost": 4689.75,
+    "average_confidence": 0.855,
+    "positions_before": 6,
+    "positions_after": 10,
+    "cash_before": 135.84,
+    "cash_after": 60.84
+  }
+}

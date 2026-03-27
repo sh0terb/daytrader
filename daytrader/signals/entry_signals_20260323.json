@@ -1,0 +1,184 @@
+{
+  "timestamp": "2026-03-23T18:50:03.141042+00:00",
+  "market_session": "pre-market",
+  "market_sentiment": "CAUTIOUSLY_BEARISH",
+  "generated_by": "DayTrader-Alpha",
+  "signals": [
+    {
+      "symbol": "NVDA",
+      "type": "STOCK",
+      "signal": "BUY",
+      "confidence": 73,
+      "entry_price": 132.85,
+      "stop_loss": 128.50,
+      "take_profit": 142.00,
+      "position_size": "15% of portfolio",
+      "timeframe": "intraday/swing",
+      "technical_basis": {
+        "rsi": 58,
+        "macd": "bullish_cross_pending",
+        "support": 128.50,
+        "resistance": 138.20,
+        "volume_trend": "above_avg"
+      },
+      "rationale": "NVDA showing relative strength in pre-market. Semiconductor sector leading momentum. Break above $135 triggers entry with 3:1 risk/reward.",
+      "risk_factors": ["geopolitical_tensions", "sector_rotation"],
+      "expected_hold_time": "2-5 days"
+    },
+    {
+      "symbol": "TSLA",
+      "type": "STOCK",
+      "signal": "BUY",
+      "confidence": 71,
+      "entry_price": 285.30,
+      "stop_loss": 276.00,
+      "take_profit": 305.00,
+      "position_size": "12% of portfolio",
+      "timeframe": "intraday/swing",
+      "technical_basis": {
+        "rsi": 62,
+        "macd": "bullish",
+        "support": 276.00,
+        "resistance": 295.00,
+        "volume_trend": "increasing"
+      },
+      "rationale": "TSLA bouncing off key support at $276. EV sector rotation beginning. Break above $290 confirms momentum shift.",
+      "risk_factors": ["high_volatility", "delivery_numbers_announcement"],
+      "expected_hold_time": "3-7 days"
+    },
+    {
+      "symbol": "AAPL",
+      "type": "STOCK",
+      "signal": "BUY",
+      "confidence": 70,
+      "entry_price": 248.90,
+      "stop_loss": 244.00,
+      "take_profit": 258.00,
+      "position_size": "10% of portfolio",
+      "timeframe": "intraday/swing",
+      "technical_basis": {
+        "rsi": 55,
+        "macd": "neutral_to_bullish",
+        "support": 244.00,
+        "resistance": 255.00,
+        "volume_trend": "steady"
+      },
+      "rationale": "AAPL showing stability in volatile market. Safe haven within tech. Approaching resistance break at $250.",
+      "risk_factors": ["market_correlation", "china_exposure"],
+      "expected_hold_time": "2-4 days"
+    },
+    {
+      "symbol": "STSM",
+      "type": "STOCK",
+      "signal": "BUY",
+      "confidence": 75,
+      "entry_price": 36.10,
+      "stop_loss": 33.50,
+      "take_profit": 42.00,
+      "position_size": "8% of portfolio",
+      "timeframe": "momentum_trade",
+      "technical_basis": {
+        "rsi": 68,
+        "macd": "strong_bullish",
+        "support": 33.50,
+        "resistance": 38.00,
+        "volume_trend": "extremely_high",
+        "change_pct": 180.72
+      },
+      "rationale": "STSM showing exceptional momentum (+180% move). Breakout continuation pattern. High volume confirms institutional interest.",
+      "risk_factors": ["high_volatility", "small_cap", "profit_taking_pressure"],
+      "expected_hold_time": "1-3 days"
+    },
+    {
+      "symbol": "UGRO",
+      "type": "STOCK",
+      "signal": "BUY",
+      "confidence": 72,
+      "entry_price": 6.49,
+      "stop_loss": 5.80,
+      "take_profit": 8.50,
+      "position_size": "6% of portfolio",
+      "timeframe": "momentum_trade",
+      "technical_basis": {
+        "rsi": 72,
+        "macd": "bullish",
+        "support": 5.80,
+        "resistance": 7.20,
+        "volume_trend": "very_high",
+        "change_pct": 197.71
+      },
+      "rationale": "UGRO massive breakout (+197%). Second day momentum likely. Aggressive entry for quick scalp.",
+      "risk_factors": ["extreme_volatility", "micro_cap", "low_liquidity"],
+      "expected_hold_time": "1-2 days"
+    },
+    {
+      "symbol": "SPY",
+      "type": "ETF",
+      "signal": "BUY",
+      "confidence": 70,
+      "entry_price": 543.00,
+      "stop_loss": 537.00,
+      "take_profit": 555.00,
+      "position_size": "15% of portfolio",
+      "timeframe": "swing",
+      "technical_basis": {
+        "rsi": 52,
+        "macd": "neutral",
+        "support": 537.00,
+        "resistance": 550.00,
+        "volume_trend": "average"
+      },
+      "rationale": "SPY at key support ($537-540). Bounce play with geopolitical resolution potential. Broad market exposure.",
+      "risk_factors": ["geopolitical_headlines", "fed_policy"],
+      "expected_hold_time": "3-7 days"
+    },
+    {
+      "symbol": "QQQ",
+      "type": "ETF",
+      "signal": "BUY",
+      "confidence": 71,
+      "entry_price": 462.50,
+      "stop_loss": 456.00,
+      "take_profit": 475.00,
+      "position_size": "13% of portfolio",
+      "timeframe": "swing",
+      "technical_basis": {
+        "rsi": 54,
+        "macd": "bullish_divergence",
+        "support": 456.00,
+        "resistance": 470.00,
+        "volume_trend": "increasing"
+      },
+      "rationale": "QQQ showing tech sector strength. Outperforming SPY. Tech rotation favoring growth names. Break above $465 triggers momentum.",
+      "risk_factors": ["tech_sector_rotation", "earnings_season"],
+      "expected_hold_time": "4-8 days"
+    }
+  ],
+  "portfolio_allocation": {
+    "total_new_exposure": "79% of portfolio",
+    "risk_level": "MODERATE-AGGRESSIVE",
+    "diversification": {
+      "large_cap_tech": 37,
+      "momentum_small_cap": 14,
+      "index_etfs": 28
+    }
+  },
+  "market_conditions": {
+    "vix_level": "elevated",
+    "pre_market_sentiment": "cautiously_bearish",
+    "crypto_correlation": "moderate",
+    "key_levels": {
+      "SPY_support": 537,
+      "SPY_resistance": 550,
+      "QQQ_support": 456,
+      "QQQ_resistance": 470
+    }
+  },
+  "execution_notes": [
+    "Wait for market open confirmation before entries",
+    "Scale into positions with 50% at entry, 50% on pullback",
+    "Monitor VIX - if above 25, reduce position sizes by 30%",
+    "Set alerts at entry, stop, and take profit levels",
+    "Review signals after first 30 minutes of trading"
+  ]
+}

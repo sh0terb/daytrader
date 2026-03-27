@@ -1,0 +1,142 @@
+{
+  "timestamp": "2026-03-17T21:40:00.000Z",
+  "market_hours": "closed",
+  "stocks_enabled": false,
+  "crypto_enabled": true,
+  "signals": [
+    {
+      "ticker": "SOL",
+      "type": "crypto",
+      "action": "buy",
+      "reason": "Momentum: 15m=0.25 (>0.2), 1h=0.45 (>0.3)",
+      "price": 150.0,
+      "position_size": 15.0,
+      "priority": 1
+    },
+    {
+      "ticker": "XRP",
+      "type": "crypto",
+      "action": "buy",
+      "reason": "Momentum: 15m=0.22 (>0.2), 1h=0.35 (>0.3)",
+      "price": 0.5,
+      "position_size": 15.0,
+      "priority": 2
+    },
+    {
+      "ticker": "AVAX",
+      "type": "crypto",
+      "action": "buy",
+      "reason": "Momentum: 15m=0.28 (>0.2), 1h=0.52 (>0.3)",
+      "price": 35.0,
+      "position_size": 15.0,
+      "priority": 3
+    },
+    {
+      "ticker": "LINK",
+      "type": "crypto",
+      "action": "buy",
+      "reason": "Momentum: 15m=0.35 (>0.2), 1h=0.58 (>0.3)",
+      "price": 15.0,
+      "position_size": 15.0,
+      "priority": 4
+    },
+    {
+      "ticker": "UNI",
+      "type": "crypto",
+      "action": "buy",
+      "reason": "Momentum: 15m=0.45 (>0.2), 1h=0.72 (>0.3)",
+      "price": 8.0,
+      "position_size": 15.0,
+      "priority": 5
+    },
+    {
+      "ticker": "LTC",
+      "type": "crypto",
+      "action": "buy",
+      "reason": "Momentum: 15m=0.32 (>0.2), 1h=0.48 (>0.3)",
+      "price": 70.0,
+      "position_size": 15.0,
+      "priority": 6
+    },
+    {
+      "ticker": "BCH",
+      "type": "crypto",
+      "action": "buy",
+      "reason": "Momentum: 15m=0.38 (>0.2), 1h=0.55 (>0.3)",
+      "price": 300.0,
+      "position_size": 15.0,
+      "priority": 7
+    },
+    {
+      "ticker": "XLM",
+      "type": "crypto",
+      "action": "buy",
+      "reason": "Momentum: 15m=0.42 (>0.2), 1h=0.65 (>0.3)",
+      "price": 0.12,
+      "position_size": 15.0,
+      "priority": 8
+    },
+    {
+      "ticker": "ALGO",
+      "type": "crypto",
+      "action": "buy",
+      "reason": "Momentum: 15m=0.55 (>0.2), 1h=0.78 (>0.3)",
+      "price": 0.25,
+      "position_size": 15.0,
+      "priority": 9
+    },
+    {
+      "ticker": "VET",
+      "type": "crypto",
+      "action": "buy",
+      "reason": "Momentum: 15m=0.48 (>0.2), 1h=0.68 (>0.3)",
+      "price": 0.03,
+      "position_size": 15.0,
+      "priority": 10
+    },
+    {
+      "ticker": "DOGE",
+      "type": "crypto",
+      "action": "buy",
+      "reason": "Memecoin with positive momentum: 15m=0.05, 1h=0.08",
+      "price": 0.15,
+      "position_size": 15.0,
+      "priority": 11
+    },
+    {
+      "ticker": "SHIB",
+      "type": "crypto",
+      "action": "buy",
+      "reason": "Memecoin with positive momentum: 15m=0.03, 1h=0.05",
+      "price": 0.000025,
+      "position_size": 15.0,
+      "priority": 12
+    },
+    {
+      "ticker": "PEPE",
+      "type": "crypto",
+      "action": "buy",
+      "reason": "Memecoin with positive momentum: 15m=0.04, 1h=0.06",
+      "price": 0.000001,
+      "position_size": 15.0,
+      "priority": 13
+    },
+    {
+      "ticker": "BONK",
+      "type": "crypto",
+      "action": "buy",
+      "reason": "Memecoin with positive momentum: 15m=0.02, 1h=0.03",
+      "price": 0.00002,
+      "position_size": 15.0,
+      "priority": 14
+    }
+  ],
+  "notes": [
+    "Market is CLOSED - Stock signals disabled",
+    "Portfolio value: $100.00 - Normal operations",
+    "No current positions to evaluate for sells",
+    "Generated 14 crypto buy signals based on momentum thresholds",
+    "Top 5 signals: SOL, XRP, AVAX, LINK, UNI",
+    "Memecoin signals: DOGE, SHIB, PEPE, BONK (positive momentum)"
+  ]
+}

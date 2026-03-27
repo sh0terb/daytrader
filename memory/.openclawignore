@@ -1,0 +1,61 @@
+# OpenClaw Memory Workspace - Ignore Patterns
+# This file specifies patterns for files/directories to exclude from processing
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# SQL schema files
+*.sql
+
+# Temporary/editor files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Log files (if any)
+*.log
+
+# Backup files
+*.bak
+*.backup
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Node modules (if any)
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Binary files
+*.bin
+*.dat
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.rar
+
+# Keep archived sessions as-is (they're already archived)
+archived-sessions/**
+
+# Keep task-checkpoints as-is (legacy compatibility)
+task-checkpoints/**
+
+# Optional: Uncomment to ignore Discord raw data
+discord/**
+
+# Optional: Uncomment to ignore tracking JSON files
+tracking/**

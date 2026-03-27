@@ -1,0 +1,12 @@
+{
+  "status": "healthy",
+  "timestamp": "2024-12-19T10:30:00Z",
+  "last_check": "2024-12-19T10:30:00Z",
+  "state_files": {
+    "portfolio": "present",
+    "watchlist": "present",
+    "orders": "present",
+    "positions": "present"
+  },
+  "notes": "State files verified and created as needed"
+}

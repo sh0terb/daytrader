@@ -1,0 +1,22 @@
+{
+  "orderId": "ORD-AVAX-001",
+  "symbol": "AVAX",
+  "orderType": "BUY",
+  "quantity": 0.474,
+  "price": 31.50,
+  "stopLoss": 29.80,
+  "takeProfit": 35.00,
+  "orderStatus": "PENDING",
+  "timeInForce": "GTC",
+  "createdAt": "2025-01-10T00:15:00Z",
+  "updatedAt": "2025-01-10T00:15:00Z",
+  "signalMetadata": {
+    "confidence": 0.72,
+    "positionSize": "15% of portfolio",
+    "signalTimestamp": "2026-03-23T14:15:00Z",
+    "reasoning": "Reclaiming key support at $31.50. RSI bullish divergence and increasing volume.",
+    "timeframe": "4H",
+    "marketCondition": "PREMARKET",
+    "riskLevel": "MEDIUM"
+  }
+}

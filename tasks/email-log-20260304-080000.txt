@@ -1,0 +1,45 @@
+=== Housing Search Email Log ===
+Started: Wed Mar  4 08:00:00 EST 2026
+
+Sending to: f4be4abc91eb386e99d1848306f5da85@hous.craigslist.org
+Subject: Inquiry about newly renovated apartment at Woods Rd, Solvay
+/home/sh0ter/.openclaw/workspace/tasks/send-housing-emails.sh: line 23: gog: command not found
+---
+
+Sending to: 69de2fa8c72f338684ca727c477b7fa0@hous.craigslist.org
+Subject: Inquiry about 1BR apartment at Candlelight Lane, Liverpool
+/home/sh0ter/.openclaw/workspace/tasks/send-housing-emails.sh: line 23: gog: command not found
+---
+
+Sending to: 193e3a45df0f3135b0d8d74f8fc92129@hous.craigslist.org
+Subject: Inquiry about 2BR apartment at N. Midler Ave, Eastwood
+/home/sh0ter/.openclaw/workspace/tasks/send-housing-emails.sh: line 23: gog: command not found
+---
+
+Sending to: 874a0df315093e8fb83d5d99b05f94c8@hous.craigslist.org
+Subject: Inquiry about 1BR apartment at Burnet Ave, Eastwood - All Utilities Included
+/home/sh0ter/.openclaw/workspace/tasks/send-housing-emails.sh: line 23: gog: command not found
+---
+
+Sending to: ee184426592f36e19d13814f5bf9bcc8@hous.craigslist.org
+Subject: Inquiry about 2BR apartment at Allen Meadows, Bear Rd Syracuse
+/home/sh0ter/.openclaw/workspace/tasks/send-housing-emails.sh: line 23: gog: command not found
+---
+
+Sending to: 0ed90134b4e7340497de3992a202b6ef@hous.craigslist.org
+Subject: Inquiry about 2BR apartment in Park Ave Neighborhood
+/home/sh0ter/.openclaw/workspace/tasks/send-housing-emails.sh: line 23: gog: command not found
+---
+
+Sending to: c43d8b5d82a23d68a283e459c7d574e2@hous.craigslist.org
+Subject: Inquiry about 3BR apartment at Bryant Ave, Tipp Hill
+/home/sh0ter/.openclaw/workspace/tasks/send-housing-emails.sh: line 23: gog: command not found
+---
+
+Sending to: 28bb2d7a9172344085dfec536e91dec7@hous.craigslist.org
+Subject: Inquiry about 3BR apartment at Union Ave, Syracuse
+/home/sh0ter/.openclaw/workspace/tasks/send-housing-emails.sh: line 23: gog: command not found
+---
+
+Completed: Wed Mar  4 08:00:16 EST 2026
+=== All emails sent ===

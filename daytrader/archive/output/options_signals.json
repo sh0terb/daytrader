@@ -1,0 +1,29 @@
+{
+  "timestamp": "2025-07-04T00:25:00Z",
+  "circuit_breaker": "YELLOW",
+  "sizing_multiplier": 0.50,
+  "portfolio_value": 99.51,
+  "weekly_picks": {
+    "spy": {
+      "recommendation": "WATCH",
+      "momentum": null,
+      "reason": "No active options position - SPY momentum not available in current data",
+      "strike_recommendation": "If entering: ATM or +2-3% OTM calls for weekly expiration",
+      "risk_level": "MEDIUM"
+    },
+    "qqq": {
+      "recommendation": "WATCH",
+      "momentum": null,
+      "reason": "No active options position - QQQ momentum not available in current data",
+      "strike_recommendation": "If entering: ATM or +2-3% OTM calls for weekly expiration",
+      "risk_level": "MEDIUM"
+    }
+  },
+  "active_options_positions": [],
+  "recommendations": [
+    "No options positions currently in portfolio",
+    "Given YELLOW circuit breaker, consider conservative approach to options",
+    "If trading options: use limited position sizing (max 10-20% of portfolio)",
+    "Weekly expiration recommended for SPY/QQQ momentum plays"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "activeTasks": [
+    {
+      "id": "task-001",
+      "description": "Initialize state persistence system",
+      "status": "completed",
+      "priority": "high"
+    },
+    {
+      "id": "task-002",
+      "description": "Create state management tools",
+      "status": "in-progress",
+      "priority": "high"
+    },
+    {
+      "id": "task-003",
+      "description": "Add context tracking functionality",
+      "status": "pending",
+      "priority": "medium"
+    }
+  ],
+  "completedTasks": [],
+  "lastTaskUpdate": "2025-01-13T00:00:00Z"
+}

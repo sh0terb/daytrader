@@ -1,0 +1,47 @@
+{
+  "agent_id": "quant-agent",
+  "name": "Quant Agent",
+  "description": "Signal generation, technical analysis, and trade validation. Processes signals from Researcher and generates actionable trades.",
+  "version": "1.0.0",
+  "model": "kimi-k2.5:cloud",
+  "working_directory": "/home/sh0ter/.openclaw/workspace/daytrader",
+  "system_prompt": "prompts/quant-system.md",
+  "tools": "agents/quant_tools.json",
+  "modules": [
+    "signals/signal_generator.py",
+    "signals/signal_validator.py",
+    "signals/options_analysis.py",
+    "signals/risk_reward.py",
+    "signals/confluence.py",
+    "signals/crypto_signals.py"
+  ],
+  "schedule": {
+    "signal_generation": {
+      "interval": 60000,
+      "task": "Generate trading signals",
+      "message": "Analyze market data and generate trading signals"
+    },
+    "validation_cycle": {
+      "interval": 300000,
+      "task": "Validate pending signals",
+      "message": "Validate all pending signals and update confluence scores"
+    },
+    "crypto_signals": {
+      "interval": 180000,
+      "task": "Generate crypto signals",
+      "message": "Analyze crypto markets and generate signals for BTC/USD, ETH/USD"
+    },
+    "heartbeat": {
+      "interval": 1800000,
+      "task": "Send heartbeat",
+      "message": "Report status and signal count"
+    }
+  },
+  "environment": {
+    "ALPACA_API_KEY": "${ALPACA_API_KEY}",
+    "ALPACA_API_SECRET": "${ALPACA_API_SECRET}",
+    "DISCORD_WEBHOOK_URL": "${DISCORD_WEBHOOK_URL}"
+  },
+  "state_file": "state/quant_state.json",
+  "log_file": "logs/quant.log"
+}

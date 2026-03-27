@@ -1,0 +1,34 @@
+🏗️ **ACP Task:** `acp-1774216237`
+📋 **Request:** Review the current task management system
+🌿 **Branch:** `n/a (plan only)`
+🔧 **Repo:** `/home/sh0ter/.openclaw/workspace`
+
+---
+
+## Summary
+This implementation plan covers the comprehensive review and standardization of the workspace's file-based task management system. We will audit the existing structures, introduce a formal tagging and state-tracking convention, and establish an archiving protocol to ensure the agent maintains context efficiently without being overwhelmed by completed or stale tasks. 
+
+## Files to Modify
+* `/home/sh0ter/.openclaw/workspace/tasks/tasks.md`: Restructure to use a standardized markdown table or strict checklist format including attributes for Task ID, Status (Pending, In Progress, Blocked, Completed), Priority, and Context Links.
+* `/home/sh0ter/.openclaw/workspace/tasks/focus.md`: Update the structure to act as a dynamic, short-term view that strictly references active Task IDs from `tasks.md` rather than duplicating extensive task details.
+* `/home/sh0ter/.openclaw/workspace/AGENTS.md`: Update the "Context Recovery" and "Every Session" sections to document the new standardized task lifecycle rules so the agent knows exactly how to read and update task states.
+
+## New Files
+* `/home/sh0ter/.openclaw/workspace/tasks/task_management_review_report.md`: A detailed report documenting the findings of the review, bottlenecks identified in the current system, and the rationale for the new structural changes.
+* `/home/sh0ter/.openclaw/workspace/tasks/archive.md`: A new destination file for completed, obsolete, or cancelled tasks, ensuring `tasks.md` remains lightweight and only contains actionable or upcoming items.
+
+## Dependencies
+* No new external packages, libraries, or services are required. This is purely a structural and organizational update leveraging standard Markdown format and file I/O operations.
+
+## Risk Assessment
+**Level:** Low
+**Rationale:** The proposed changes modify plain text and markdown files utilized for internal agent organization. There is no impact on external application code or deployment pipelines. The primary minor risk is a temporary desynchronization of the agent's context if the new task format is too complex to parse cleanly, which can be mitigated by keeping the markdown syntax simple and strictly formatted.
+
+## Suggested Test Cases
+1. **Task Creation Validation:** Verify that a newly appended task in `tasks.md` adheres to the standardized formatting (e.g., contains correct metadata like priority and status tags).
+2. **Focus Synchronization Test:** Ensure that updating a task to "In Progress" in `tasks.md` correctly prompts the agent (in a simulated run) to reflect this update in `focus.md`.
+3. **Archival Process Test:** Verify that transferring a "Completed" task from `tasks.md` to `archive.md` preserves all original task data and successfully removes it from the active list.
+4. **Agent Context Read Test:** Simulate an agent context-recovery boot sequence to confirm it can accurately list the top 3 highest priority tasks by reading the newly formatted `tasks.md` and `focus.md` files.
+
+---
+✅ Reply `!approve acp-1774216237` to execute  |  ❌ Reply `!reject acp-1774216237` to cancel

@@ -1,0 +1,92 @@
+{
+  "timestamp": "2026-03-27T14:15:00-04:00",
+  "signals": [
+    {
+      "signal_id": "SIG-NVDA-20260327-1415",
+      "instrument": "NVDA",
+      "direction": "LONG",
+      "confidence": 85,
+      "status": "NEW",
+      "entry_price": 108.70,
+      "stop_loss": 105.20,
+      "take_profit": 115.00,
+      "confluence_factors": [
+        "Premarket momentum +2.02%",
+        "Breaking above $105 resistance",
+        "Strong volume in premarket",
+        "Sector rotation into tech"
+      ],
+      "notes": "NVDA showing strong premarket breakout above key resistance. Entry at current market open. Tight stop below breakout level."
+    },
+    {
+      "signal_id": "SIG-TSLA-20260327-1415",
+      "instrument": "TSLA",
+      "direction": "LONG",
+      "confidence": 80,
+      "status": "NEW",
+      "entry_price": 276.86,
+      "stop_loss": 270.50,
+      "take_profit": 290.00,
+      "confluence_factors": [
+        "Premarket strength +1.28%",
+        "Reclaiming $275 support level",
+        "Bullish daily structure forming",
+        "Momentum building"
+      ],
+      "notes": "TSLA reclaiming key $275 level in premarket. Good risk/reward with stop below support."
+    },
+    {
+      "signal_id": "SIG-PLTR-20260327-1415",
+      "instrument": "PLTR",
+      "direction": "LONG",
+      "confidence": 78,
+      "status": "NEW",
+      "entry_price": 69.84,
+      "stop_loss": 67.50,
+      "take_profit": 75.00,
+      "confluence_factors": [
+        "Strong premarket +1.67%",
+        "Holding above $68 support",
+        "Momentum indicator bullish",
+        "Volume increasing"
+      ],
+      "notes": "PLTR showing momentum continuation. Entry on strength with stop below recent support."
+    },
+    {
+      "signal_id": "SIG-COIN-20260327-1415",
+      "instrument": "COIN",
+      "direction": "LONG",
+      "confidence": 82,
+      "status": "NEW",
+      "entry_price": 207.50,
+      "stop_loss": 198.00,
+      "take_profit": 225.00,
+      "confluence_factors": [
+        "Massive premarket +5.05%",
+        "Crypto correlation play (BTC rally)",
+        "Breaking above $200 psychological level",
+        "High volume confirmation"
+      ],
+      "notes": "COIN surging with crypto rally. Strong momentum play but volatile. Wider stop due to volatility."
+    },
+    {
+      "signal_id": "SIG-AMD-20260327-1415",
+      "instrument": "AMD",
+      "direction": "LONG",
+      "confidence": 75,
+      "status": "NEW",
+      "entry_price": 92.76,
+      "stop_loss": 90.00,
+      "take_profit": 98.00,
+      "confluence_factors": [
+        "Premarket strength +1.28%",
+        "Semiconductor sector momentum",
+        "Holding above $90 support",
+        "NVDA sympathy play"
+      ],
+      "notes": "AMD following semiconductor strength. Good entry with tight risk management."
+    }
+  ],
+  "last_generation": "2026-03-27T14:15:00-04:00",
+  "source": "stock_signals_agent"
+}

@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-03-16T08:55:00.000000+00:00",
+  "decision_id": "DEC-20260316085500",
+  "portfolio_summary": {
+    "total_equity": 101.25,
+    "cash": 57.21,
+    "deployed_equity": 44.04,
+    "positions_count": 3,
+    "circuit_breaker": "GREEN"
+  },
+  "actions": [
+    {
+      "action": "SELL",
+      "ticker": "ARB/USD",
+      "signal_id": "SIG-ARB-PARTIAL-20260316085500",
+      "quantity": 17.0,
+      "price": 1.2965,
+      "reasoning": "Take partial profits at +5.03% gain. Selling 50% of position to lock in gains while keeping exposure to continued upside momentum (15m: 0.5%, 1h: 0.8%).",
+      "estimated_proceeds": 22.04
+    },
+    {
+      "action": "BUY",
+      "ticker": "PEPE/USD",
+      "signal_id": "SIG-PEPE-BUY-20260316085500",
+      "quantity": 3783177.0,
+      "price": 0.000003965,
+      "reasoning": "High confidence memecoin momentum play: +14.6% gain, strong multi-timeframe momentum (15m: 0.8%, 1h: 1.2%), trending in news. Conservative $15 sizing for memecoin volatility.",
+      "estimated_cost": 15.0,
+      "confidence": 0.85
+    },
+    {
+      "action": "BUY",
+      "ticker": "BONK/USD",
+      "signal_id": "SIG-BONK-BUY-20260316085500",
+      "quantity": 2265861.0,
+      "price": 0.00000662,
+      "reasoning": "Strong memecoin momentum: +8.88% gain, solid multi-timeframe momentum (15m: 0.6%, 1h: 0.9%). Conservative $15 sizing for memecoin volatility.",
+      "estimated_cost": 15.0,
+      "confidence": 0.75
+    }
+  ],
+  "risk_management": {
+    "positions_after": 5,
+    "deployed_equity_after": 52.04,
+    "cash_after": 49.25,
+    "portfolio_rules_compliant": true,
+    "position_limits_ok": true,
+    "equity_limit_ok": true,
+    "circuit_breaker_status": "GREEN"
+  },
+  "holds": [
+    {
+      "ticker": "DOT/USD",
+      "reasoning": "Weak momentum (15m: 0.1%, 1h: 0.2%) but above sell thresholds. Minimal P&L (+0.03%). Hold with caution."
+    },
+    {
+      "ticker": "HYPE/USD",
+      "reasoning": "Slight negative momentum (15m: -0.2%, 1h: -0.1%) but above -0.5% and -1% thresholds. Small loss (-0.87%). Hold but monitor closely."
+    }
+  ]
+}

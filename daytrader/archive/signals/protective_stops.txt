@@ -1,0 +1,6 @@
+PROTECTIVE_STOPS
+
+CVX: STOP_LOSS @ $161.50
+- Current price: ~$168.84
+- Profit protection: Locks in +4.35% gain
+- Risk management: Trail stop if momentum continues

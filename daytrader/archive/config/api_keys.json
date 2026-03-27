@@ -1,0 +1,15 @@
+{
+  "binance": {
+    "api_key": "YOUR_BINANCE_API_KEY",
+    "api_secret": "YOUR_BINANCE_API_SECRET",
+    "testnet": true
+  },
+  "alpaca": {
+    "api_key": "YOUR_ALPACA_API_KEY",
+    "api_secret": "YOUR_ALPACA_API_SECRET",
+    "paper": true
+  },
+  "discord": {
+    "webhook_url": "YOUR_DISCORD_WEBHOOK_URL"
+  }
+}

@@ -1,0 +1,3005 @@
+[
+  {
+    "timestamp": "2026-03-26T01:43:43.958663",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T01:48:40.619526",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T01:54:24.905568",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T02:27:32.051352",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T02:32:53.206451",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T02:48:30.831454",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T02:53:26.939806",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T02:57:33.932291",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T03:02:45.493641",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T03:08:06.063536",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T03:13:56.127783",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T03:18:44.181116",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T03:22:33.892108",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T03:27:31.983477",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T03:32:35.390529",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T03:37:33.992642",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T03:42:33.393141",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T03:47:37.348998",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T03:52:38.019561",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T03:57:35.820402",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T04:02:33.282246",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T04:07:33.270303",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T04:12:32.687882",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T04:17:33.097504",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T04:22:33.212934",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T04:27:37.181259",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T04:32:32.854809",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T04:38:05.763796",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T04:42:32.780958",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T04:47:33.001026",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T04:53:22.903849",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T04:57:44.563065",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T05:02:34.560816",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T05:07:38.139081",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T05:12:32.997289",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T05:17:32.880741",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T05:22:33.154167",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T05:27:33.195410",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T05:32:41.310527",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T05:37:35.429171",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T05:42:34.713356",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T05:47:33.792932",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T05:52:32.117819",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T05:58:11.565050",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T06:02:35.419208",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T06:07:32.951850",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T06:12:56.225544",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T06:17:36.793271",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T06:23:11.093322",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T06:27:32.755823",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T06:32:36.575270",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T06:37:33.090062",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T06:42:33.515184",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T06:48:00.268490",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T06:53:11.006561",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T06:57:32.809165",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T07:02:33.287833",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T07:09:11.439574",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T07:12:41.171112",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T07:17:33.801277",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T07:22:34.416773",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T07:27:33.414402",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T07:32:33.096310",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T07:37:32.738790",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T07:42:34.287798",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T07:47:51.480580",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T07:53:38.905734",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T07:58:40.736653",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T08:03:51.088816",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T08:08:42.046905",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T08:14:13.184246",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T08:36:06.795680",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T08:40:42.085724",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T08:45:55.942914",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T08:50:57.783587",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T08:55:41.196205",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T09:01:23.463925",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T09:06:14.873047",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T09:11:16.632228",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T09:16:07.097944",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T09:22:04.202212",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T09:26:12.659515",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T09:31:11.290532",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T09:36:11.186823",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T09:41:07.353995",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T09:46:18.449956",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T09:51:41.610492",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T09:56:13.620342",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T10:02:29.048647",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T10:35:27.417723",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T10:40:11.140914",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T10:45:07.459644",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T10:50:11.095269",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T10:55:09.008134",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T11:00:48.044531",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T11:10:22.348304",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T11:10:31.575348",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T11:15:14.684779",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T11:20:16.802010",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T11:25:06.329752",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T11:30:06.354014",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T11:35:06.554908",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T11:40:49.797559",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T11:45:06.206902",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T11:50:32.408113",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T11:55:11.086706",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T12:01:20.286934",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T12:06:55.745888",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T12:10:14.045435",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T12:15:05.533734",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T12:20:17.390522",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T12:25:05.391927",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T12:30:05.255494",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T12:35:09.100406",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T12:40:08.352859",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T12:45:05.799259",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T12:50:05.465629",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T12:55:05.980135",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T13:00:06.460688",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T13:05:12.345845",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T13:10:08.359132",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T13:15:07.814891",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T13:20:05.759094",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T13:25:09.083303",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T13:30:10.933585",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T13:35:06.597482",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T13:40:20.623754",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T13:45:06.579624",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T13:50:22.094398",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T13:55:06.938014",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T14:00:07.104171",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T14:05:06.678280",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T14:10:05.450579",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T14:15:17.146142",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T14:20:10.759101",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T14:25:18.292058",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T14:30:29.644262",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T14:35:06.086632",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T14:40:06.502930",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T14:45:17.117761",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T14:50:05.718332",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T14:55:05.847239",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T15:00:11.063432",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T15:00:50.849707",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T15:10:08.177992",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T15:15:07.993031",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T15:20:06.268601",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T15:25:06.148455",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T15:30:05.924871",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T15:35:09.069099",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T15:40:11.167052",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T15:45:21.968791",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T15:50:05.905173",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T15:55:07.178001",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T16:00:07.353284",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T16:05:05.750202",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T16:10:08.601984",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T16:20:23.804245",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T16:25:20.990126",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T16:30:11.535352",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T16:35:05.491974",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T16:40:08.484855",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T16:40:28.813121",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T16:40:43.889540",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T16:40:49.688589",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T16:45:11.226767",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T16:50:09.216239",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T16:55:05.605634",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T17:00:11.167567",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T17:05:05.440234",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T17:10:06.817742",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T17:15:07.384445",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T17:20:11.590251",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T17:25:07.152211",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T17:30:25.362740",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T17:35:06.822741",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T17:40:08.624683",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T17:45:05.531898",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T17:50:05.962679",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T17:55:05.954208",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T18:00:14.597225",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T18:05:07.693176",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T18:10:09.800607",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T18:15:05.435813",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T18:20:05.736967",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T18:25:07.482015",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T18:30:08.776932",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T18:35:06.257241",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T18:40:06.249582",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T18:45:05.444173",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T18:50:06.313015",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T18:55:05.479820",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T19:00:06.670060",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T19:05:08.497059",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T19:10:05.477064",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T19:15:07.877164",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T19:20:06.049012",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T19:25:06.062449",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T19:30:05.510769",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T19:35:13.336200",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T19:46:23.583757",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T19:57:22.509930",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T20:02:27.179515",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T20:07:15.582477",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T20:12:49.195471",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T20:17:06.760352",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T20:22:06.246577",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T20:27:05.736633",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T20:32:09.628048",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T20:37:06.116333",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T20:42:08.560258",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T20:47:07.638324",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T20:52:06.375496",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T20:57:08.412340",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T21:02:05.888152",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T21:07:15.713437",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T21:12:06.391430",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T21:17:05.547626",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T21:22:08.482282",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T21:27:05.456565",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T21:32:08.291275",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T21:37:06.504212",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T21:42:10.892432",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T21:47:13.735780",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T21:52:06.471800",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T21:57:11.483340",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T22:02:05.938424",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T22:07:12.887544",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T22:17:10.316686",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T22:22:06.852302",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T22:27:06.502682",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T22:32:05.655721",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T22:37:06.433865",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T22:42:06.540173",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T22:47:08.308844",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T22:52:05.205598",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T22:57:14.481093",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T23:02:08.616789",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T23:07:11.850701",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T23:12:07.463567",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T23:17:06.088265",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T23:22:23.757078",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T23:27:06.090949",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T23:32:08.061954",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T23:37:07.989890",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T23:42:10.864594",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T23:47:13.110823",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T23:52:06.563416",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-26T23:57:07.888802",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T00:02:09.429520",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T00:12:10.179681",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T00:17:06.689697",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T00:22:10.886097",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T00:27:05.930559",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T00:32:05.437624",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T00:37:07.875616",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T00:42:22.159028",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T00:42:30.469060",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T00:47:09.057988",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T00:52:06.782891",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T00:57:10.799417",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T01:02:21.639607",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T01:07:09.567755",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T01:12:07.872044",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T01:17:16.411351",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T01:22:07.934082",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T01:27:06.832327",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T01:32:06.218117",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T01:37:07.633110",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T01:42:07.989963",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T01:47:07.348661",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T01:52:08.115648",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T01:57:06.028386",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T02:02:06.262993",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T02:07:09.900804",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T02:12:16.923259",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T02:17:08.041525",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T02:22:07.377128",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T02:27:09.050481",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T02:32:11.117704",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T02:37:06.115074",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T02:42:11.329503",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T02:47:05.823767",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T02:52:14.947704",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T02:57:09.917351",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T03:02:24.262720",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T03:07:06.535151",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T03:12:37.490346",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T03:17:06.996154",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T03:22:11.168350",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T03:28:23.932506",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T03:32:09.971941",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T03:37:06.237859",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T03:42:22.414754",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T03:47:18.290818",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T03:52:07.897548",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T03:57:08.952269",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T04:02:09.040410",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T04:07:13.313545",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T04:12:07.987150",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T04:17:08.145322",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T04:22:05.946372",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T04:27:06.292220",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T04:32:20.093967",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T04:37:14.688743",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T04:42:17.437486",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T04:47:11.536548",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T04:52:08.133746",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T04:57:15.408592",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T05:02:06.791781",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T05:07:09.303149",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T05:17:05.649300",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T05:22:35.453976",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T05:27:06.889057",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T05:32:08.519373",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T05:37:07.559645",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T05:42:09.661441",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T05:47:07.596087",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T05:52:08.999014",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T05:57:15.488678",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T06:02:06.196057",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T06:07:08.227051",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T06:12:22.317677",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T06:17:22.770265",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T06:22:08.080134",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T06:27:20.586307",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T06:32:36.865201",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T06:37:10.271188",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T06:42:08.336834",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T06:47:26.724775",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T06:52:13.642110",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T06:57:05.575509",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T07:02:11.135289",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T07:07:17.587888",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T07:12:22.530676",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T07:17:15.718150",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T07:22:06.547523",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T07:27:29.844113",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T07:32:17.468070",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T07:37:11.616514",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T07:42:11.231060",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T07:47:40.801106",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T07:52:11.163214",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T08:02:15.799980",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T08:07:27.580670",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T08:13:03.861174",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T08:17:53.857826",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T08:22:17.589319",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T08:28:22.255923",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T08:32:12.505246",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T08:37:45.266821",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T08:42:32.023829",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T08:47:19.778552",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T08:52:47.101193",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T08:57:09.043691",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T09:02:11.201018",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T09:07:23.255365",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T09:13:35.095697",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T09:17:06.929660",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T09:22:17.786200",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T09:27:12.540084",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T09:32:06.859658",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T09:37:13.480247",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T09:42:06.748198",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T09:47:15.473621",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T09:52:30.432889",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T09:57:28.615246",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T10:02:37.990755",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T10:13:17.327704",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T10:17:07.721936",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T10:24:09.172032",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T10:29:28.062589",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T10:34:13.670701",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T10:39:07.731092",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T10:44:07.291754",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T10:49:07.168458",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T10:54:36.921551",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T10:59:25.501037",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T11:04:58.961928",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T11:09:41.231801",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T11:14:17.516639",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T11:25:18.920664",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T11:29:30.101631",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T11:34:06.024380",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T11:39:11.786035",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T11:44:42.620017",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T11:49:27.760598",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T11:54:31.782415",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T11:55:58.083130",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T11:59:06.392026",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:04:16.469925",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:10:21.644338",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:15:36.266953",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:19:34.168165",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:24:08.593851",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:29:11.157293",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:34:56.548061",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:39:07.351055",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:44:12.558467",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:49:07.156006",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:54:08.576103",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T12:59:26.355803",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T13:04:08.700086",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T13:09:21.836043",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T13:14:32.857610",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T13:19:14.327273",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T13:24:07.404518",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T13:29:13.917185",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T13:34:11.364312",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T13:39:08.546990",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T13:44:09.815638",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T13:49:08.279022",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T13:54:23.383180",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T13:59:09.080656",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T14:04:09.859282",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T14:09:58.085188",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T14:14:18.841812",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T14:19:51.330993",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T14:24:37.750731",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T14:29:20.558481",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T14:34:22.950854",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T14:39:11.133684",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T14:44:12.866353",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T14:49:07.672219",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T14:54:08.078472",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T14:59:07.947831",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T15:04:11.052778",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T15:10:37.248668",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  },
+  {
+    "timestamp": "2026-03-27T15:15:39.536955",
+    "result": {
+      "type": "error",
+      "message": "Failed to get torrents: Not authenticated with qBittorrent"
+    }
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "order_id": "SELL_DOGE_001", 
+  "symbol": "DOGEUSD",
+  "side": "SELL",
+  "type": "MARKET",
+  "quantity": "ALL",
+  "reason": "Position limit reduction - meme coin risk",
+  "timestamp": "2026-03-22T09:05:10Z"
+}

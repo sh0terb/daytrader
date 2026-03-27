@@ -1,0 +1,17 @@
+{
+  "command": "plan",
+  "description": "Review the current task management system",
+  "repo_path": "/home/sh0ter/.openclaw/workspace",
+  "branch_name": "",
+  "opencode_session_id": "ses_2e878af80ffee286Sl7e9aTkDf",
+  "discord_channel": "tech-dev",
+  "discord_thread": "",
+  "task_id": "acp-1774216237",
+  "created_at": "2026-03-22T21:50:37.256236+00:00",
+  "updated_at": "2026-03-22T21:50:54.736783+00:00",
+  "status": "completed",
+  "dev_agent_sessions": [],
+  "qa_session_id": null,
+  "pr_url": null,
+  "plan": "## Summary\nThis implementation plan covers the comprehensive review and standardization of the workspace'''s file-based task management system. We will audit the existing structures, introduce a formal tagging and state-tracking convention, and establish an archiving protocol to ensure the agent maintains context efficiently without being overwhelmed by completed or stale tasks. \n\n## Files to Modify\n* `/home/sh0ter/.openclaw/workspace/tasks/tasks.md`: Restructure to use a standardized markdown table or strict checklist format including attributes for Task ID, Status (Pending, In Progress, Blocked, Completed), Priority, and Context Links.\n* `/home/sh0ter/.openclaw/workspace/tasks/focus.md`: Update the structure to act as a dynamic, short-term view that strictly references active Task IDs from `tasks.md` rather than duplicating extensive task details.\n* `/home/sh0ter/.openclaw/workspace/AGENTS.md`: Update the \"Context Recovery\" and \"Every Session\" sections to document the new standardized task lifecycle rules so the agent knows exactly how to read and update task states.\n\n## New Files\n* `/home/sh0ter/.openclaw/workspace/tasks/task_management_review_report.md`: A detailed report documenting the findings of the review, bottlenecks identified in the current system, and the rationale for the new structural changes.\n* `/home/sh0ter/.openclaw/workspace/tasks/archive.md`: A new destination file for completed, obsolete, or cancelled tasks, ensuring `tasks.md` remains lightweight and only contains actionable or upcoming items.\n\n## Dependencies\n* No new external packages, libraries, or services are required. This is purely a structural and organizational update leveraging standard Markdown format and file I/O operations.\n\n## Risk Assessment\n**Level:** Low\n**Rationale:** The proposed changes modify plain text and markdown files utilized for internal agent organization. There is no impact on external application code or deployment pipelines. The primary minor risk is a temporary desynchronization of the agent'''s context if the new task format is too complex to parse cleanly, which can be mitigated by keeping the markdown syntax simple and strictly formatted.\n\n## Suggested Test Cases\n1. **Task Creation Validation:** Verify that a newly appended task in `tasks.md` adheres to the standardized formatting (e.g., contains correct metadata like priority and status tags).\n2. **Focus Synchronization Test:** Ensure that updating a task to \"In Progress\" in `tasks.md` correctly prompts the agent (in a simulated run) to reflect this update in `focus.md`.\n3. **Archival Process Test:** Verify that transferring a \"Completed\" task from `tasks.md` to `archive.md` preserves all original task data and successfully removes it from the active list.\n4. **Agent Context Read Test:** Simulate an agent context-recovery boot sequence to confirm it can accurately list the top 3 highest priority tasks by reading the newly formatted `tasks.md` and `focus.md` files."
+}

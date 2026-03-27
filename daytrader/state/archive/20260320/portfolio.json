@@ -1,0 +1,38 @@
+{
+  "cash_usd": 10,
+  "positions": {
+    "SOL": {
+      "amount": 0.2667,
+      "entry_price_usd": 150,
+      "current_price_usd": 155,
+      "value_usd": 41.34,
+      "pnl_pct": 3.33
+    },
+    "WIF": {
+      "amount": 16.67,
+      "entry_price_usd": 1.20,
+      "current_price_usd": 1.35,
+      "value_usd": 22.50,
+      "pnl_pct": 12.5
+    },
+    "BONK": {
+      "amount": 750000,
+      "entry_price_usd": 0.00002,
+      "current_price_usd": 0.000025,
+      "value_usd": 18.75,
+      "pnl_pct": 25
+    },
+    "PEPE": {
+      "amount": 1875000,
+      "entry_price_usd": 0.000008,
+      "current_price_usd": 0.000009,
+      "value_usd": 16.88,
+      "pnl_pct": 12.5
+    }
+  },
+  "total_value_usd": 109.47,
+  "pnl_pct": 9.47,
+  "trades_count": 4,
+  "last_update": "2025-03-24T12:00:00Z",
+  "notes": "Opened positions in SOL, WIF, BONK, PEPE. Strong momentum in meme coins. Portfolio up ~9.5% on initial entries."
+}

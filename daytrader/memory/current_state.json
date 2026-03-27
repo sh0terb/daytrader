@@ -1,0 +1,51 @@
+{
+  "account": {
+    "equity": 849.52,
+    "buyingPower": 327.03,
+    "cash": 327.03,
+    "portfolioValue": 522.49,
+    "dayChange": -18.47,
+    "dayChangePercent": -2.13
+  },
+  "circuitBreaker": {
+    "status": "GREEN",
+    "dailyLossLimit": 150.00,
+    "dailyLossUsed": 18.47,
+    "dailyLossRemaining": 131.53,
+    "maxPositionSize": 127.43,
+    "maxPositions": 10
+  },
+  "marketConditions": {
+    "mode": "DEFEND_ONLY",
+    "sentiment": "BEARISH",
+    "volatility": "HIGH",
+    "trend": "DOWNTREND",
+    "marketPhase": "OVERSOLD_BOUNCE_PENDING"
+  },
+  "positions": {
+    "open": 8,
+    "crypto": 5,
+    "stocks": 2,
+    "options": 1,
+    "totalUnrealizedPL": -67.15,
+    "totalUnrealizedPLPercent": -11.38
+  },
+  "orders": {
+    "pending": 3,
+    "filled_today": 0,
+    "cancelled_today": 0
+  },
+  "tradingDay": {
+    "date": "2026-03-26",
+    "session": "PREMARKET",
+    "tradesExecuted": 0,
+    "realizedPL": 0.00
+  },
+  "lastSync": "2026-03-26T12:45:00Z",
+  "systemStatus": "ACTIVE",
+  "warnings": [
+    "Option position F260327C00010500 expires today (2026-03-27)",
+    "Market in DEFEND_ONLY mode - no new positions recommended",
+    "Portfolio down -11.38% - consider risk reduction"
+  ]
+}

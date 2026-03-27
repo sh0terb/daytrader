@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-03-23T12:55:00+00:00",
+  "activities": [
+    {
+      "type": "trade",
+      "action": "sell",
+      "symbol": "F260327C00010500",
+      "quantity": 1,
+      "price": 0.77,
+      "timestamp": "2026-03-23T12:55:00+00:00",
+      "realized_pnl": -49
+    },
+    {
+      "type": "trade",
+      "action": "sell",
+      "symbol": "MSFT",
+      "quantity": 0.25,
+      "price": 381.87,
+      "timestamp": "2026-03-23T12:55:00+00:00",
+      "realized_pnl": -4.175
+    },
+    {
+      "type": "trade",
+      "action": "sell",
+      "symbol": "SMCI",
+      "quantity": 3.649704,
+      "price": 20.53,
+      "timestamp": "2026-03-23T12:55:00+00:00",
+      "realized_pnl": -7.083236
+    },
+    {
+      "type": "trade",
+      "action": "sell",
+      "symbol": "NFLX",
+      "quantity": 0.062644,
+      "price": 91.82,
+      "timestamp": "2026-03-23T12:55:00+00:00",
+      "realized_pnl": -0.203468
+    }
+  ]
+}

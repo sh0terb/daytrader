@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-03-19T17:15:00Z",
+  "circuit_breaker": "GREEN",
+  "signals": [
+    {
+      "symbol": "WIF",
+      "action": "BUY",
+      "confidence": 85,
+      "reasoning": "Strong bullish momentum with increasing social sentiment and positive technical indicators. Risk-adjusted entry point favorable.",
+      "position_size_usd": 40,
+      "stop_loss_pct": 5,
+      "take_profit_pct": 15
+    },
+    {
+      "symbol": "PEPE",
+      "action": "BUY", 
+      "confidence": 75,
+      "reasoning": "Technical breakout pattern detected. Volume surge indicates potential upward movement.",
+      "position_size_usd": 40,
+      "stop_loss_pct": 5,
+      "take_profit_pct": 15
+    }
+  ],
+  "portfolio_summary": {
+    "total_value": 100.08,
+    "cash_available": 80,
+    "positions": 2
+  }
+}

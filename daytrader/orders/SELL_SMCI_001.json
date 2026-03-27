@@ -1,0 +1,9 @@
+{
+  "order_id": "SELL_SMCI_001",
+  "symbol": "SMCI",
+  "side": "SELL",
+  "type": "MARKET",
+  "quantity": "1.0",
+  "reason": "STOP_LOSS: Position reached -12.3% loss threshold. Exiting to prevent further losses.",
+  "timestamp": "2026-03-22T16:35:00Z"
+}

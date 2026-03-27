@@ -1,0 +1,93 @@
+# Trigger Analysis Summary - 2026-03-26 15:30 UTC
+
+## Analysis Overview
+- **File Analyzed**: triggers.json (11 triggers, timestamp: 2026-03-26T15:20:00Z)
+- **Action Taken**: Updated existing signals with latest market data
+- **Signals Updated**: 7 crypto signals + 6 stock signals
+- **Status**: All signals in PENDING_EXECUTION state
+
+## Key Findings
+
+### Crypto Signals (Priority Order)
+1. **BTC** - BUY @ $69,500 (25% size, Confidence: 85%)
+   - Entry: $69,500 | TP: $72,000 | SL: $66,500
+   - Reasoning: Institutional accumulation, ETF inflows positive, weekly MACD bullish
+
+2. **ETH** - BUY @ $3,600 (22% size, Confidence: 82%)
+   - Entry: $3,600 | TP: $3,850 | SL: $3,450
+   - Reasoning: ETH/BTC ratio strengthening, adding to existing position
+
+3. **LINK** - BUY @ $17.20 (18% size, Confidence: 76%)
+   - Entry: $17.20 | TP: $18.50 | SL: $16.20
+   - Reasoning: Oracle demand increasing, CCIP adoption growing
+
+4. **SOL** - BUY @ $175.0 (20% size, Confidence: 75%)
+   - Entry: $175.0 | TP: $195.0 | SL: $168.0
+   - Reasoning: Ecosystem growth, network activity strong
+
+5. **ADA** - BUY @ $0.65 (15% size, Confidence: 73%)
+   - Entry: $0.65 | TP: $0.72 | SL: $0.62
+   - Reasoning: Development activity high, staking participation strong
+
+6. **UNI** - BUY @ $11.50 (12% size, Confidence: 72%)
+   - Entry: $11.50 | TP: $12.80 | SL: $11.20
+   - Reasoning: DEX volume recovering, DeFi revival play
+
+7. **AVAX** - BUY @ $38.0 (14% size, Confidence: 70%)
+   - Entry: $38.0 | TP: $42.5 | SL: $36.0
+   - Reasoning: Subnet adoption increasing, gaming/RWA narrative
+
+### Stock Signals (Priority Order)
+1. **IWM** - LONG @ $232.45 (25% size, Confidence: 75%)
+   - Entry: $232.45 | TP: $236.20 | SL: $230.80
+   - Reasoning: Russell 2000 strength, small caps leading pre-market
+
+2. **NVDA** - SHORT @ $880 (10% size, Confidence: 78%)
+   - Entry: $880 | TP: $840 | SL: $905
+   - Reasoning: Overbought (RSI > 85), exhaustion near 900 resistance
+
+3. **AAPL** - LONG @ $172.0 (12% size, Confidence: 75%)
+   - Entry: $172.0 | TP: $178.0 | SL: $168.0
+   - Reasoning: Post-earnings consolidation, institutional buying
+
+4. **TSLA** - SHORT @ $248.0 (8% size, Confidence: 73%)
+   - Entry: $248.0 | TP: $230.0 | SL: $258.0
+   - Reasoning: Delivery numbers disappointment, breaking below 250 support
+
+5. **AMZN** - LONG @ $155.5 (10% size, Confidence: 71%)
+   - Entry: $155.5 | TP: $162.0 | SL: $151.0
+   - Reasoning: Cloud growth acceleration, technical breakout
+
+6. **NFLX** - SHORT @ $445.0 (7% size, Confidence: 68%)
+   - Entry: $445.0 | TP: $425.0 | SL: $455.0
+   - Reasoning: Subscriber growth concerns, bearish RSI divergence
+
+## Portfolio Constraints
+- **Cash Available**: $135.84 (CRITICAL - severely limited)
+- **Open Positions**: 6/10 maximum slots used
+- **Available Slots**: 4 positions
+- **Daily P&L**: -$10.81 (-1.26%)
+- **Circuit Breaker**: GREEN (trading allowed)
+
+## Critical Issues
+1. **Insufficient Capital**: Only $135.84 available, cannot execute most signals
+2. **Position Sizing**: Most signals require $500+ minimum
+3. **Priority Conflict**: High-conviction signals cannot be executed
+
+## Recommended Actions
+1. **Immediate**: Close underperforming positions to free capital
+2. **Priority Execution**: When capital available, execute in order:
+   - Crypto: BTC → ETH → LINK
+   - Stocks: IWM → NVDA
+3. **Monitor**: Watch for circuit breaker status changes
+4. **Review**: Reassess position sizes if capital remains constrained
+
+## Files Updated
+- `/home/sh0ter/.openclaw/workspace/daytrader/state/crypto_signals.json` (7 signals)
+- `/home/sh0ter/.openclaw/workspace/daytrader/state/stock_signals.json` (6 signals)
+
+## Next Steps
+1. Alert executor about capital constraints
+2. Monitor portfolio for position closure opportunities
+3. Await sufficient capital for signal execution
+4. Continue monitoring triggers for new opportunities

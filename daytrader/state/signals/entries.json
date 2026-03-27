@@ -1,0 +1,34 @@
+[
+  {
+    "ticker": "SOLUSD",
+    "signal": "ENTRY",
+    "momentum_15m": 0.85,
+    "timestamp": "2024-12-19T10:30:00Z",
+    "confidence": 0.78,
+    "reason": "Strong upward momentum on 15m timeframe, volume confirmation"
+  },
+  {
+    "ticker": "AVAXUSD",
+    "signal": "ENTRY",
+    "momentum_15m": 0.72,
+    "timestamp": "2024-12-19T10:30:00Z",
+    "confidence": 0.71,
+    "reason": "Momentum breakout above 0.5% threshold, trend alignment"
+  },
+  {
+    "ticker": "LINKUSD",
+    "signal": "ENTRY",
+    "momentum_15m": 0.63,
+    "timestamp": "2024-12-19T10:30:00Z",
+    "confidence": 0.68,
+    "reason": "Positive momentum with increasing volume"
+  },
+  {
+    "ticker": "MATICUSD",
+    "signal": "ENTRY",
+    "momentum_15m": 0.58,
+    "timestamp": "2024-12-19T10:30:00Z",
+    "confidence": 0.65,
+    "reason": "Momentum building, approaching key resistance"
+  }
+]

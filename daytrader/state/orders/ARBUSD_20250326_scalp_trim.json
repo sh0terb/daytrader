@@ -1,0 +1,15 @@
+{
+  "order_id": "arb_scalp_trim_20250326_0700",
+  "timestamp": "2025-03-26T07:00:00Z",
+  "symbol": "ARBUSD",
+  "action": "SELL",
+  "order_type": "LIMIT",
+  "quantity": 522,
+  "price": 0.096731,
+  "direction": "LONG",
+  "reason": "SCALP_TRIM: +3.51% unrealized, strong 15m momentum (0.41). Sell 50% to free cash and position slot. Defensive posture with low cash ($135) and max positions.",
+  "stop_loss": null,
+  "take_profit": null,
+  "status": "PENDING",
+  "source": "crypto_signals"
+}

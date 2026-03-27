@@ -1,0 +1,69 @@
+{
+  "timestamp": "2026-03-12T12:20:02Z",
+  "market_status": "OVERNIGHT",
+  "circuit_breaker_tier": "GREEN",
+  "signals": [],
+  "exits": [],
+  "position_actions": [
+    {
+      "symbol": "ARBUSD",
+      "action": "HOLD",
+      "reason": "Position +1.65%, momentum neutral, no exit signal"
+    },
+    {
+      "symbol": "CVX",
+      "action": "HOLD",
+      "reason": "Position +1.75%, stock market closed overnight"
+    },
+    {
+      "symbol": "DOTUSD",
+      "action": "HOLD",
+      "reason": "Position +4.35%, very small size, momentum neutral"
+    },
+    {
+      "symbol": "ETHUSD",
+      "action": "HOLD",
+      "reason": "Position +0.63%, 15m=+0.01%, 1h=+0.24% positive momentum"
+    },
+    {
+      "symbol": "SOLUSD",
+      "action": "HOLD",
+      "reason": "Position +1.08%, 15m=-0.07% not below -0.5% threshold"
+    }
+  ],
+  "watchlist_analysis": {
+    "BTCUSD": {
+      "momentum_15m": -0.09,
+      "momentum_1h": 0.05,
+      "signal": "NEUTRAL",
+      "notes": "15m slightly negative, 1h slightly positive - mixed signals"
+    },
+    "DOGEUSD": {
+      "momentum_15m": -0.15,
+      "momentum_1h": -0.23,
+      "signal": "AVOID",
+      "notes": "Both timeframes negative momentum"
+    },
+    "ETHUSD": {
+      "momentum_15m": 0.01,
+      "momentum_1h": 0.24,
+      "signal": "HELD",
+      "notes": "Already in position"
+    },
+    "SOLUSD": {
+      "momentum_15m": -0.07,
+      "momentum_1h": 0.18,
+      "signal": "HELD",
+      "notes": "Already in position"
+    }
+  },
+  "summary": {
+    "total_positions": 5,
+    "total_pnl": 0.494435,
+    "total_pnl_pct": 0.5,
+    "new_buys": 0,
+    "exits_triggered": 0,
+    "cash_available": 59.08,
+    "buying_power": 59.08
+  }
+}

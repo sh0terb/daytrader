@@ -1,0 +1,86 @@
+{
+  "timestamp": "2026-03-23T12:55:00+00:00",
+  "total_crypto_value": 104.265908,
+  "positions": [
+    {
+      "symbol": "BONKUSD",
+      "quantity": 3544308.243408844,
+      "current_price": 5.77e-06,
+      "market_value": 20.592431
+    },
+    {
+      "symbol": "DOGEUSD",
+      "quantity": 1.0679e-05,
+      "current_price": 0.0914579,
+      "market_value": 1e-06
+    },
+    {
+      "symbol": "ETHUSD",
+      "quantity": 0.005041365,
+      "current_price": 2087.595,
+      "market_value": 10.510591
+    },
+    {
+      "symbol": "LINKUSD",
+      "quantity": 0.00074606,
+      "current_price": 8.85,
+      "market_value": 0.006585
+    },
+    {
+      "symbol": "LTCUSD",
+      "quantity": 1.26233625,
+      "current_price": 54.647,
+      "market_value": 68.204028
+    },
+    {
+      "symbol": "PEPEUSD",
+      "quantity": 1270000,
+      "current_price": 1.27e-08,
+      "market_value": 0.016129
+    },
+    {
+      "symbol": "SHIBUSD",
+      "quantity": 100000,
+      "current_price": 1.97e-08,
+      "market_value": 0.00197
+    },
+    {
+      "symbol": "SOLUSD",
+      "quantity": 0.033,
+      "current_price": 97.09,
+      "market_value": 3.204
+    },
+    {
+      "symbol": "XRPUSD",
+      "quantity": 1.0001,
+      "current_price": 1.7301,
+      "market_value": 1.730173
+    }
+  ],
+  "by_category": {
+    "major": {
+      "value": 82.648792,
+      "percentage": 79.27,
+      "assets": ["ETHUSD", "LTCUSD", "SOLUSD", "XRPUSD"]
+    },
+    "meme": {
+      "value": 20.61053,
+      "percentage": 19.77,
+      "assets": ["BONKUSD", "DOGEUSD", "PEPEUSD", "SHIBUSD"]
+    },
+    "defi": {
+      "value": 0.006585,
+      "percentage": 0.01,
+      "assets": ["LINKUSD"]
+    }
+  },
+  "summary": {
+    "total_positions": 9,
+    "avg_position_size": 11.585101,
+    "largest_position": {
+      "symbol": "LTCUSD",
+      "value": 68.204028,
+      "percentage": 65.41
+    }
+  }
+}

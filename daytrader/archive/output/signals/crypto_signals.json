@@ -1,0 +1,43 @@
+{
+  "timestamp": "2025-01-12T00:00:00Z",
+  "signals": [
+    {
+      "asset": "BTC/USD",
+      "direction": "LONG",
+      "entry_price": 94500,
+      "target_price": 102000,
+      "stop_loss": 92000,
+      "confidence": 0.75,
+      "rationale": "Strong momentum with ETF inflows, institutional accumulation, bullish market structure. Key support at 92K holding.",
+      "timeframe": "1-2 weeks",
+      "risk_reward": "2.7:1"
+    },
+    {
+      "asset": "ETH/USD",
+      "direction": "LONG",
+      "entry_price": 3200,
+      "target_price": 3800,
+      "stop_loss": 3000,
+      "confidence": 0.72,
+      "rationale": "ETH ETF anticipation, DeFi activity increasing, ETH/BTC ratio showing strength. Major support at 3000.",
+      "timeframe": "1-3 weeks",
+      "risk_reward": "3:1"
+    },
+    {
+      "asset": "SOL/USD",
+      "direction": "LONG",
+      "entry_price": 195,
+      "target_price": 240,
+      "stop_loss": 180,
+      "confidence": 0.70,
+      "rationale": "Solana ecosystem growth, DEX volume leader, strong technical structure. Risk: network congestion.",
+      "timeframe": "1-2 weeks",
+      "risk_reward": "3:1"
+    }
+  ],
+  "market_bias": "BULLISH",
+  "key_levels": {
+    "BTC": {"support": [92000, 88000], "resistance": [100000, 105000]},
+    "ETH": {"support": [3000, 2800], "resistance": [3500, 4000]}
+  }
+}

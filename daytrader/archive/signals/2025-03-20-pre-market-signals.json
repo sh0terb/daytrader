@@ -1,0 +1,100 @@
+{
+  "timestamp": "2025-03-20T09:00:00Z",
+  "strategy": "pre_market_momentum",
+  "market_regime": "bullish_with_volatility",
+  "signals": [
+    {
+      "symbol": "MARA",
+      "action": "BUY",
+      "confidence": 0.85,
+      "entry_price": 4.10,
+      "stop_loss": 3.85,
+      "take_profit": 4.75,
+      "position_size": 15000,
+      "reasoning": "Bitcoin momentum + Trump crypto strategic reserve announcement. Strong pre-market volume. Momentum_15m: +0.8%, Momentum_1h: +1.2%",
+      "technical_levels": {
+        "support": 3.90,
+        "resistance": 4.50,
+        "atr": 0.25
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "action": "BUY", 
+      "confidence": 0.85,
+      "entry_price": 127.50,
+      "stop_loss": 125.00,
+      "take_profit": 135.00,
+      "position_size": 20000,
+      "reasoning": "AI chip demand surge. Strong fundamentals with pre-market momentum. Momentum_15m: +0.4%, Momentum_1h: +0.8%",
+      "technical_levels": {
+        "support": 126.00,
+        "resistance": 130.00,
+        "atr": 2.50
+      }
+    },
+    {
+      "symbol": "COIN",
+      "action": "BUY",
+      "confidence": 0.80,
+      "entry_price": 265.00,
+      "stop_loss": 255.00,
+      "take_profit": 290.00,
+      "position_size": 15000,
+      "reasoning": "Crypto strategic reserve announcement direct beneficiary. High beta to crypto. Momentum_15m: +0.3%, Momentum_1h: +0.6%",
+      "technical_levels": {
+        "support": 260.00,
+        "resistance": 275.00,
+        "atr": 8.00
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "action": "BUY",
+      "confidence": 0.75,
+      "entry_price": 232.00,
+      "stop_loss": 228.50,
+      "take_profit": 240.00,
+      "position_size": 15000,
+      "reasoning": "Positive earnings reaction. Strong brand momentum. Momentum_15m: +0.1%, Momentum_1h: +0.2%",
+      "technical_levels": {
+        "support": 230.00,
+        "resistance": 235.00,
+        "atr": 2.00
+      }
+    },
+    {
+      "symbol": "TSLA",
+      "action": "BUY",
+      "confidence": 0.70,
+      "entry_price": 302.00,
+      "stop_loss": 295.00,
+      "take_profit": 320.00,
+      "position_size": 10000,
+      "reasoning": "New model launch catalyst. Buying the dip on oversold conditions. Momentum_15m: -0.3%, Momentum_1h: -0.5% (contrarian entry)",
+      "technical_levels": {
+        "support": 300.00,
+        "resistance": 310.00,
+        "atr": 6.00
+      }
+    }
+  ],
+  "market_context": {
+    "sp500_futures": 570.50,
+    "nasdaq_futures": 496.50,
+    "vix": 18.5,
+    "crypto_sentiment": "extremely_bullish",
+    "key_headlines": [
+      "Trump announces crypto strategic reserve including Bitcoin, Ethereum, Solana",
+      "NVDA AI chip demand surge continues",
+      "AAPL positive earnings reaction",
+      "TSLA new model launch event scheduled"
+    ]
+  },
+  "risk_management": {
+    "max_position_size": 20000,
+    "total_risk_per_trade": 0.02,
+    "portfolio_heat": 0.75,
+    "cash_reserve": 5000
+  }
+}

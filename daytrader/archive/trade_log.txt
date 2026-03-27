@@ -1,0 +1,41 @@
+========================================================
+ AUTONOMOUS TAKE-PROFIT EXECUTION - SOL/USD
+========================================================
+Timestamp: 2026-03-05T09:34:02EST
+Rule: Position > TP + 1% → SELL 25%
+Trigger: SOL PnL +6.07% > TP 5% + Buffer 1%
+
+SOL Position Details:
+- Entry Price: $86.09
+- Current Price: $91.31
+- Position PnL: +6.07%
+- Position Value: $5.28
+
+Execution:
+- SELL 25% of SOL position
+- Quantity to sell: 0.01445 SOL
+- Quantity remaining: 0.04337 SOL
+- Estimated proceeds: $1.32
+
+Status: EXECUTING...
+========================================================
+[2026-03-06T01:56:32-05:00] EXECUTED: SIG-ETH-20260306-065102 | SELL 0.001844294 ETHUSD | Reason: Position exceeds TP + 3% | PnL: +3.14% | Order ID: 8e55186f-5b7e-449a-9903-1a54c62aa5e0
+[2026-03-06T02:13:43-05:00] EXECUTED: SIG-ETH-20260306-070602 | SELL 0.000921 ETHUSD | Reason: Position at TP + 3% (partial exit 50%) | PnL: +3.47% | Order ID: 9b21c18b-14bc-441d-a9a5-62f850b6f034
+[2026-03-06T02:40:48-05:00] BLOCKED: SIG-DOGE-20260306-073900 | DOGEUSD LONG | Reason: Minimum order size $10 required, signal specified $3.15 | Confidence: 72%
+[2026-03-06T02:40:48-05:00] EXECUTED: SIG-SOL-ADD-20260306-073900 | BUY 0.12 SOLUSD @ ~$88.50 | Reason: Scalp add signal, confidence 75% | Order ID: b26fde7d-5e27-4582-acaf-8ae178a1a942
+[2026-03-06T02:45:20-05:00] CANCELLED: 3 duplicate SOL buy limit orders | Reason: Pending orders from unknown source
+[2026-03-06T02:45:20-05:00] DETECTED: DOGEUSD position 285.8 @ $0.09428 | Note: External position, not from executor signal (signal was $0.165 entry)
+[2026-03-06T04:04:00-05:00] DETECTED: AAVEUSD position 0.133 @ $118.40 | Note: Position opened during gap (~1 hour), source unknown
+[2026-03-06T03:51:00-05:00] DETECTED: AAVEUSD position 0.133 @ $118.40 | Note: External position, not from executor signal
+[2026-03-06T03:37:10-05:00] DETECTED: AAVEUSD position 0.133 @ $118.40 | Entry: $118.40 | Current: $118.10 | PnL: -0.25% | Note: New position detected
+[2026-03-06T03:33:00-05:00] DETECTED: AAVEUSD position 0.133 @ $118.40 | P&L: -0.25% | Note: External position detected during heartbeat
+[2026-03-06T03:39:09-05:00] STATUS: AAVEUSD confirmed - 0.133 AAVE @ $118.10 | P&L: -0.25% | BTCUSD: $70,876 (+2.12%) | SOLUSD: $88.55 (+0.67%) | DOGEUSD: $0.094 (-0.51%)
+[2026-03-06T03:41:08-05:00] HEARTBEAT: 5 positions active - AAVEUSD (NEW), BTCUSD (+2.12%), DOGEUSD (-0.51%), SOLUSD (+0.67%), ETHUSD (dust) | Equity: $100.58 | Cash: $32.41
+[2026-03-06T03:47:36-05:00] HEARTBEAT: 5 positions - AAVEUSD (-0.25%), BTCUSD (+2.23%), DOGEUSD (-0.51%), SOLUSD (+0.67%), ETHUSD (dust) | Equity: $100.59 | Cash: $32.41 | No signals executed
+[2026-03-06T04:06:22-05:00] HEARTBEAT: 5 positions - AAVEUSD (-0.42%), BTCUSD (+1.98%), DOGEUSD (-1.27%), SOLUSD (+0.67%), ETHUSD (closed) | Equity: $100.33 | Cash: $32.41 | No signals | DOGEUSD down -1.27%, monitoring
+[2026-03-06T04:09:00-05:00] HEARTBEAT: 5 positions - AAVEUSD (-0.42%), BTCUSD (+1.98%), DOGEUSD (-1.27%), SOLUSD (+0.67%), ETHUSD (dust) | Equity: $100.33 | Cash: $32.41 | No signals | Market: OVERNIGHT
+[2026-03-06T04:15:37.484447] EXECUTED: EXIT-DOGE-20260306-041500 | SELL 285.80 DOGEUSD | Reason: Opportunity cost - DOGE in worst performers, capital redeployed to better opportunities | PnL: -1.27% | Order ID: 45309e9f-0486-401f-93d9-78235ba7f8da
+[2026-03-06T09:17:08.470059+00:00] EXECUTED: EXIT-AAVE-20260306-041500 | SELL 0.132601 AAVEUSD | Reason: Opportunity cost - worst performer, better signals available | PnL: -1.17% | Order ID: da25ce68-925b-476e-bb99-5378a321c029
+[2026-03-07T19:13:46Z] EXECUTOR: DOTUSD SELL 50% executed (order 540e5a90) - stop rule -3% triggered at -3.59%. BTC near stop 0.33% away at 67546 vs stop 67325.
+[2026-03-07T19:17:13Z] HEARTBEAT: 4 positions - BTCUSD (-2.68% ⚠️ NEAR STOP 7,325), DOTUSD (-2.94%, 2.024 remaining), ARBUSD (-0.64%), ETHUSD (dust) | Equity: $98.07 | Cash: $64.18 | No executions this beat | BTC stop distance: 0.33%
+[2026-03-08T00:20:09Z] HEARTBEAT: 3 positions - ARBUSD (-0.64%, $21.42), DOTUSD (-3.81%, $1.46 near-dust), ETHUSD (dust) | BTCUSD: CLOSED (stop-loss) | Equity: $97.95 | Cash: $75.07 | No signals | Market: Saturday overnight crypto

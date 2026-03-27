@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-03-26T11:35:06Z",
+  "status": "MONITORING",
+  "daily_pnl": -10.81,
+  "daily_pnl_pct": -1.26,
+  "portfolio_health": "STABLE",
+  "circuit_breaker_tier": "GREEN",
+  "positions": 9,
+  "max_positions": 10,
+  "notes": "Portfolio within normal parameters. All positions showing small unrealized losses consistent with market volatility. Recent stop-loss on DOGEUSD at -4.2%. RENDER showing short opportunity with negative momentum.",
+  "last_update": "2026-03-26T11:35:06Z"
+}

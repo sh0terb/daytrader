@@ -1,0 +1,14 @@
+[
+  {
+    "timestamp": "2026-03-16T08:25:10.033526+00:00",
+    "type": "SIGNAL_GENERATION",
+    "market_status": "OVERNIGHT",
+    "circuit_breaker": "GREEN",
+    "equity": 101.37,
+    "deployed_percentage": 43.5,
+    "signals_generated": 4,
+    "crypto_signals": ["BONKUSD", "PEPEUSD", "HYPEUSD", "DOGEUSD"],
+    "stock_signals": [],
+    "notes": "Strong memecoin momentum detected. ETH showing negative momentum - monitoring for exit."
+  }
+]

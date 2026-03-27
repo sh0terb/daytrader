@@ -1,0 +1,36 @@
+# Environment files with secrets
+.env
+.env.*
+*.env
+
+# Private keys and certificates
+*.key
+*.pem
+*.crt
+
+# Lock files
+*.lock
+
+# Logs
+logs/
+*.log
+
+# Discord downloads
+discord-downloads/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node modules
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Large files (>100MB, cannot push to GitHub)
+legal/datasets/ny_statutes_dataset.jsonl
+legal/datasets/ny_statutes_dataset.jsonl.zip

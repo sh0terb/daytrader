@@ -1,0 +1,125 @@
+{
+  "timestamp": "2026-03-21T22:19:19-04:00",
+  "plan_id": "PLAN-20260321-221919",
+  "analysis": {
+    "equity": 850.74,
+    "cash": 265.72,
+    "buying_power": 265.72,
+    "portfolio_value": 850.74,
+    "total_positions": 12,
+    "positions_at_stop_loss": 4,
+    "pending_orders": 2,
+    "crypto_positions": 11,
+    "stock_positions": 1,
+    "avg_position_size": 58.51
+  },
+  "critical_issues": [
+    {
+      "issue": "Multiple positions exceeded stop-loss (-5%)",
+      "severity": "HIGH",
+      "positions": [
+        {"ticker": "BONK", "pnl_percent": -32.88},
+        {"ticker": "PEPE", "pnl_percent": -20.59},
+        {"ticker": "SHIB", "pnl_percent": -17.14},
+        {"ticker": "F260327C", "pnl_percent": -38.89}
+      ]
+    },
+    {
+      "issue": "Portfolio concentration risk",
+      "severity": "MEDIUM",
+      "details": "ARBUSD represents 51.6% of equity in researcher's portfolio"
+    },
+    {
+      "issue": "Pending orders may conflict with stop-loss priorities",
+      "severity": "MEDIUM",
+      "details": "2 orders pending (DOTUSD, BATUSD) worth $1000 total, but only $265.72 available"
+    }
+  ],
+  "immediate_actions": [
+    {
+      "action": "SELL_STOP_LOSS",
+      "priority": 1,
+      "ticker": "BONK",
+      "quantity": 200000,
+      "reason": "Exceeded -5% stop-loss threshold (-32.88%)",
+      "estimated_loss": -18.0
+    },
+    {
+      "action": "SELL_STOP_LOSS",
+      "priority": 2,
+      "ticker": "PEPE",
+      "quantity": 160000,
+      "reason": "Exceeded -5% stop-loss threshold (-20.59%)",
+      "estimated_loss": -11.0
+    },
+    {
+      "action": "SELL_STOP_LOSS",
+      "priority": 3,
+      "ticker": "SHIB",
+      "quantity": 1500000,
+      "reason": "Exceeded -5% stop-loss threshold (-17.14%)",
+      "estimated_loss": -6.0
+    },
+    {
+      "action": "SELL_STOP_LOSS",
+      "priority": 4,
+      "ticker": "F260327C",
+      "quantity": 1,
+      "reason": "Exceeded -5% stop-loss threshold (-38.89%)",
+      "estimated_loss": -7.0
+    }
+  ],
+  "pending_order_review": [
+    {
+      "order_id": "ORD-20260321-220001-DOTUSD",
+      "ticker": "DOTUSD",
+      "status": "PENDING",
+      "recommendation": "CANCEL",
+      "reason": "Insufficient buying power after stop-loss sales. Position size ($500) exceeds available cash ($265.72). Also, DOT signal was generated at 22:00:00 but market conditions have changed with multiple stop-loss triggers."
+    },
+    {
+      "order_id": "ORD-20260321-220002-BATUSD",
+      "ticker": "BATUSD",
+      "status": "PENDING",
+      "recommendation": "CANCEL",
+      "reason": "Insufficient buying power after stop-loss sales. Position size ($500) exceeds available cash ($265.72). BAT signal was generated at 22:00:00 but should be re-evaluated given current portfolio stress."
+    }
+  ],
+  "position_management": {
+    "strong_positions": [
+      {"ticker": "SOLUSD", "pnl_percent": 3.33, "action": "HOLD", "reason": "Positive momentum, above entry"},
+      {"ticker": "AVAXUSD", "pnl_percent": 3.33, "action": "HOLD", "reason": "Positive momentum, above entry"},
+      {"ticker": "ARBUSD", "pnl_percent": 1.85, "action": "HOLD", "reason": "Positive but monitor concentration risk"}
+    ],
+    "weak_positions": [
+      {"ticker": "NEARUSD", "pnl_percent": -3.23, "action": "MONITOR", "reason": "Close to stop-loss, set alert at -5%"},
+      {"ticker": "LINKUSD", "pnl_percent": -1.75, "action": "MONITOR", "reason": "Mild loss, watch for reversal"},
+      {"ticker": "BNBUSD", "pnl_percent": -1.0, "action": "MONITOR", "reason": "Small loss, acceptable range"}
+    ]
+  },
+  "risk_management": {
+    "max_position_size": 50.0,
+    "current_exposure": 585.02,
+    "recommended_exposure_after_sales": 543.02,
+    "diversification_notes": [
+      "After stop-loss sales, portfolio will have 8 positions",
+      "ARBUSD concentration should be monitored - consider trimming if exceeds 60% of equity",
+      "Consider reducing crypto exposure and adding stock positions for balance"
+    ]
+  },
+  "next_steps": [
+    "Execute immediate stop-loss sales (priorities 1-4)",
+    "Cancel pending orders DOTUSD and BATUSD",
+    "Monitor NEAR, LINK, BNB for potential stop-loss triggers",
+    "Review portfolio composition after sales",
+    "Consider rebalancing to reduce crypto concentration",
+    "Set alerts for remaining positions at -5% thresholds"
+  ],
+  "estimated_outcome": {
+    "immediate_losses_from_stop_loss": -42.0,
+    "new_equity_estimate": 808.74,
+    "new_cash_after_sales": 707.72,
+    "positions_remaining": 8,
+    "improved_risk_profile": true
+  }
+}

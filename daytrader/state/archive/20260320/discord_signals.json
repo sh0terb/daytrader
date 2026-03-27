@@ -1,0 +1,56 @@
+{
+  "timestamp": "2026-03-19T09:45:34.218439+00:00",
+  "account_status": {
+    "equity": 930.73,
+    "cash": 163.88,
+    "buying_power": 163.88,
+    "circuit_breaker": "GREEN",
+    "market_status": "OVERNIGHT"
+  },
+  "positions_summary": {
+    "total_positions": 14,
+    "crypto_positions": 10,
+    "stock_positions": 4,
+    "total_crypto_value": 205.34,
+    "total_stock_value": 460.78
+  },
+  "new_signals": [
+    {
+      "ticker": "SOL",
+      "direction": "LONG",
+      "type": "SCALP",
+      "confidence": 68,
+      "size": "$93.07",
+      "momentum_15m": "+0.26%",
+      "momentum_1h": "+0.34%",
+      "reason": "Strong positive momentum across all timeframes"
+    },
+    {
+      "ticker": "PEPE",
+      "direction": "LONG",
+      "type": "MEMECOIN",
+      "confidence": 58,
+      "size": "$93.07",
+      "momentum_15m": "+0.14%",
+      "momentum_1h": "-0.14%",
+      "reason": "Memecoin with positive 15m momentum"
+    },
+    {
+      "ticker": "HYPE",
+      "direction": "SHORT",
+      "type": "SCALP",
+      "confidence": 64,
+      "size": "$93.07",
+      "momentum_15m": "-0.96%",
+      "momentum_1h": "-1.36%",
+      "reason": "Strong negative momentum, ideal for short"
+    }
+  ],
+  "market_context": {
+    "crypto_market": "DOWN 4.6%",
+    "memecoins": "DOWN 4-8%",
+    "stocks": "CLOSED (overnight)",
+    "dominance": "BTC dominance stable"
+  },
+  "risk_alerts": []
+}

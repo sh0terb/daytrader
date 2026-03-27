@@ -1,0 +1,90 @@
+{
+  "timestamp": "2026-03-27T19:00:02.925848+00:00",
+  "source_status": {
+    "alpaca_news": "failed",
+    "coingecko_trending": "ok",
+    "coingecko_global": "ok"
+  },
+  "news": [],
+  "trending_crypto": [
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "market_cap_rank": 1,
+      "price_btc": 1.0,
+      "score": 0
+    },
+    {
+      "name": "Rain",
+      "symbol": "RAIN",
+      "market_cap_rank": 25,
+      "price_btc": 1.2406702422958873e-07,
+      "score": 1
+    },
+    {
+      "name": "NEW X CEO IS BACK",
+      "symbol": "XFLOKI",
+      "market_cap_rank": 908,
+      "price_btc": 2.464203673781785e-07,
+      "score": 2
+    },
+    {
+      "name": "Siren",
+      "symbol": "SIREN",
+      "market_cap_rank": 89,
+      "price_btc": 1.1961625764671772e-05,
+      "score": 3
+    },
+    {
+      "name": "Bittensor",
+      "symbol": "TAO",
+      "market_cap_rank": 33,
+      "price_btc": 0.004994559474230596,
+      "score": 4
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "market_cap_rank": 7,
+      "price_btc": 0.0012493856496077359,
+      "score": 5
+    },
+    {
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "market_cap_rank": 14,
+      "price_btc": 0.0005817404841669475,
+      "score": 6
+    },
+    {
+      "name": "Backpack",
+      "symbol": "BP",
+      "market_cap_rank": 574,
+      "price_btc": 2.0383094268046937e-06,
+      "score": 7
+    },
+    {
+      "name": "Orochi Network",
+      "symbol": "ON",
+      "market_cap_rank": 588,
+      "price_btc": 3.4797651951799494e-06,
+      "score": 8
+    },
+    {
+      "name": "Virtuals Protocol",
+      "symbol": "VIRTUAL",
+      "market_cap_rank": 104,
+      "price_btc": 9.986921861542278e-06,
+      "score": 9
+    }
+  ],
+  "market_overview": {
+    "total_market_cap_usd": 2354491055419.701,
+    "total_volume_24h_usd": 113320292383.66083,
+    "market_cap_change_24h_pct": -2.9503468529286527,
+    "btc_dominance": 55.90723880341197,
+    "eth_dominance": 10.16482470437489,
+    "active_cryptocurrencies": 17997
+  },
+  "headlines_summary": []
+}

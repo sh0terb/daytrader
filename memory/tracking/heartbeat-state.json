@@ -1,0 +1,64 @@
+{
+  "lastChecks": {
+    "email": 1741616700,
+    "calendar": 1741616700,
+    "weather": null,
+    "tasks": 1741616700,
+    "system": 1742156400
+  },
+  "lastHeartbeat": "2026-03-16T12:30:00-05:00",
+  "lastMorningBriefing": "2026-03-04T09:00:00-05:00",
+  "issues": [
+    {
+      "type": "auth",
+      "service": "Google",
+      "description": "Gmail/Calendar token corrupted",
+      "action": "Run: gws auth add --account ronnie.white.jr.esq@gmail.com --services gmail,calendar,drive",
+      "alerted": true,
+      "count": 14,
+      "lastAlert": "2026-03-09T08:03:00-05:00"
+    },
+    {
+      "type": "node",
+      "node": "janus-node",
+      "status": "disconnected",
+      "alerted": true,
+      "count": 12
+    },
+    {
+      "type": "cron",
+      "job": "start-my-day",
+      "description": "Morning briefing failed at 09:06",
+      "error": "Session lock conflict + provider 503",
+      "lastAttempt": "2026-03-06T09:06:42-05:00",
+      "alerted": true,
+      "count": 9,
+      "lastAlert": "2026-03-06T11:28:00-05:00"
+    }
+  ],
+  "blockedChecks": {
+    "email": "Google auth token corrupted",
+    "calendar": "Google auth token corrupted"
+  },
+  "systemStatus": {
+    "gateway": "running",
+    "nodes": {
+      "t0wer0fd00m": "unknown",
+      "temp-d00m": "connected",
+      "janus-node": "disconnected"
+    },
+    "activeAgents": []
+  },
+  "tradingStatus": {
+    "circuitBreaker": "GREEN",
+    "positions": 3,
+    "positionsStatus": "HOLD",
+    "healthy": true
+  },
+  "sessionStatus": {
+    "state": "IDLE",
+    "staleLocks": 0,
+    "activeLocks": 0
+  },
+  "notes": "12:30 PM ET Sunday - Dashboard IDLE, no stale locks. Trading system healthy (circuit breaker GREEN, 3 positions HOLD). All issues previously alerted. gws auth required to restore email/calendar checks. Last heartbeat was 4 days ago (Mar 12)."
+}

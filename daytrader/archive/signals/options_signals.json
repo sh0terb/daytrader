@@ -1,0 +1,56 @@
+{
+  "options_signals": [
+    {
+      "symbol": "NVDA",
+      "type": "covered_call",
+      "action": "sell_to_open",
+      "strike_price": 950.0,
+      "expiration": "2024-02-16",
+      "premium_target": 12.5,
+      "quantity": 1,
+      "strategy": "income_generation",
+      "reason": "Strong momentum but overbought short-term, collect premium while holding long position, $950 offers 6.4% upside plus premium",
+      "priority": "medium",
+      "expected_return": 2.8
+    },
+    {
+      "symbol": "TSLA",
+      "type": "cash_secured_put",
+      "action": "sell_to_open",
+      "strike_price": 230.0,
+      "expiration": "2024-02-16",
+      "premium_target": 4.2,
+      "quantity": 2,
+      "strategy": "wheel_strategy",
+      "reason": "Strong support at $230 level, willing to buy at lower price, collect premium while waiting for entry, energy business growing",
+      "priority": "medium",
+      "expected_return": 1.8
+    },
+    {
+      "symbol": "AAPL",
+      "type": "covered_call",
+      "action": "sell_to_open",
+      "strike_price": 185.0,
+      "expiration": "2024-02-16",
+      "premium_target": 2.8,
+      "quantity": 1,
+      "strategy": "income_generation",
+      "reason": "AI delay news may cause short-term consolidation, collect premium during chop, $185 offers 5.4% upside plus premium",
+      "priority": "low",
+      "expected_return": 1.6
+    },
+    {
+      "symbol": "MSFT",
+      "type": "cash_secured_put",
+      "action": "sell_to_open",
+      "strike_price": 360.0,
+      "expiration": "2024-02-16",
+      "premium_target": 5.5,
+      "quantity": 1,
+      "strategy": "wheel_strategy",
+      "reason": "Strong uptrend in AI sector, willing to accumulate at $360 support, premium provides downside buffer",
+      "priority": "medium",
+      "expected_return": 1.5
+    }
+  ]
+}

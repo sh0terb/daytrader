@@ -1,0 +1,334 @@
+{
+  "agent_id": "researcher",
+  "agent_name": "Researcher Agent",
+  "description": "Pre-market research and morning briefing preparation for day trading",
+  "version": "1.0.0",
+  "tools": [
+    {
+      "name": "fetch_financial_news",
+      "description": "Fetch financial news from multiple sources (Yahoo Finance, MarketWatch, Bloomberg)",
+      "module": "research.news_scraper",
+      "function": "fetch_all_news",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbols": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "List of stock symbols to filter news for (optional)"
+          },
+          "hours_back": {
+            "type": "integer",
+            "default": 24,
+            "description": "Hours to look back for news"
+          },
+          "sources": {
+            "type": "array",
+            "items": {"type": "string", "enum": ["yahoo", "marketwatch", "bloomberg", "reuters"]},
+            "default": ["yahoo", "marketwatch"],
+            "description": "News sources to fetch from"
+          }
+        }
+      },
+      "returns": {
+        "type": "object",
+        "description": "List of news articles with title, summary, source, timestamp"
+      },
+      "examples": [
+        {
+          "call": "fetch_financial_news(symbols=['AAPL', 'MSFT'], hours_back=12)",
+          "result": {"articles": [{"title": "...", "summary": "..."}]}
+        }
+      ]
+    },
+    {
+      "name": "fetch_finnhub_news",
+      "description": "Fetch news from Finnhub API with sentiment analysis",
+      "module": "research.finnhub_client",
+      "function": "get_company_news",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "Stock symbol to get news for"
+          },
+          "days_back": {
+            "type": "integer",
+            "default": 7,
+            "description": "Days to look back"
+          }
+        },
+        "required": ["symbol"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "List of news articles with sentiment scores"
+      }
+    },
+    {
+      "name": "get_premarket_movers",
+      "description": "Get pre-market gainers, losers, and volume spikes",
+      "module": "research.screener",
+      "function": "scan_premarket",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "min_volume_ratio": {
+            "type": "number",
+            "default": 2.0,
+            "description": "Minimum volume ratio vs average"
+          },
+          "min_price_change": {
+            "type": "number",
+            "default": 0.05,
+            "description": "Minimum price change percentage"
+          },
+          "universe": {
+            "type": "string",
+            "enum": ["sp500", "nasdaq100", "russell2000", "all"],
+            "default": "sp500",
+            "description": "Stock universe to scan"
+          }
+        }
+      },
+      "returns": {
+        "type": "object",
+        "description": "Dict with gainers, losers, and volume_spikes lists"
+      }
+    },
+    {
+      "name": "get_screener_results",
+      "description": "Run stock screener with custom criteria",
+      "module": "research.screener",
+      "function": "run_screener",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "criteria": {
+            "type": "object",
+            "properties": {
+              "min_price": {"type": "number"},
+              "max_price": {"type": "number"},
+              "min_volume": {"type": "integer"},
+              "min_market_cap": {"type": "number"},
+              "sector": {"type": "string"},
+              "technical_filters": {
+                "type": "object",
+                "properties": {
+                  "rsi_oversold": {"type": "boolean"},
+                  "rsi_overbought": {"type": "boolean"},
+                  "above_ema_50": {"type": "boolean"},
+                  "macd_cross_up": {"type": "boolean"}
+                }
+              }
+            }
+          },
+          "limit": {
+            "type": "integer",
+            "default": 50,
+            "description": "Maximum results to return"
+          }
+        }
+      },
+      "returns": {
+        "type": "object",
+        "description": "List of stocks matching criteria"
+      }
+    },
+    {
+      "name": "analyze_sentiment",
+      "description": "Aggregate sentiment from news, analysts, market indicators",
+      "module": "research.sentiment",
+      "function": "analyze_sentiment",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "Stock symbol to analyze"
+          },
+          "news_articles": {
+            "type": "array",
+            "description": "News articles with sentiment scores"
+          },
+          "analyst_ratings": {
+            "type": "array",
+            "description": "Analyst ratings with price targets"
+          },
+          "market_data": {
+            "type": "object",
+            "description": "Market indicators (VIX, put/call ratio, etc.)"
+          }
+        },
+        "required": ["symbol"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Aggregated sentiment with confidence scores"
+      }
+    },
+    {
+      "name": "get_sentiment_score",
+      "description": "Get quick sentiment score for a symbol",
+      "module": "research.sentiment",
+      "function": "get_sentiment_score",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "Stock symbol"
+          }
+        },
+        "required": ["symbol"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Sentiment score with direction and confidence"
+      }
+    },
+    {
+      "name": "generate_morning_briefing",
+      "description": "Generate comprehensive morning briefing for trading day",
+      "module": "research.briefing",
+      "function": "generate_briefing",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "include_crypto": {
+            "type": "boolean",
+            "default": true,
+            "description": "Include crypto market overview"
+          },
+          "include_calendar": {
+            "type": "boolean",
+            "default": true,
+            "description": "Include economic calendar"
+          },
+          "watchlist": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "Symbols to include in watchlist analysis"
+          },
+          "focus_sectors": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "Sectors to focus on"
+          }
+        }
+      },
+      "returns": {
+        "type": "object",
+        "description": "Complete morning briefing with all sections"
+      }
+    },
+    {
+      "name": "get_briefing_section",
+      "description": "Get specific section of morning briefing",
+      "module": "research.briefing",
+      "function": "get_section",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "section": {
+            "type": "string",
+            "enum": ["market_overview", "economic_calendar", "earnings", "sector_analysis", "watchlist", "crypto", "signals"],
+            "description": "Briefing section to retrieve"
+          }
+        },
+        "required": ["section"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Requested briefing section"
+      }
+    },
+    {
+      "name": "get_crypto_prices",
+      "description": "Get current prices for cryptocurrencies",
+      "module": "research.crypto_monitor",
+      "function": "get_crypto_prices",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbols": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "Crypto symbols (default: BTC, ETH, SOL)"
+          }
+        }
+      },
+      "returns": {
+        "type": "object",
+        "description": "Current prices and market data"
+      }
+    },
+    {
+      "name": "scan_crypto_signals",
+      "description": "Scan crypto markets for trading signals",
+      "module": "research.crypto_monitor",
+      "function": "scan_crypto_signals",
+      "parameters": {
+        "type": "object",
+        "properties": {}
+      },
+      "returns": {
+        "type": "object",
+        "description": "Detected crypto signals"
+      }
+    },
+    {
+      "name": "get_crypto_correlation_report",
+      "description": "Get correlation between crypto and equity markets",
+      "module": "research.crypto_monitor",
+      "function": "get_crypto_correlation_report",
+      "parameters": {
+        "type": "object",
+        "properties": {}
+      },
+      "returns": {
+        "type": "object",
+        "description": "Correlation metrics and regime analysis"
+      }
+    }
+  ],
+  "workflow": {
+    "morning_briefing": {
+      "schedule": "0 06:00 EST",
+      "steps": [
+        {"tool": "fetch_financial_news", "params": {"hours_back": 12}},
+        {"tool": "get_premarket_movers", "params": {}},
+        {"tool": "get_crypto_prices", "params": {}},
+        {"tool": "generate_morning_briefing", "params": {}}
+      ]
+    },
+    "watchlist_analysis": {
+      "trigger": "on_demand",
+      "steps": [
+        {"tool": "fetch_financial_news", "params": {"symbols": "$watchlist"}},
+        {"tool": "analyze_sentiment", "params": {"symbol": "$symbol"}},
+        {"tool": "get_screener_results", "params": {"criteria": {"technical_filters": {"rsi_oversold": true}}}}
+      ]
+    },
+    "crypto_monitoring": {
+      "schedule": "every 15 minutes during market hours",
+      "steps": [
+        {"tool": "get_crypto_prices", "params": {}},
+        {"tool": "scan_crypto_signals", "params": {}},
+        {"tool": "get_crypto_correlation_report", "params": {}}
+      ]
+    }
+  },
+  "error_handling": {
+    "retry_count": 3,
+    "retry_delay_seconds": 5,
+    "fallback_behavior": "return_cached_data",
+    "notification_on_failure": true
+  },
+  "output_channels": {
+    "briefing": "discord:daytrader-briefing",
+    "alerts": "discord:daytrader-alerts",
+    "signals": "discord:daytrader-signals"
+  }
+}

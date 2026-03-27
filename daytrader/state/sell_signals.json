@@ -1,0 +1,88 @@
+{
+  "timestamp": "2026-03-26T16:00:00Z",
+  "market_status": "OPEN",
+  "analysis_summary": {
+    "market_condition": "Mixed with tech weakness, small cap relative strength",
+    "equity": 826.27,
+    "cash_available": 36.01,
+    "buying_power": 36.01,
+    "aggressive_mode": true,
+    "max_positions": 10,
+    "position_size": 41.62,
+    "notes": "Portfolio cleanup: Closing losing meme coin positions to free cash for higher conviction signals"
+  },
+  "signals": [
+    {
+      "symbol": "DOGEUSD",
+      "action": "SELL",
+      "direction": "CLOSE",
+      "confidence": 71,
+      "reasoning": "Explicit SELL signal from crypto analysis. Meme coin rotation out, rejection at resistance, social sentiment declining. Position is tiny ($1) with minimal impact.",
+      "signal_id": "SIG-DOGE-SELL-20260326160000",
+      "status": "NEW"
+    },
+    {
+      "symbol": "BONKUSD",
+      "action": "SELL",
+      "direction": "CLOSE",
+      "confidence": 65,
+      "reasoning": "Meme coin with -3.67% loss. No positive signals. Free up $20.59 cash for higher conviction opportunities. Market rotating out of meme coins.",
+      "signal_id": "SIG-BONK-SELL-20260326160000",
+      "status": "NEW"
+    },
+    {
+      "symbol": "PEPEUSD",
+      "action": "SELL",
+      "direction": "CLOSE",
+      "confidence": 63,
+      "reasoning": "Meme coin with -3.32% loss. Free up $68.81 cash. No positive signals in analysis. Better opportunities in BTC, ETH, SOL with institutional flows.",
+      "signal_id": "SIG-PEPE-SELL-20260326160000",
+      "status": "NEW"
+    },
+    {
+      "symbol": "SHIBUSD",
+      "action": "SELL",
+      "direction": "CLOSE",
+      "confidence": 62,
+      "reasoning": "Meme coin with -3.02% loss. Free up $51.51 cash. Market rotation away from meme coins toward institutional assets (BTC, ETH).",
+      "signal_id": "SIG-SHIB-SELL-20260326160000",
+      "status": "NEW"
+    },
+    {
+      "symbol": "LINKUSD",
+      "action": "SELL",
+      "direction": "CLOSE",
+      "confidence": 58,
+      "reasoning": "Small position ($6.59) with -4.02% loss. However, fresh BUY signal with 76% confidence exists. Consider closing to re-enter at better price or hold through dip. Leaning toward close to free cash.",
+      "signal_id": "SIG-LINK-SELL-20260326160000",
+      "status": "NEW"
+    },
+    {
+      "symbol": "LTCUSD",
+      "action": "SELL",
+      "direction": "CLOSE",
+      "confidence": 55,
+      "reasoning": "-1.72% loss on $68.20 position. No strong signals in current analysis. Free up cash for better opportunities. LTC not mentioned in high-conviction signals.",
+      "signal_id": "SIG-LTC-SELL-20260326160000",
+      "status": "NEW"
+    },
+    {
+      "symbol": "XRPUSD",
+      "action": "SELL",
+      "direction": "CLOSE",
+      "confidence": 60,
+      "reasoning": "-2.68% loss on $49.28 position. Current analysis shows HOLD status with regulatory clarity improving but slow. Better opportunities elsewhere. Free up cash.",
+      "signal_id": "SIG-XRP-SELL-20260326160000",
+      "status": "NEW"
+    },
+    {
+      "symbol": "NFLX",
+      "action": "SELL",
+      "direction": "CLOSE",
+      "confidence": 58,
+      "reasoning": "Tiny position (0.0296 shares, $19.61 value) with no meaningful P&L potential. Portfolio cleanup to free cash for higher conviction signals like NVDA, IWM, AAPL. Position too small to be impactful. Free up capital for better opportunities in current stock signals (AMZN, MSFT awaiting execution).",
+      "signal_id": "SIG-NFLX-SELL-20260326180000",
+      "status": "NEW"
+    }
+  ]
+}

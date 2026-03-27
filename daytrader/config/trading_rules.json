@@ -1,0 +1,20 @@
+{
+  "max_position_size_usd": 50000,
+  "max_position_size_pct": 0.1,
+  "max_daily_loss_usd": 1000,
+  "max_daily_loss_pct": 0.02,
+  "max_trades_per_day": 50,
+  "min_position_hold_time_seconds": 300,
+  "max_position_hold_time_seconds": 86400,
+  "allowed_symbols": ["AAPL", "MSFT", "GOOGL", "AMZN", "TSLA", "META", "NVDA", "NFLX", "AMD", "INTC"],
+  "blocked_symbols": [],
+  "market_hours_only": true,
+  "pre_market_trading": false,
+  "after_hours_trading": false,
+  "hard_stop_loss": true,
+  "max_slippage_pct": 0.01,
+  "min_volume_threshold": 1000000,
+  "price_range_min": 10.0,
+  "price_range_max": 1000.0,
+  "equity_buying_power_limit": 0.95
+}

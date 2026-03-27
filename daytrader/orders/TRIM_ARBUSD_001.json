@@ -1,0 +1,10 @@
+{
+  "order_id": "TRIM_ARBUSD_001",
+  "symbol": "ARBUSD",
+  "side": "SELL",
+  "type": "LIMIT",
+  "price": "0.0965",
+  "quantity": "354.34",
+  "reason": "Trimming position, taking partial profits at 3.01% gain",
+  "timestamp": "2026-03-23T14:45:00Z"
+}

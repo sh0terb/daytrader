@@ -1,0 +1,10 @@
+{
+  "torrents": {},
+  "disk_alerted": {
+    "/media/usb2/media": false,
+    "/media/usb1": false
+  },
+  "completed_notified": [],
+  "processed_hashes": [],
+  "last_plex_scan": null
+}

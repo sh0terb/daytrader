@@ -1,0 +1,15 @@
+ENTRY_SIGNALS
+
+# NEW ENTRIES: ON HOLD
+# Reason: Capital deployment at 67% exceeds 50% GREEN tier limit
+# Required: Close positions to free up capital
+
+# IDENTIFIED OPPORTUNITIES (when capital available):
+# 1. SOLUSD - High confidence
+# 2. ETHUSD - High confidence  
+# 3. DOGEUSD - High confidence
+# 4. BTCUSD - Medium confidence
+
+# Target deployment: Below $50.10 (50% of equity)
+# Current deployment: $67.13
+# Need to free up: $17.03+ before new entries allowed

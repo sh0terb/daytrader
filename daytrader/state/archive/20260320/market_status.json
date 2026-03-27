@@ -1,0 +1,73 @@
+{
+  "timestamp": "2025-06-05T23:45:00Z",
+  "market_state": "closed",
+  "next_open": "2025-06-06T09:30:00-05:00",
+  "next_close": "2025-06-06T16:00:00-05:00",
+  "trading_day": {
+    "date": "2025-06-06",
+    "day_of_week": "Friday",
+    "is_holiday": false,
+    "is_half_day": false
+  },
+  "market_data": {
+    "SPY": {
+      "last_price": 530.45,
+      "change": 2.35,
+      "change_percent": 0.44,
+      "volume": "85.2M",
+      "after_hours": {
+        "last": 530.72,
+        "change": 0.27,
+        "change_percent": 0.05
+      },
+      "futures": {
+        "last": 530.80,
+        "change": 0.35,
+        "change_percent": 0.07
+      }
+    },
+    "VIX": {
+      "last_price": 14.23,
+      "change": -0.42,
+      "change_percent": -2.87
+    }
+  },
+  "overnight_markets": {
+    "asia": {
+      "nikkei_225": {
+        "change_percent": 0.35,
+        "status": "trading"
+      },
+      "shanghai_composite": {
+        "change_percent": 0.12,
+        "status": "trading"
+      }
+    },
+    "europe": {
+      "ftse_100": {
+        "change_percent": -0.15,
+        "status": "closed"
+      },
+      "dax": {
+        "change_percent": 0.22,
+        "status": "closed"
+      }
+    }
+  },
+  "key_levels": {
+    "SPY": {
+      "support_1": 528.50,
+      "support_2": 525.00,
+      "resistance_1": 532.75,
+      "resistance_2": 536.00,
+      "pivot": 530.50
+    }
+  },
+  "market_breadth": {
+    "advancing": 1850,
+    "declining": 1200,
+    "unchanged": 350,
+    "new_highs": 45,
+    "new_lows": 12
+  }
+}

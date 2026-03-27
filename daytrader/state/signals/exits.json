@@ -1,0 +1,38 @@
+[
+  {
+    "ticker": "ARBUSD",
+    "signal": "EXIT",
+    "action": "TRIM",
+    "momentum_15m": -0.31,
+    "timestamp": "2024-12-19T10:30:00Z",
+    "confidence": 0.82,
+    "reason": "Overweight position at 13.1% of equity (max 2%). Negative 15m momentum. Researcher recommended trimming.",
+    "position_size_pct": 13.1,
+    "target_size_pct": 2.0,
+    "urgency": "HIGH"
+  },
+  {
+    "ticker": "DOTUSD",
+    "signal": "EXIT",
+    "action": "TRIM",
+    "momentum_15m": -0.45,
+    "timestamp": "2024-12-19T10:30:00Z",
+    "confidence": 0.76,
+    "reason": "Weak momentum (-0.45 on 15m). Part of portfolio reduction to get under 10 position limit.",
+    "position_size_pct": 3.1,
+    "target_size_pct": 0,
+    "urgency": "MEDIUM"
+  },
+  {
+    "ticker": "LTCUSD",
+    "signal": "EXIT",
+    "action": "TRIM",
+    "momentum_15m": -0.38,
+    "timestamp": "2024-12-19T10:30:00Z",
+    "confidence": 0.74,
+    "reason": "Negative momentum (-0.38 on 15m). Portfolio optimization to improve overall health.",
+    "position_size_pct": 2.8,
+    "target_size_pct": 0,
+    "urgency": "MEDIUM"
+  }
+]

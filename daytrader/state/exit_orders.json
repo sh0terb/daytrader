@@ -1,0 +1,76 @@
+[
+  {
+    "order_id": "ORD-20260323-041500-F260327C00010500-EXIT",
+    "signal_id": "SIG-20260323-041500-F260327C00010500-EXIT",
+    "timestamp": "2026-03-23T04:15:00-04:00",
+    "ticker": "F260327C00010500",
+    "direction": "SELL",
+    "order_type": "MARKET",
+    "position_size": 1,
+    "notional_value": 55.0,
+    "status": "SENT",
+    "exchange": "fidelity",
+    "parameters": {
+      "time_in_force": "GTC",
+      "reason": "STOP_LOSS_EXCEEDED",
+      "current_loss_pct": -38.89,
+      "max_allowed_loss_pct": -5.0
+    }
+  },
+  {
+    "order_id": "ORD-20260323-041501-LTCUSD-EXIT",
+    "signal_id": "SIG-20260323-041501-LTCUSD-EXIT",
+    "timestamp": "2026-03-23T04:15:00-04:00",
+    "ticker": "LTCUSD",
+    "direction": "SELL",
+    "order_type": "MARKET",
+    "position_size": 0.05,
+    "notional_value": 10.0,
+    "status": "SENT",
+    "exchange": "binance",
+    "parameters": {
+      "time_in_force": "GTC",
+      "reason": "STOP_LOSS_TRIGGERED",
+      "current_loss_pct": -3.54,
+      "stop_loss_threshold_pct": -2.0
+    }
+  },
+  {
+    "order_id": "ORD-20260326-155500-MSFT260327C00432500-EXIT",
+    "signal_id": "SIG-MSFT260327C00432500-SL-20260326115502",
+    "timestamp": "2026-03-26T15:55:00+00:00",
+    "ticker": "MSFT260327C00432500",
+    "direction": "SELL",
+    "order_type": "MARKET",
+    "position_size": 4.0,
+    "notional_value": 0.0,
+    "status": "SENT",
+    "exchange": "fidelity",
+    "parameters": {
+      "time_in_force": "DAY",
+      "reason": "STOP_LOSS_EXCEEDED",
+      "current_loss_pct": -100.0,
+      "max_allowed_loss_pct": -50.0,
+      "expiry_risk": "EXPIRES_TOMORROW"
+    }
+  },
+  {
+    "order_id": "ORD-20260326-155501-SPY260327C00679000-EXIT",
+    "signal_id": "SIG-SPY260327C00679000-SL-20260326115502",
+    "timestamp": "2026-03-26T15:55:01+00:00",
+    "ticker": "SPY260327C00679000",
+    "direction": "SELL",
+    "order_type": "MARKET",
+    "position_size": 1.0,
+    "notional_value": 1.0,
+    "status": "SENT",
+    "exchange": "fidelity",
+    "parameters": {
+      "time_in_force": "DAY",
+      "reason": "STOP_LOSS_EXCEEDED",
+      "current_loss_pct": -50.0,
+      "max_allowed_loss_pct": -50.0,
+      "expiry_risk": "EXPIRES_TOMORROW"
+    }
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "signal_type": "test",
+  "timestamp": "2025-01-09T12:00:00Z",
+  "data": {
+    "message": "This is a test signal file created by Janus"
+  }
+}

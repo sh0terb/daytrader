@@ -1,0 +1,81 @@
+TRADING SIGNALS GENERATED - Thu 2026-03-19 14:55 EDT
+=====================================================
+
+CIRCUIT BREAKER STATUS: GREEN (Portfolio: $97.85 > $95 threshold)
+
+CRYPTO SIGNALS:
+---------------
+BUY (SCALP_LONG):
+✓ SOLUSD - Confidence: 75% - Size: 10
+  Rationale: ONLY crypto with positive momentum both timeframes (15m: +0.26%, 1h: +0.34%). 
+  Showing relative strength in bearish environment. P&L: +0.22%
+
+✓ NEIROUSD - Confidence: 65% - Size: 10
+  Rationale: Memecoin with positive momentum (15m: +0.22%, 1h: +0.18%). 
+  Holding up despite broader crypto weakness.
+
+✓ TAOUSD - Confidence: 60% - Size: 10
+  Rationale: AI token showing steady upward trend (15m: +0.18%, 1h: +0.25%).
+
+✓ PENGUUSD - Confidence: 55% - Size: 10
+  Rationale: Memecoin with slight positive bias (15m: +0.15%, 1h: +0.12%).
+
+PARTIAL EXITS:
+⚠ BTCUSD - Confidence: 70% - Size: 5
+  Rationale: Down -0.46%, momentum negative (15m: -0.15, 1h: -0.27) but not at full exit threshold (-0.5/-1.0).
+  Taking partial profits to preserve capital while maintaining some exposure.
+
+⚠ ETHUSD - Confidence: 70% - Size: 5
+  Rationale: Down -0.68%, momentum negative (15m: -0.18, 1h: -0.31).
+  Partial exit to limit downside risk.
+
+NO EXIT (HOLD):
+→ DOGEUSD - P&L: -0.89%, momentum negative but not at exit threshold
+→ XRPUSD - P&L: -0.55%, momentum negative but not at exit threshold
+
+STOCK SIGNALS:
+--------------
+BUY (LONG):
+✓ CVX - Confidence: 80% - Size: 15
+  Rationale: Chevron directly benefiting from $110 Brent crude. 
+  JPMorgan notes non-crypto traders using Hyperliquid for 24/7 oil trading during Iran war.
+  Strong energy sector play on geopolitical tensions.
+
+✓ XLE - Confidence: 75% - Size: 15
+  Rationale: Energy Select Sector SPDR Fund. Broad energy exposure to oil price surge.
+  Iran war premium driving entire sector higher.
+
+✓ XOM - Confidence: 75% - Size: 15
+  Rationale: Exxon Mobile, major oil beneficiary. Same thesis as CVX on elevated crude prices.
+
+✓ AMD - Confidence: 70% - Size: 12
+  Rationale: Samsung agrees to supply HBM4 chips to AMD. Positive supply chain catalyst.
+  Semiconductor momentum on concrete partnership news.
+
+✓ GLD - Confidence: 65% - Size: 10
+  Rationale: Gold as safe haven asset. Flight to safety trade amid Iran war tensions.
+  Market volatility driving defensive positioning.
+
+KEY MARKET THEMES:
+------------------
+1. OIL CRISIS: Brent crude at $110 due to Iran war fears. Energy sector strongest play.
+2. CRYPTO WEAKNESS: Bitcoin crashes 4% below $70k, dragging most crypto down.
+3. FLIGHT TO SAFETY: Gold (GLD) attracting defensive flows.
+4. RELATIVE STRENGTH: SOL only crypto holding positive momentum - potential leader.
+5. MEMECOIN RESILIENCE: Some memecoins (NEIRO, PENGU) showing positive momentum despite broad crypto selloff.
+
+RISK MANAGEMENT:
+----------------
+- Portfolio value at $97.85 (GREEN circuit breaker)
+- Cash position: $83.00 (85% cash, conservative)
+- Partial exits on losing positions to preserve capital
+- Concentrating new bets on high-conviction themes: energy crisis and flight to safety
+- Memecoin positions sized at 10 (lower confidence, higher risk)
+
+NEXT STEPS:
+-----------
+1. Execute SCALP_LONG signals on SOL, NEIRO, TAO, PENGU
+2. Execute LONG signals on CVX, XLE, XOM, AMD, GLD
+3. Partial exit BTC and ETH positions
+4. Continue monitoring momentum on DOGE and XRP for potential full exit
+5. Watch for Brent crude price action - if it breaks above $115, add to energy positions

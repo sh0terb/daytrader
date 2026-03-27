@@ -1,0 +1,50 @@
+{
+  "agent_id": "researcher-agent",
+  "name": "Researcher Agent",
+  "description": "Pre-market research, news analysis, and morning briefing generation. Monitors crypto markets 24/7.",
+  "version": "1.0.0",
+  "model": "glm-5:cloud",
+  "working_directory": "/home/sh0ter/.openclaw/workspace/daytrader",
+  "system_prompt": "prompts/researcher-system.md",
+  "tools": "agents/researcher_tools.json",
+  "modules": [
+    "research/news_scraper.py",
+    "research/finnhub_client.py",
+    "research/screener.py",
+    "research/sentiment.py",
+    "research/briefing.py",
+    "research/crypto_monitor.py"
+  ],
+  "schedule": {
+    "pre_market_analysis": {
+      "cron": "0 8 * * 1-5",
+      "timezone": "America/New_York",
+      "task": "Generate pre-market analysis",
+      "message": "Run pre-market analysis for today's trading session"
+    },
+    "morning_briefing": {
+      "cron": "30 8 * * 1-5",
+      "timezone": "America/New_York", 
+      "task": "Generate morning briefing",
+      "message": "Generate the morning briefing with watchlist and key levels"
+    },
+    "crypto_monitoring": {
+      "interval": 300000,
+      "task": "Monitor crypto markets",
+      "message": "Check crypto market conditions and generate signals for BTC/USD, ETH/USD, SOL/USD"
+    },
+    "heartbeat": {
+      "interval": 3600000,
+      "task": "Send heartbeat",
+      "message": "Report status and continue monitoring"
+    }
+  },
+  "environment": {
+    "ALPACA_API_KEY": "${ALPACA_API_KEY}",
+    "ALPACA_API_SECRET": "${ALPACA_API_SECRET}",
+    "FINNHUB_API_KEY": "${FINNHUB_API_KEY}",
+    "DISCORD_WEBHOOK_URL": "${DISCORD_WEBHOOK_URL}"
+  },
+  "state_file": "state/researcher_state.json",
+  "log_file": "logs/researcher.log"
+}

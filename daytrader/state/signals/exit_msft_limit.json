@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-03-23T12:25:00Z",
+  "signals": [
+    {
+      "symbol": "MSFT",
+      "action": "EXIT",
+      "type": "LIMIT",
+      "quantity": 1,
+      "limit_price": 384.50,
+      "reason": "Take profit: MSFT at $384.50 for +3.36% gain",
+      "priority": 3,
+      "status": "PENDING"
+    }
+  ]
+}

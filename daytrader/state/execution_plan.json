@@ -1,0 +1,108 @@
+{
+  "plan_id": "exec_plan_20260326_001",
+  "timestamp": "2026-03-26T16:00:00Z",
+  "market_status": "OPEN",
+  "account_status": "ACTIVE",
+  "trading_mode": "NORMAL",
+  "circuit_breaker": "GREEN",
+  "portfolio_summary": {
+    "total_value": 970.93,
+    "cash_available": 135.84,
+    "positions_count": 6,
+    "day_trades_used": 0
+  },
+  "strategy_context": {
+    "market_condition": "bullish_momentum",
+    "vix_level": 14.2,
+    "overall_sentiment": "bullish",
+    "leading_sectors": ["technology", "semiconductors", "consumer_discretionary"],
+    "risk_level": "moderate"
+  },
+  "execution_priorities": [
+    {
+      "priority": 1,
+      "action": "INCREASE_EXISTING",
+      "symbol": "QQQ",
+      "reason": "Strong momentum signal (8.3/10), tech-heavy ETF leading market rally, complements existing small position",
+      "current_position": 0.044,
+      "target_position": 0.144,
+      "shares_to_add": 0.10,
+      "estimated_cost": 45.50,
+      "confidence": 0.80,
+      "momentum_score": 8.3
+    },
+    {
+      "priority": 2,
+      "action": "INCREASE_EXISTING",
+      "symbol": "SPY",
+      "reason": "Strong momentum signal (8.0/10), broad market exposure, good diversification",
+      "current_position": 0.044,
+      "target_position": 0.144,
+      "shares_to_add": 0.10,
+      "estimated_cost": 48.50,
+      "confidence": 0.82,
+      "momentum_score": 8.0
+    },
+    {
+      "priority": 3,
+      "action": "HOLD",
+      "symbol": "NVDA",
+      "reason": "Strong momentum but approaching overbought (RSI 68). Hold existing position, consider partial profit if RSI exceeds 70",
+      "current_position": 0,
+      "target_position": 0,
+      "confidence": 0.85,
+      "momentum_score": 8.5,
+      "notes": "Would enter new position but limited capital. Keep on watchlist."
+    },
+    {
+      "priority": 4,
+      "action": "HOLD",
+      "symbol": "NFLX",
+      "reason": "Small existing position, no specific signal today. Maintain for diversification",
+      "current_position": 0.0296,
+      "target_position": 0.0296,
+      "confidence": 0.60
+    },
+    {
+      "priority": 5,
+      "action": "HOLD_CRYPTO",
+      "symbols": ["ADAUSD", "BCHUSD", "SOLUSD"],
+      "reason": "Crypto positions represent 29% of portfolio. No clear signals. Maintain but monitor for rebalancing opportunities",
+      "total_crypto_value": 281.30,
+      "confidence": 0.65,
+      "notes": "Consider reducing crypto exposure if equity opportunities require more capital"
+    }
+  ],
+  "risk_management": {
+    "max_position_size": 0.15,
+    "max_sector_concentration": 0.40,
+    "stop_loss_enabled": true,
+    "trailing_stops": {
+      "QQQ": 450.00,
+      "SPY": 485.00
+    }
+  },
+  "expected_outcomes": {
+    "capital_deployed": 94.00,
+    "remaining_cash": 41.84,
+    "new_positions_count": 0,
+    "increased_positions": 2,
+    "portfolio_diversification": "Improved - increasing broad market exposure"
+  },
+  "contingency_plans": [
+    {
+      "trigger": "If QQQ drops below 450.00",
+      "action": "Stop-loss triggered, re-evaluate position"
+    },
+    {
+      "trigger": "If SPY drops below 485.00",
+      "action": "Stop-loss triggered, re-evaluate position"
+    },
+    {
+      "trigger": "If cash needed for high-conviction opportunity (NVDA, TSLA, META)",
+      "action": "Consider reducing crypto positions (ADAUSD or BCHUSD) to free up capital"
+    }
+  ],
+  "status": "ACTIVE - AWAITING EXECUTION",
+  "notes": "Limited capital ($135) requires selective execution. Prioritizing existing position increases in high-momentum ETFs (QQQ, SPY) rather than new stock positions. Maintains diversification while capitalizing on confirmed momentum trends."
+}

@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-03-19T16:45:00-04:00",
+  "market_status": {
+    "stocks": "CLOSED",
+    "crypto": "ACTIVE"
+  },
+  "positions_review": [
+    {
+      "ticker": "NVDA",
+      "type": "STOCK",
+      "position_size": 0.01,
+      "entry_price": 116.87,
+      "current_price": 115.34,
+      "pnl_pct": -1.31,
+      "action": "HOLD",
+      "reason": "Above -5% stop loss threshold. News momentum positive for AI semiconductors."
+    },
+    {
+      "ticker": "TSLA",
+      "type": "STOCK",
+      "position_size": 0.01,
+      "entry_price": 273.00,
+      "current_price": 273.00,
+      "pnl_pct": 0.00,
+      "action": "HOLD",
+      "reason": "At breakeven. No sell signal triggered. Market closed for stocks."
+    },
+    {
+      "ticker": "BABA",
+      "type": "STOCK",
+      "position_size": 0.01,
+      "entry_price": 100.00,
+      "current_price": 100.00,
+      "pnl_pct": 0.00,
+      "action": "HOLD",
+      "reason": "At breakeven. No sell signal triggered. Market closed for stocks."
+    }
+  ],
+  "pending_sells": [],
+  "notes": "No immediate sell signals triggered. All positions within acceptable P&L range. Monitor NVDA for potential -5% stop loss breach."
+}

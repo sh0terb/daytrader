@@ -1,0 +1,20 @@
+{
+  "order_id": "order_nflx_sell_20250328_160000",
+  "timestamp": "2025-03-28T16:00:00Z",
+  "symbol": "NFLX",
+  "action": "SELL",
+  "quantity": 0.062644,
+  "order_type": "market",
+  "time_in_force": "day",
+  "status": "pending",
+  "strategy": "momentum_breakout",
+  "reason": "Stop loss triggered at -3.0% loss",
+  "stop_loss": 47.5,
+  "take_profit": 55.0,
+  "avg_entry_price": 95.068,
+  "current_price": 92.22,
+  "unrealized_pnl": -0.178,
+  "unrealized_pnl_pct": -3.0,
+  "exit_type": "stop_loss",
+  "created_by": "signal_processor"
+}

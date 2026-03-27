@@ -1,0 +1,98 @@
+{
+  "timestamp": "2025-03-26T09:45:00-04:00",
+  "mode": "AGGRESSIVE",
+  "market_status": "OPEN",
+  "analyzed_symbols": ["SPY", "QQQ", "IWM", "AAPL", "TSLA", "NVDA", "MSFT"],
+  "signals": {
+    "SPY": {
+      "signal": "HOLD",
+      "confidence": 68,
+      "direction": "SIDEWAYS_TO_UP",
+      "strength": 3,
+      "reasoning": "Already hold SPY position. Market showing mixed pre-market signals. Wait for clearer direction before adding. SPY acting as portfolio hedge.",
+      "target_entry": null,
+      "target_exit": null,
+      "position_size_recommendation": 0
+    },
+    "QQQ": {
+      "signal": "HOLD",
+      "confidence": 65,
+      "direction": "SIDEWAYS",
+      "strength": 2,
+      "reasoning": "Tech sector showing weakness in pre-market. Already have QQQ position. Hold existing, don't add. NVDA weakness dragging on QQQ.",
+      "target_entry": null,
+      "target_exit": null,
+      "position_size_recommendation": 0
+    },
+    "IWM": {
+      "signal": "LONG",
+      "confidence": 71,
+      "direction": "UP",
+      "strength": 4,
+      "reasoning": "Small caps showing relative strength vs large caps. Good rotation play. IWM breaking above recent range in pre-market. Lower exposure to tech weakness.",
+      "target_entry": 238.50,
+      "target_exit": 242.00,
+      "position_size_recommendation": 0.15
+    },
+    "AAPL": {
+      "signal": "LONG",
+      "confidence": 69,
+      "direction": "UP",
+      "strength": 3,
+      "reasoning": "AAPL showing resilience despite tech weakness. Good relative strength. Entry point attractive for swing trade. iPhone demand stabilizing.",
+      "target_entry": 245.00,
+      "target_exit": 252.00,
+      "position_size_recommendation": 0.12
+    },
+    "TSLA": {
+      "signal": "LONG",
+      "confidence": 72,
+      "direction": "UP",
+      "strength": 5,
+      "reasoning": "TSLA in WATCH status from quant model with 72% confidence. Strong momentum in EV sector. Pre-market showing accumulation. High conviction play.",
+      "target_entry": 280.00,
+      "target_exit": 295.00,
+      "position_size_recommendation": 0.20
+    },
+    "NVDA": {
+      "signal": "SHORT",
+      "confidence": 67,
+      "direction": "DOWN",
+      "strength": 4,
+      "reasoning": "NVDA showing weakness in pre-market. Profit taking after recent run. AI chip concerns emerging. Good hedge against tech longs. Use inverse ETF or puts.",
+      "target_entry": 140.00,
+      "target_exit": 133.00,
+      "position_size_recommendation": 0.10
+    },
+    "MSFT": {
+      "signal": "HOLD",
+      "confidence": 62,
+      "direction": "SIDEWAYS_TO_DOWN",
+      "strength": 2,
+      "reasoning": "MSFT showing mild weakness. Cloud growth concerns. Better opportunities elsewhere (TSLA, IWM). Wait for better entry below 400.",
+      "target_entry": 398.00,
+      "target_exit": 410.00,
+      "position_size_recommendation": 0
+    }
+  },
+  "portfolio_context": {
+    "current_stock_allocation": 35,
+    "recommended_stock_allocation": 50,
+    "cash_available": 135.84,
+    "max_new_positions": 2,
+    "priority_symbols": ["TSLA", "IWM"],
+    "risk_level": "AGGRESSIVE"
+  },
+  "market_conditions": {
+    "overall_trend": "MIXED",
+    "tech_sector": "WEAK",
+    "small_cap_vs_large": "OUTPERFORMING",
+    "volatility_regime": "MODERATE",
+    "key_levels": {
+      "SPY_support": 585.00,
+      "SPY_resistance": 595.00,
+      "QQQ_support": 480.00,
+      "QQQ_resistance": 490.00
+    }
+  }
+}

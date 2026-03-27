@@ -1,0 +1,222 @@
+{
+  "timestamp": "2026-03-20T19:00:03.463727+00:00",
+  "signals": [
+    {
+      "signal_id": "SIG-MSFT-WARN-20260320150003",
+      "instrument": "MSFT",
+      "direction": "WARNING",
+      "confidence": 80,
+      "status": "ALERT",
+      "reason": "Position at -4.2%, close to stop",
+      "position": {
+        "symbol": "MSFT",
+        "qty": 0.25,
+        "avg_price": 398.57,
+        "current_price": 381.97,
+        "market_value": 95.4925,
+        "unrealized_pnl": -4.15,
+        "unrealized_pnl_pct": -4.165,
+        "cost_basis": 99.6425
+      }
+    },
+    {
+      "signal_id": "SIG-NFLX-WARN-20260320150003",
+      "instrument": "NFLX",
+      "direction": "WARNING",
+      "confidence": 80,
+      "status": "ALERT",
+      "reason": "Position at -3.6%, close to stop",
+      "position": {
+        "symbol": "NFLX",
+        "qty": 0.062644,
+        "avg_price": 95.068,
+        "current_price": 91.675,
+        "market_value": 5.742889,
+        "unrealized_pnl": -0.212551,
+        "unrealized_pnl_pct": -3.569,
+        "cost_basis": 5.95544
+      }
+    },
+    {
+      "signal_id": "SIG-SMCI-SL-20260320150003",
+      "instrument": "SMCI",
+      "direction": "EXIT_STOP_LOSS",
+      "confidence": 95,
+      "status": "EXECUTE_NOW",
+      "reason": "Stop loss hit: -6.3% loss",
+      "position": {
+        "symbol": "SMCI",
+        "qty": 3.649704,
+        "avg_price": 22.47077,
+        "current_price": 21.0653,
+        "market_value": 76.88211,
+        "unrealized_pnl": -5.129549,
+        "unrealized_pnl_pct": -6.254999999999999,
+        "cost_basis": 82.011659
+      }
+    }
+  ],
+  "tp_targets": {},
+  "positions": {
+    "BONKUSD": {
+      "status": "FLAT",
+      "action": "HOLD",
+      "pnl_pct": 0.167,
+      "stop_distance": null,
+      "position": {
+        "symbol": "BONKUSD",
+        "qty": 3544308.243408844,
+        "avg_price": 5.99e-06,
+        "current_price": 6e-06,
+        "market_value": 21.265849,
+        "unrealized_pnl": 0.035443,
+        "unrealized_pnl_pct": 0.167,
+        "cost_basis": 21.230406
+      }
+    },
+    "DOGEUSD": {
+      "status": "FLAT",
+      "action": "HOLD",
+      "pnl_pct": 0.0,
+      "stop_distance": null,
+      "position": {
+        "symbol": "DOGEUSD",
+        "qty": 1.0679e-05,
+        "avg_price": 0.09201,
+        "current_price": 0.0935707,
+        "market_value": 1e-06,
+        "unrealized_pnl": 0.0,
+        "unrealized_pnl_pct": 0.0,
+        "cost_basis": 1e-06
+      }
+    },
+    "LINKUSD": {
+      "status": "SMALL_LOSS",
+      "action": "MONITOR",
+      "pnl_pct": -2.5,
+      "stop_distance": null,
+      "position": {
+        "symbol": "LINKUSD",
+        "qty": 0.00074606,
+        "avg_price": 9.22082,
+        "current_price": 8.99,
+        "market_value": 0.006707,
+        "unrealized_pnl": -0.000172,
+        "unrealized_pnl_pct": -2.5,
+        "cost_basis": 0.006879
+      }
+    },
+    "LTCUSD": {
+      "status": "FLAT",
+      "action": "HOLD",
+      "pnl_pct": 0.044000000000000004,
+      "stop_distance": null,
+      "position": {
+        "symbol": "LTCUSD",
+        "qty": 1.26233625,
+        "avg_price": 55.603381272,
+        "current_price": 55.6277,
+        "market_value": 70.220862,
+        "unrealized_pnl": 0.030698,
+        "unrealized_pnl_pct": 0.044000000000000004,
+        "cost_basis": 70.190164
+      }
+    },
+    "MSFT": {
+      "status": "LOSS",
+      "action": "CONSIDER_EXIT",
+      "pnl_pct": -4.165,
+      "stop_distance": null,
+      "position": {
+        "symbol": "MSFT",
+        "qty": 0.25,
+        "avg_price": 398.57,
+        "current_price": 381.97,
+        "market_value": 95.4925,
+        "unrealized_pnl": -4.15,
+        "unrealized_pnl_pct": -4.165,
+        "cost_basis": 99.6425
+      }
+    },
+    "NFLX": {
+      "status": "LOSS",
+      "action": "CONSIDER_EXIT",
+      "pnl_pct": -3.569,
+      "stop_distance": null,
+      "position": {
+        "symbol": "NFLX",
+        "qty": 0.062644,
+        "avg_price": 95.068,
+        "current_price": 91.675,
+        "market_value": 5.742889,
+        "unrealized_pnl": -0.212551,
+        "unrealized_pnl_pct": -3.569,
+        "cost_basis": 5.95544
+      }
+    },
+    "PEPEUSD": {
+      "status": "SMALL_LOSS",
+      "action": "MONITOR",
+      "pnl_pct": -0.292,
+      "stop_distance": null,
+      "position": {
+        "symbol": "PEPEUSD",
+        "qty": 5812440.265097883,
+        "avg_price": 3.42e-06,
+        "current_price": 3.41e-06,
+        "market_value": 19.820421,
+        "unrealized_pnl": -0.058125,
+        "unrealized_pnl_pct": -0.292,
+        "cost_basis": 19.878546
+      }
+    },
+    "SHIBUSD": {
+      "status": "SMALL_WIN",
+      "action": "HOLD_OR_ADD",
+      "pnl_pct": 3.925,
+      "stop_distance": 2,
+      "position": {
+        "symbol": "SHIBUSD",
+        "qty": 376556.698040082,
+        "avg_price": 5.86e-06,
+        "current_price": 6.09e-06,
+        "market_value": 2.29323,
+        "unrealized_pnl": 0.086608,
+        "unrealized_pnl_pct": 3.925,
+        "cost_basis": 2.206622
+      }
+    },
+    "SMCI": {
+      "status": "STOP_LOSS",
+      "action": "EXIT_NOW",
+      "pnl_pct": -6.254999999999999,
+      "stop_distance": null,
+      "position": {
+        "symbol": "SMCI",
+        "qty": 3.649704,
+        "avg_price": 22.47077,
+        "current_price": 21.0653,
+        "market_value": 76.88211,
+        "unrealized_pnl": -5.129549,
+        "unrealized_pnl_pct": -6.254999999999999,
+        "cost_basis": 82.011659
+      }
+    },
+    "SOLUSD": {
+      "status": "SMALL_LOSS",
+      "action": "MONITOR",
+      "pnl_pct": -0.692,
+      "stop_distance": null,
+      "position": {
+        "symbol": "SOLUSD",
+        "qty": 0.802963868,
+        "avg_price": 89.066331914,
+        "current_price": 88.45,
+        "market_value": 71.022154,
+        "unrealized_pnl": -0.494892,
+        "unrealized_pnl_pct": -0.692,
+        "cost_basis": 71.517046
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "timestamp": "2026-03-20T00:10:00Z",
+  "market_session": "OVERNIGHT",
+  "portfolio_status": {
+    "equity": 920.76,
+    "cash": 228.99,
+    "total_pnl": -14.98,
+    "total_pnl_pct": -1.60
+  },
+  "signals_generated": [
+    {
+      "symbol": "DOGEUSD",
+      "action": "PARTIAL EXIT 50%",
+      "type": "SELL",
+      "confidence": 65,
+      "rationale": "Position profit +3.23% exceeds +3% take-profit threshold",
+      "current_pnl_pct": 3.23,
+      "threshold_type": "TAKE_PROFIT",
+      "priority": "HIGH",
+      "status": "POSTED TO DISCORD",
+      "discord_message_id": "1484344017935405148"
+    }
+  ],
+  "positions_analysis": [
+    {
+      "symbol": "DOGEUSD",
+      "pnl_pct": 3.23,
+      "action": "PARTIAL EXIT",
+      "status": "GREEN - HIT TAKE PROFIT"
+    },
+    {
+      "symbol": "BONKUSD",
+      "pnl_pct": 0.30,
+      "action": "HOLD",
+      "status": "GREEN - MINOR GAIN"
+    },
+    {
+      "symbol": "SOLUSD",
+      "pnl_pct": -0.14,
+      "action": "HOLD",
+      "status": "NEUTRAL"
+    },
+    {
+      "symbol": "PEPEUSD",
+      "pnl_pct": -0.38,
+      "action": "HOLD",
+      "status": "RED - BELOW STOP"
+    },
+    {
+      "symbol": "LINKUSD",
+      "pnl_pct": -1.92,
+      "action": "HOLD",
+      "status": "RED - APPROACHING STOP"
+    },
+    {
+      "symbol": "BTCUSD",
+      "pnl_pct": -2.10,
+      "action": "HOLD",
+      "status": "RED - BELOW STOP"
+    }
+  ],
+  "market_movers": {
+    "top_gainers": [
+      {"symbol": "RENDER", "change_pct": 0.89},
+      {"symbol": "BCH", "change_pct": 0.43},
+      {"symbol": "SOL", "change_pct": 0.36},
+      {"symbol": "XRP", "change_pct": 0.34}
+    ],
+    "top_losers": [
+      {"symbol": "FIL", "change_pct": -0.32},
+      {"symbol": "YFI", "change_pct": -0.10},
+      {"symbol": "BONK", "change_pct": -0.08}
+    ]
+  },
+  "data_quality_issues": [
+    {
+      "field": "momentum_15m",
+      "issue": "All values showing 0.0",
+      "impact": "Cannot assess short-term momentum"
+    },
+    {
+      "field": "momentum_1h",
+      "issue": "All values showing 0.0",
+      "impact": "Cannot assess medium-term momentum"
+    }
+  ],
+  "recommendations": [
+    "Execute DOGEUSD partial exit at market open",
+    "Monitor BTCUSD and LINKUSD for further losses",
+    "Update momentum data using update_momentum.py script",
+    "Review stop-loss levels for positions below threshold"
+  ],
+  "next_update": "2026-03-20T01:00:00Z"
+}

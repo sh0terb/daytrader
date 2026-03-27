@@ -1,0 +1,118 @@
+🌅 **MORNING BRIEFING - TUESDAY, MARCH 17, 2026**
+*Pre-Market Analysis & Execution Plan*
+
+---
+
+## 📊 MARKET REGIME: **BULLISH MOMENTUM**
+**VIX:** 14.2 (Low Fear) | **Futures:** SPY +0.4%, QQQ +0.6% | **Theme:** Large-cap tech leading, small caps lagging
+
+---
+
+## 🎯 TODAY'S TOP TRADING SIGNALS
+
+### **TIER 1: IMMEDIATE EXECUTION (9:30 AM)**
+
+**1. NVDA - LONG** ⭐ *Highest Conviction*
+- **Entry:** $148.50 | **Stop:** $144.00 (-3.0%)
+- **Targets:** $155.00 (+4.4%), $160.00 (+7.7%)
+- **Size:** 20% of capital
+- **Why:** AI momentum, GTC conference catalyst, volume surge +40%
+- **Action:** Enter IMMEDIATELY at market open
+
+**2. QQQ - LONG**
+- **Entry:** $512.80 | **Stop:** $506.50 (-1.2%)
+- **Targets:** $520.00 (+1.4%), $527.50 (+2.9%)
+- **Size:** 18% of capital
+- **Why:** Tech sector strength, NVDA/AAPL lifting NASDAQ
+- **Action:** Enter after NVDA confirmation
+
+**3. SPY - LONG**
+- **Entry:** $585.50 | **Stop:** $580.00 (-0.9%)
+- **Targets:** $592.00 (+1.1%), $598.00 (+2.1%)
+- **Size:** 15% of capital
+- **Why:** Broad market participation, above key moving averages
+- **Action:** Enter for portfolio beta exposure
+
+---
+
+### **TIER 2: CONFIRMATION REQUIRED (10:00-11:00 AM)**
+
+**4. TSLA - LONG**
+- **Entry:** $312.80 | **Stop:** $305.00
+- **Targets:** $322.00, $330.00 | **Size:** 14%
+- **Why:** Bouncing off 200-day SMA, short squeeze potential (18% short interest)
+- **⚠️ WAIT for 30-min confirmation above $313.00**
+
+**5. AAPL - LONG**
+- **Entry:** $238.20 | **Stop:** $234.50
+- **Targets:** $243.00, $247.50 | **Size:** 13%
+- **Why:** Bull flag pattern, catching up to tech rally, defensive large cap
+- **Action:** Enter if SPY/QQQ showing strength
+
+---
+
+### **TIER 3: SHORT OPPORTUNITIES (11:00 AM+)**
+
+**6. IWM - SHORT** (Small Caps)
+- **Entry:** $232.40 | **Stop:** $236.00
+- **Targets:** $227.50, $223.00 | **Size:** 12%
+- **Why:** Relative weakness vs large caps, sector rotation out of small caps
+- **Action:** ONLY if SPY/QQQ rally confirmed and IWM lagging
+
+**7. BITI - SHORT** (Inverse Bitcoin ETF)
+- **Entry:** $12.40 | **Stop:** $13.20
+- **Targets:** $11.50, $10.80 | **Size:** 10%
+- **Why:** BTC strength at $68,500 pressuring inverse ETF
+- **⚠️ High risk - crypto volatility**
+
+**8. REKT - SHORT** (2x Inverse Crypto)
+- **Entry:** $8.85 | **Stop:** $9.40
+- **Targets:** $8.20, $7.60 | **Size:** 8%
+- **Why:** Leveraged inverse decaying in up market
+- **⚠️ VERY HIGH RISK - Only for experienced traders**
+
+---
+
+## 📈 EXPECTED PERFORMANCE
+
+**Best Case:** +3.85% portfolio gain (all targets hit)
+**Base Case:** +1.98% gain (most TP1 levels hit)  
+**Worst Case:** -2.31% loss (all stops hit)
+**Risk/Reward:** 1.67 (favorable)
+
+---
+
+## ⚠️ RISK MANAGEMENT RULES
+
+1. **Total Exposure:** 110% (10% leverage used)
+2. **All stops are HARD stops** - no mental stops
+3. **If VIX spikes above 16:** Pause new entries
+4. **If VIX spikes above 18:** Tighten all stops, reduce size by 25%
+5. **If 3+ positions hit stops:** Reassess market regime
+6. **Profit taking:** 50% at TP1, move stop to breakeven, let rest run
+
+---
+
+## ✅ PRE-MARKET CHECKLIST
+
+- [x] Market regime identified (Bullish Momentum)
+- [x] Key levels calculated for all positions
+- [x] Risk parameters set (stops, position sizes)
+- [x] Execution sequence planned (Tier 1 → Tier 2 → Tier 3)
+- [x] Contingency plans ready (VIX spike, reversal scenarios)
+
+---
+
+## 🎯 TODAY'S FOCUS
+
+**Primary Objective:** Capture tech momentum led by NVDA and QQQ
+**Key Risk:** Market reversal if VIX spikes or NVDA fails
+**Watch Closely:** VIX levels, NVDA price action, sector rotation signs
+
+**Remember:** Let winners run, cut losers quickly. Stick to the plan.
+
+---
+
+*Good luck and trade smart!* 🤖
+
+**Next Update:** Intraday at 12:00 PM EST

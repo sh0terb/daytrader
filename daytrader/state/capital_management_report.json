@@ -1,0 +1,135 @@
+{
+  "timestamp": "2026-03-26T18:41:53.109251Z",
+  "summary": {
+    "current_cash": 0,
+    "exit_value_targeted": 572.32352,
+    "projected_cash": 572.32352,
+    "investable_capital": 457.85881600000005,
+    "current_positions": 6,
+    "available_slots": 4,
+    "total_pending_signals": 13,
+    "signals_ready": 4,
+    "signals_awaiting": 9,
+    "capital_allocation_rate": 80.0
+  },
+  "execution_plan": {
+    "phase_1": {
+      "name": "Exit Positions",
+      "action": "Execute 4 exit signals to free up $572.32",
+      "priority": "IMMEDIATE",
+      "expected_cash": 572.32352
+    },
+    "phase_2": {
+      "name": "Enter New Positions",
+      "action": "Execute 4 highest-confidence signals",
+      "priority": "AFTER_EXITS",
+      "capital_allocated": 192.30070272000003
+    }
+  },
+  "signals_ready_for_execution": [
+    {
+      "symbol": "BTC",
+      "asset_class": "crypto",
+      "confidence": 0.85,
+      "allocated_capital": 45.78588160000001,
+      "priority": 1,
+      "type": "BUY"
+    },
+    {
+      "symbol": "ETH",
+      "asset_class": "crypto",
+      "confidence": 0.82,
+      "allocated_capital": 45.78588160000001,
+      "priority": 2,
+      "type": "BUY"
+    },
+    {
+      "symbol": "NVDA",
+      "asset_class": "stock",
+      "confidence": 0.78,
+      "allocated_capital": 54.94305792,
+      "priority": 3,
+      "type": "SHORT"
+    },
+    {
+      "symbol": "LINK",
+      "asset_class": "crypto",
+      "confidence": 0.76,
+      "allocated_capital": 45.78588160000001,
+      "priority": 4,
+      "type": "BUY"
+    }
+  ],
+  "signals_awaiting_capital": [
+    {
+      "symbol": "SOL",
+      "asset_class": "crypto",
+      "confidence": 0.75,
+      "status": "AWAITING_SLOT",
+      "reason": "Position limit reached"
+    },
+    {
+      "symbol": "IWM",
+      "asset_class": "stock",
+      "confidence": 0.75,
+      "status": "AWAITING_SLOT",
+      "reason": "Position limit reached"
+    },
+    {
+      "symbol": "AAPL",
+      "asset_class": "stock",
+      "confidence": 0.75,
+      "status": "AWAITING_SLOT",
+      "reason": "Position limit reached"
+    },
+    {
+      "symbol": "ADA",
+      "asset_class": "crypto",
+      "confidence": 0.73,
+      "status": "AWAITING_SLOT",
+      "reason": "Position limit reached"
+    },
+    {
+      "symbol": "TSLA",
+      "asset_class": "stock",
+      "confidence": 0.73,
+      "status": "AWAITING_SLOT",
+      "reason": "Position limit reached"
+    },
+    {
+      "symbol": "UNI",
+      "asset_class": "crypto",
+      "confidence": 0.72,
+      "status": "AWAITING_SLOT",
+      "reason": "Position limit reached"
+    },
+    {
+      "symbol": "AMZN",
+      "asset_class": "stock",
+      "confidence": 0.71,
+      "status": "AWAITING_SLOT",
+      "reason": "Position limit reached"
+    },
+    {
+      "symbol": "AVAX",
+      "asset_class": "crypto",
+      "confidence": 0.7,
+      "status": "AWAITING_SLOT",
+      "reason": "Position limit reached"
+    },
+    {
+      "symbol": "NFLX",
+      "asset_class": "stock",
+      "confidence": 0.68,
+      "status": "AWAITING_SLOT",
+      "reason": "Position limit reached"
+    }
+  ],
+  "recommendations": [
+    "Execute exit signals immediately to free up capital",
+    "Prioritize top 4 signals by confidence score",
+    "Consider increasing position limits if performance warrants",
+    "Monitor execution of exit signals before entering new positions",
+    "Set stop-losses at -2% for new positions to protect capital"
+  ]
+}

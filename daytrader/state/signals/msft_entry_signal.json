@@ -1,0 +1,21 @@
+{
+  "symbol": "MSFT",
+  "signal_type": "SWING_ENTRY",
+  "direction": "LONG",
+  "confidence": 0.81,
+  "entry_price_target": 520.00,
+  "stop_loss": 505.00,
+  "take_profit_1": 545.00,
+  "take_profit_2": 570.00,
+  "position_size_pct": 0.045,
+  "rationale": "Microsoft AI monetization via Copilot. Azure growth reaccelerating. Defensive tech with secular growth.",
+  "confluence_factors": [
+    "Copilot revenue inflection",
+    "Azure market share gains",
+    "Gaming division turnaround",
+    "Defensive premium justified"
+  ],
+  "timestamp": "2025-07-14T10:30:00Z",
+  "status": "ACTIVE",
+  "expires": "2025-07-15T10:30:00Z"
+}

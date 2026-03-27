@@ -1,0 +1,51 @@
+{
+  "timestamp": "2025-07-04T00:25:00Z",
+  "portfolio_summary": {
+    "total_value": 99.51,
+    "circuit_breaker": "YELLOW",
+    "sizing": "50%",
+    "total_positions": 10,
+    "crypto_positions": 9,
+    "stock_positions": 1,
+    "options_positions": 0
+  },
+  "position_performance": {
+    "winners": 1,
+    "losers": 9,
+    "best_performer": {
+      "symbol": "BTC",
+      "pnl_percent": 0.52,
+      "momentum": 0.67
+    },
+    "worst_performer": {
+      "symbol": "SOL",
+      "pnl_percent": -0.24,
+      "momentum": 0.55
+    }
+  },
+  "momentum_distribution": {
+    "strong_above_0.60": 3,
+    "moderate_0.50_0.60": 2,
+    "weak_0.40_0.50": 5,
+    "critical_below_0.40": 0
+  },
+  "action_items": {
+    "sells_triggered": 0,
+    "strong_buys": 4,
+    "holds": 6,
+    "new_entries": 0
+  },
+  "risk_indicators": [
+    "YELLOW circuit breaker active - maintain reduced sizing",
+    "All positions above sell thresholds - no forced exits",
+    "Portfolio showing mixed momentum - some weakness in altcoins",
+    "BTC and ETH showing strongest technicals - focus on these"
+  ],
+  "strategic_recommendations": [
+    "Priority: Hold BTC and ETH as core positions (strongest momentum)",
+    "Monitor: SOL and SUI for momentum breakdown below 0.50",
+    "Caution: ENA, AAVE, LINK, PENDLE approaching weak momentum zone",
+    "Avoid: New position entries until circuit breaker turns GREEN",
+    "Consider: Adding to BTC/ETH if momentum holds above 0.60"
+  ]
+}

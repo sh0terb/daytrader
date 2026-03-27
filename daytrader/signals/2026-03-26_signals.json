@@ -1,0 +1,198 @@
+{
+  "timestamp": "2026-03-26T09:00:00Z",
+  "signal_type": "daily_watchlist_signals",
+  "market_regime": "bullish_momentum",
+  "signals": [
+    {
+      "symbol": "NVDA",
+      "signal": "BUY",
+      "strength": "STRONG",
+      "entry_price": 152.50,
+      "stop_loss": 145.20,
+      "take_profit_1": 162.00,
+      "take_profit_2": 175.00,
+      "position_size": "15% of portfolio",
+      "timeframe": "4h/daily",
+      "technical_rationale": "Bullish MACD crossover on daily timeframe. Price above 20/50/200 EMA. RSI at 58 with upward momentum. Breaking out of ascending triangle pattern. Volume confirmation on recent move above $150 resistance.",
+      "risk_reward": "1:2.3",
+      "expected_hold_time": "5-10 trading days"
+    },
+    {
+      "symbol": "TSLA",
+      "signal": "BUY",
+      "strength": "STRONG",
+      "entry_price": 285.40,
+      "stop_loss": 272.80,
+      "take_profit_1": 305.00,
+      "take_profit_2": 325.00,
+      "position_size": "12% of portfolio",
+      "timeframe": "daily",
+      "technical_rationale": "Double bottom pattern completed at $260. Price broke above 50-day SMA with strong volume. RSI bullish divergence on recent low. Momentum accelerating with bullish MACD histogram expansion. Cybertruck production ramping positive sentiment.",
+      "risk_reward": "1:2.8",
+      "expected_hold_time": "7-14 trading days"
+    },
+    {
+      "symbol": "AAPL",
+      "signal": "BUY",
+      "strength": "MODERATE",
+      "entry_price": 198.75,
+      "stop_loss": 193.40,
+      "take_profit_1": 205.00,
+      "take_profit_2": 212.00,
+      "position_size": "10% of portfolio",
+      "timeframe": "4h",
+      "technical_rationale": "Consolidation breakout above $197 resistance. Holding above 20 and 50 EMA. RSI at 52, room to run. Apple Intelligence adoption driving services growth. Bullish flag pattern on 4-hour chart with measured move target at $210.",
+      "risk_reward": "1:2.1",
+      "expected_hold_time": "5-8 trading days"
+    },
+    {
+      "symbol": "MSFT",
+      "signal": "BUY",
+      "strength": "MODERATE",
+      "entry_price": 428.60,
+      "stop_loss": 418.90,
+      "take_profit_1": 440.00,
+      "take_profit_2": 455.00,
+      "position_size": "8% of portfolio",
+      "timeframe": "daily",
+      "technical_rationale": "Pullback to 20-day EMA support. Cloud revenue growth accelerating. AI Copilot integration expanding. RSI holding above 45 support. Bullish MACD crossover imminent. Strong institutional accumulation pattern.",
+      "risk_reward": "1:2.4",
+      "expected_hold_time": "6-10 trading days"
+    },
+    {
+      "symbol": "GOOGL",
+      "signal": "BUY",
+      "strength": "MODERATE",
+      "entry_price": 165.30,
+      "stop_loss": 160.50,
+      "take_profit_1": 172.00,
+      "take_profit_2": 180.00,
+      "position_size": "8% of portfolio",
+      "timeframe": "daily",
+      "technical_rationale": "Bouncing off 50-day SMA support. Gemini AI model gaining traction. Search revenue stabilizing. RSI bullish crossover at 48. Volume profile shows support at $162-164 zone. Ascending triangle breakout target $175.",
+      "risk_reward": "1:2.6",
+      "expected_hold_time": "8-12 trading days"
+    },
+    {
+      "symbol": "AMZN",
+      "signal": "BUY",
+      "strength": "MODERATE",
+      "entry_price": 185.90,
+      "stop_loss": 180.20,
+      "take_profit_1": 193.00,
+      "take_profit_2": 200.00,
+      "position_size": "8% of portfolio",
+      "timeframe": "daily",
+      "technical_rationale": "AWS growth re-accelerating. Retail margins expanding. Price holding above 200-day SMA. RSI breakout above 50. Bullish engulfing candle on daily chart. Prime subscription price increase positive for margins.",
+      "risk_reward": "1:2.3",
+      "expected_hold_time": "7-11 trading days"
+    },
+    {
+      "symbol": "NIO",
+      "signal": "BUY",
+      "strength": "HIGH_RISK",
+      "entry_price": 8.45,
+      "stop_loss": 7.80,
+      "take_profit_1": 9.50,
+      "take_profit_2": 10.80,
+      "position_size": "5% of portfolio",
+      "timeframe": "4h",
+      "technical_rationale": "Oversold bounce from $7.50 support. Chinese EV policy support announced. RSI divergence on 4-hour chart. Volume spike on recent move. High beta play on EV sector recovery. Risky but asymmetric setup.",
+      "risk_reward": "1:3.2",
+      "expected_hold_time": "5-10 trading days"
+    },
+    {
+      "symbol": "ENPH",
+      "signal": "BUY",
+      "strength": "MODERATE",
+      "entry_price": 112.30,
+      "stop_loss": 106.50,
+      "take_profit_1": 120.00,
+      "take_profit_2": 128.00,
+      "position_size": "6% of portfolio",
+      "timeframe": "daily",
+      "technical_rationale": "Solar sector bottoming. Enphase battery storage demand growing. Price above 20-day EMA for first time in 3 weeks. MACD bullish crossover. RSI breakout above 45. Residential solar incentives supportive.",
+      "risk_reward": "1:2.5",
+      "expected_hold_time": "8-15 trading days"
+    },
+    {
+      "symbol": "SEDG",
+      "signal": "BUY",
+      "strength": "HIGH_RISK",
+      "entry_price": 45.80,
+      "stop_loss": 42.30,
+      "take_profit_1": 51.00,
+      "take_profit_2": 58.00,
+      "position_size": "4% of portfolio",
+      "timeframe": "daily",
+      "technical_rationale": "Deep value solar play. Oversold RSI at 35 showing divergence. Short interest high - potential squeeze. European market exposure recovering. Turnaround story with high risk/reward. Tight stop required.",
+      "risk_reward": "1:3.5",
+      "expected_hold_time": "10-20 trading days"
+    },
+    {
+      "symbol": "JPM",
+      "signal": "BUY",
+      "strength": "MODERATE",
+      "entry_price": 168.20,
+      "stop_loss": 164.50,
+      "take_profit_1": 173.00,
+      "take_profit_2": 178.00,
+      "position_size": "7% of portfolio",
+      "timeframe": "daily",
+      "technical_rationale": "Banking sector strength on rate environment. Net interest margins improving. Price consolidating above 50-day SMA. RSI at 53 with room to run. Dividend yield attractive at 2.4%. Breakout above $167 resistance.",
+      "risk_reward": "1:2.1",
+      "expected_hold_time": "6-12 trading days"
+    },
+    {
+      "symbol": "V",
+      "signal": "BUY",
+      "strength": "MODERATE",
+      "entry_price": 285.60,
+      "stop_loss": 280.40,
+      "take_profit_1": 292.00,
+      "take_profit_2": 300.00,
+      "position_size": "7% of portfolio",
+      "timeframe": "4h",
+      "technical_rationale": "Payments volume growth stable. Cross-border transactions recovering. Price in ascending triangle pattern. RSI holding above 50 support. Consumer spending resilient. Breakout above $284 resistance level.",
+      "risk_reward": "1:2.4",
+      "expected_hold_time": "5-9 trading days"
+    }
+  ],
+  "market_context": {
+    "overall_sentiment": "Bullish",
+    "vix_level": 14.2,
+    "sp500_trend": "Uptrend",
+    "nasdaq_trend": "Uptrend",
+    "sector_strength": ["Technology", "Financials", "Consumer Discretionary"],
+    "sector_weakness": ["Utilities", "Real Estate"],
+    "key_events_today": [
+      "Fed speakers on monetary policy",
+      "GDP revision data",
+      "Jobless claims",
+      "Multiple tech conferences"
+    ],
+    "risk_factors": [
+      "Geopolitical tensions",
+      "Oil price volatility",
+      "China economic data"
+    ]
+  },
+  "portfolio_allocation_recommendation": {
+    "total_signals": 11,
+    "estimated_capital_deployment": "90% of available cash ($75.51)",
+    "sector_diversification": {
+      "technology": 45,
+      "ev_auto": 12,
+      "solar_renewable": 10,
+      "financials": 15,
+      "payments": 8,
+      "cash_reserve": 10
+    },
+    "risk_management": {
+      "max_position_size": "15%",
+      "max_sector_exposure": "45%",
+      "stop_loss_discipline": "Mandatory",
+      "profit_taking_strategy": "Scale out at TP1, trail stop at TP2"
+    }
+  }
+}

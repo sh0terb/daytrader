@@ -1,0 +1,641 @@
+{
+  "agent_id": "quant",
+  "agent_name": "Quant Agent",
+  "description": "Signal generation and quantitative analysis for day trading",
+  "version": "1.0.0",
+  "tools": [
+    {
+      "name": "generate_signal",
+      "description": "Generate trading signal from technical analysis",
+      "module": "signals.signal_generator",
+      "function": "generate_trading_signal",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "Stock symbol to analyze"
+          },
+          "price": {
+            "type": "number",
+            "description": "Current price"
+          },
+          "price_history": {
+            "type": "array",
+            "description": "OHLCV price history (optional)",
+            "items": {
+              "type": "object",
+              "properties": {
+                "open": {"type": "number"},
+                "high": {"type": "number"},
+                "low": {"type": "number"},
+                "close": {"type": "number"},
+                "volume": {"type": "number"}
+              }
+            }
+          }
+        },
+        "required": ["symbol", "price"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Trading signal with direction, strength, confidence, and components"
+      },
+      "examples": [
+        {
+          "call": "generate_signal(symbol='AAPL', price=150.0)",
+          "result": {"direction": "bullish", "strength": 0.75, "confidence": 0.8}
+        }
+      ]
+    },
+    {
+      "name": "batch_generate_signals",
+      "description": "Generate signals for multiple symbols",
+      "module": "signals.signal_generator",
+      "function": "batch_generate_signals",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbols": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "List of stock symbols"
+          },
+          "prices": {
+            "type": "object",
+            "description": "Dict mapping symbol to current price"
+          },
+          "histories": {
+            "type": "object",
+            "description": "Dict mapping symbol to price history (optional)"
+          }
+        },
+        "required": ["symbols", "prices"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Dict mapping symbol to signal"
+      }
+    },
+    {
+      "name": "validate_signal",
+      "description": "Validate a trading signal against risk parameters",
+      "module": "signals.signal_validator",
+      "function": "validate_signal",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "signal": {
+            "type": "object",
+            "description": "Signal to validate"
+          },
+          "context": {
+            "type": "object",
+            "description": "Validation context (positions, market conditions, etc.)"
+          }
+        },
+        "required": ["signal"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Validation result with status and checks"
+      }
+    },
+    {
+      "name": "filter_valid_signals",
+      "description": "Filter signals to only valid ones",
+      "module": "signals.signal_validator",
+      "function": "filter_valid_signals",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "signals": {
+            "type": "array",
+            "description": "List of signals to filter"
+          },
+          "context": {
+            "type": "object",
+            "description": "Validation context"
+          }
+        },
+        "required": ["signals"]
+      },
+      "returns": {
+        "type": "array",
+        "description": "List of valid signals"
+      }
+    },
+    {
+      "name": "analyze_options",
+      "description": "Analyze options chain for trading signals",
+      "module": "signals.options_analysis",
+      "function": "analyze_options",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "Stock symbol"
+          },
+          "current_price": {
+            "type": "number",
+            "description": "Current stock price"
+          },
+          "options_chain": {
+            "type": "array",
+            "description": "Options chain data (optional)"
+          }
+        },
+        "required": ["symbol", "current_price"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Options analysis with sentiment, PCR, max pain, etc."
+      }
+    },
+    {
+      "name": "get_options_sentiment",
+      "description": "Get options-based sentiment for a symbol",
+      "module": "signals.options_analysis",
+      "function": "get_options_sentiment",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "Stock symbol"
+          },
+          "current_price": {
+            "type": "number",
+            "description": "Current stock price"
+          }
+        },
+        "required": ["symbol", "current_price"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Sentiment dict with PCR, IV, gamma exposure"
+      }
+    },
+    {
+      "name": "detect_unusual_options",
+      "description": "Detect unusual options activity",
+      "module": "signals.options_analysis",
+      "function": "detect_unusual_options_activity",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "Stock symbol"
+          },
+          "options_chain": {
+            "type": "array",
+            "description": "Options chain data"
+          }
+        },
+        "required": ["symbol", "options_chain"]
+      },
+      "returns": {
+        "type": "array",
+        "description": "List of unusual activity signals"
+      }
+    },
+    {
+      "name": "calculate_trade_risk",
+      "description": "Calculate risk/reward for a trade",
+      "module": "signals.risk_reward",
+      "function": "calculate_trade_risk",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "Stock symbol"
+          },
+          "direction": {
+            "type": "string",
+            "enum": ["long", "short"],
+            "description": "Trade direction"
+          },
+          "entry": {
+            "type": "number",
+            "description": "Entry price"
+          },
+          "stop_loss": {
+            "type": "number",
+            "description": "Stop loss price"
+          },
+          "take_profit": {
+            "type": "number",
+            "description": "Take profit price"
+          },
+          "account_value": {
+            "type": "number",
+            "description": "Account value"
+          },
+          "risk_percent": {
+            "type": "number",
+            "default": 1.0,
+            "description": "Risk percentage per trade"
+          }
+        },
+        "required": ["symbol", "direction", "entry", "stop_loss", "take_profit", "account_value"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Risk/reward calculation with position sizing"
+      }
+    },
+    {
+      "name": "get_position_size",
+      "description": "Get recommended position size",
+      "module": "signals.risk_reward",
+      "function": "get_position_size",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "Stock symbol"
+          },
+          "account_value": {
+            "type": "number",
+            "description": "Account value"
+          },
+          "entry": {
+            "type": "number",
+            "description": "Entry price"
+          },
+          "stop_loss": {
+            "type": "number",
+            "description": "Stop loss price"
+          },
+          "method": {
+            "type": "string",
+            "enum": ["fixed", "volatility", "kelly"],
+            "default": "fixed",
+            "description": "Position sizing method"
+          },
+          "risk_percent": {
+            "type": "number",
+            "default": 1.0,
+            "description": "Risk percentage"
+          }
+        },
+        "required": ["symbol", "account_value", "entry", "stop_loss"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Position sizing recommendation"
+      }
+    },
+    {
+      "name": "get_optimal_stops",
+      "description": "Calculate optimal stop loss and take profit levels",
+      "module": "signals.risk_reward",
+      "function": "get_optimal_stops",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "entry": {
+            "type": "number",
+            "description": "Entry price"
+          },
+          "direction": {
+            "type": "string",
+            "enum": ["long", "short"],
+            "description": "Trade direction"
+          },
+          "atr": {
+            "type": "number",
+            "description": "Average True Range (optional)"
+          }
+        },
+        "required": ["entry", "direction"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Stop loss and take profit recommendations"
+      }
+    },
+    {
+      "name": "analyze_confluence",
+      "description": "Analyze confluence of multiple signals",
+      "module": "signals.confluence",
+      "function": "analyze_confluence",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "Stock symbol"
+          },
+          "factors": {
+            "type": "array",
+            "description": "List of confluence factors",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {"type": "string"},
+                "category": {"type": "string"},
+                "direction": {"type": "string"},
+                "strength": {"type": "number"},
+                "weight": {"type": "number"},
+                "timeframe": {"type": "string"}
+              }
+            }
+          }
+        },
+        "required": ["symbol"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Confluence analysis with overall direction and score"
+      }
+    },
+    {
+      "name": "get_confluence_score",
+      "description": "Get confluence score for a symbol",
+      "module": "signals.confluence",
+      "function": "get_confluence_score",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "Stock symbol"
+          },
+          "factors": {
+            "type": "array",
+            "description": "List of confluence factors (optional)"
+          }
+        },
+        "required": ["symbol"]
+      },
+      "returns": {
+        "type": "number",
+        "description": "Confluence score (0-1)"
+      }
+    },
+    {
+      "name": "check_high_confluence",
+      "description": "Check if symbol has high confluence",
+      "module": "signals.confluence",
+      "function": "check_high_confluence",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "Stock symbol"
+          },
+          "min_score": {
+            "type": "number",
+            "default": 0.7,
+            "description": "Minimum confluence score"
+          },
+          "factors": {
+            "type": "array",
+            "description": "List of confluence factors (optional)"
+          }
+        },
+        "required": ["symbol"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "High confluence check with direction"
+      }
+    },
+    {
+      "name": "save_signal",
+      "description": "Save a signal to the database",
+      "module": "signals.signal_persistence",
+      "function": "save_signal",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "signal": {
+            "type": "object",
+            "description": "Signal to save"
+          },
+          "status": {
+            "type": "string",
+            "default": "new",
+            "description": "Initial status"
+          }
+        },
+        "required": ["signal"]
+      },
+      "returns": {
+        "type": "integer",
+        "description": "Signal ID"
+      }
+    },
+    {
+      "name": "get_signal",
+      "description": "Get a signal by ID",
+      "module": "signals.signal_persistence",
+      "function": "get_signal",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "signal_id": {
+            "type": "integer",
+            "description": "Signal ID"
+          }
+        },
+        "required": ["signal_id"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Signal dictionary or null"
+      }
+    },
+    {
+      "name": "get_active_signals",
+      "description": "Get all active signals",
+      "module": "signals.signal_persistence",
+      "function": "get_active_signals",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "integer",
+            "default": 50,
+            "description": "Maximum results"
+          }
+        }
+      },
+      "returns": {
+        "type": "array",
+        "description": "List of active signals"
+      }
+    },
+    {
+      "name": "get_signal_stats",
+      "description": "Get signal statistics",
+      "module": "signals.signal_persistence",
+      "function": "get_signal_stats",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "Filter by symbol (optional)"
+          },
+          "days": {
+            "type": "integer",
+            "default": 30,
+            "description": "Days to include"
+          }
+        }
+      },
+      "returns": {
+        "type": "object",
+        "description": "Statistics including win rate, avg win/loss"
+      }
+    },
+    {
+      "name": "update_signal_status",
+      "description": "Update signal status",
+      "module": "signals.signal_persistence",
+      "function": "update_signal_status",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "signal_id": {
+            "type": "integer",
+            "description": "Signal ID"
+          },
+          "status": {
+            "type": "string",
+            "description": "New status"
+          },
+          "notes": {
+            "type": "string",
+            "description": "Optional notes"
+          }
+        },
+        "required": ["signal_id", "status"]
+      },
+      "returns": {
+        "type": "boolean",
+        "description": "Success status"
+      }
+    },
+    {
+      "name": "detect_crypto_signals",
+      "description": "Detect crypto trading signals",
+      "module": "signals.crypto_signals",
+      "function": "detect_crypto_signals",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "Crypto symbol (e.g., BTC, ETH)"
+          },
+          "current_price": {
+            "type": "object",
+            "description": "Current price data"
+          },
+          "price_history": {
+            "type": "array",
+            "description": "Historical prices (optional)"
+          }
+        },
+        "required": ["symbol", "current_price"]
+      },
+      "returns": {
+        "type": "object",
+        "description": "Crypto analysis with all signals"
+      }
+    },
+    {
+      "name": "scan_crypto_market",
+      "description": "Scan crypto market for signals",
+      "module": "signals.crypto_signals",
+      "function": "scan_crypto_market",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbols": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "Symbols to scan (default: major cryptos)"
+          }
+        }
+      },
+      "returns": {
+        "type": "object",
+        "description": "Dict with all analyses"
+      }
+    },
+    {
+      "name": "get_crypto_breakouts",
+      "description": "Get crypto breakout signals",
+      "module": "signals.crypto_signals",
+      "function": "get_crypto_breakouts",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbols": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "Symbols to check"
+          },
+          "min_strength": {
+            "type": "number",
+            "default": 0.5,
+            "description": "Minimum strength threshold"
+          }
+        }
+      },
+      "returns": {
+        "type": "array",
+        "description": "List of breakout signals"
+      }
+    }
+  ],
+  "workflow": {
+    "signal_generation": {
+      "trigger": "on_demand",
+      "steps": [
+        {"tool": "generate_signal", "params": {"symbol": "$symbol", "price": "$price"}},
+        {"tool": "analyze_options", "params": {"symbol": "$symbol", "current_price": "$price"}},
+        {"tool": "analyze_confluence", "params": {"symbol": "$symbol"}},
+        {"tool": "validate_signal", "params": {"signal": "$generated_signal"}},
+        {"tool": "calculate_trade_risk", "params": {"symbol": "$symbol"}}
+      ]
+    },
+    "batch_analysis": {
+      "trigger": "scheduled",
+      "schedule": "every 30 minutes during market hours",
+      "steps": [
+        {"tool": "batch_generate_signals", "params": {"symbols": "$watchlist"}},
+        {"tool": "filter_valid_signals", "params": {"signals": "$signals"}},
+        {"tool": "save_signal", "params": {"signal": "$valid_signals"}}
+      ]
+    },
+    "crypto_monitoring": {
+      "trigger": "scheduled",
+      "schedule": "every 15 minutes",
+      "steps": [
+        {"tool": "scan_crypto_market", "params": {}},
+        {"tool": "get_crypto_breakouts", "params": {"min_strength": 0.6}}
+      ]
+    }
+  },
+  "error_handling": {
+    "retry_count": 3,
+    "retry_delay_seconds": 5,
+    "fallback_behavior": "return_cached_data",
+    "notification_on_failure": true
+  },
+  "output_channels": {
+    "signals": "discord:daytrader-signals",
+    "alerts": "discord:daytrader-alerts",
+    "reports": "discord:daytrader-reports"
+  }
+}

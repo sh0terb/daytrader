@@ -1,0 +1,39 @@
+# Trading Bot Notification Configuration
+# Copy this file to config/notifications.conf and update with your credentials
+
+# Discord Webhook (for Discord notifications)
+# Get from: Server Settings > Integrations > Webhooks
+# export DISCORD_WEBHOOK_URL="https://discord.com/api/webhooks/YOUR_WEBHOOK_URL"
+
+# Slack Webhook (for Slack notifications)
+# Get from: https://api.slack.com/messaging/webhooks
+# export SLACK_WEBHOOK_URL="https://hooks.slack.com/services/YOUR/WEBHOOK/URL"
+
+# Email Configuration (for email notifications)
+# export EMAIL_TO="your-email@example.com"
+# export SMTP_CONFIG="smtp.gmail.com:587"
+# export SMTP_USER="your-email@gmail.com"
+# export SMTP_PASS="your-app-password"
+
+# Desktop Notifications (usually no config needed)
+# Ensure libnotify is installed on Linux
+# Ensure terminal-notifier is installed on macOS
+
+# Alert Sound
+# Place a sound file at sounds/alert.wav
+# Supported formats: WAV, OGG
+
+# Notification Preferences
+export NOTIFY_ON_SIGNALS=true
+export NOTIFY_ON_FILLS=true
+export NOTIFY_ON_ERRORS=true
+export NOTIFY_ON_PNL=true
+
+# Minimum confidence threshold for notifications (0-100)
+export MIN_CONFIDENCE_FOR_NOTIFICATION=70
+
+# Cooldown between similar notifications (seconds)
+export NOTIFICATION_COOLDOWN=300
+
+# Test mode (set to true to log instead of send)
+export NOTIFICATION_TEST_MODE=false

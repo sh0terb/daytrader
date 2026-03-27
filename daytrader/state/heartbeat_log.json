@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-03-22T05:45:01Z",
+  "action": "heartbeat",
+  "status": "active",
+  "message": "System heartbeat - all systems operational",
+  "account_equity": 851.74,
+  "active_positions": 12,
+  "market_status": "OVERNIGHT",
+  "circuit_breaker_tier": "green",
+  "can_trade": true
+}

@@ -1,0 +1,131 @@
+{
+  "_comment": "DayTrader Port Configuration File - SANITIZED VERSION (No Credentials)",
+  "_generated": "2026-03-02T10:30:00Z",
+  "_version": "1.0.0",
+  "_warning": "This is a sanitized version. Replace all 'YOUR_*' values with actual credentials.",
+  
+  "account_settings": {
+    "starting_equity": 10000.0,
+    "account_balance": 10000,
+    "paper_trading": true,
+    "max_positions": 5,
+    "max_risk_per_sector_percent": 3,
+    "risk_per_trade_percent": 1
+  },
+
+  "risk_management": {
+    "stop_loss_percent": 2.0,
+    "take_profit_percent": 4.0,
+    "trailing_stop_percent": 1.5,
+    "max_hold_time_minutes": 120,
+    "max_daily_deployment": 0.50,
+    "max_per_trade": 0.10,
+    "circuit_breakers": {
+      "circuit_breaker_5": 5,
+      "circuit_breaker_10": 10,
+      "circuit_breaker_15": 15
+    }
+  },
+
+  "position_sizing": {
+    "default_position_size": 1000,
+    "min_position_size": 100,
+    "max_position_size": 2000,
+    "size_by_confidence": true,
+    "confidence_multiplier": {
+      "50-60": 0.5,
+      "60-70": 0.75,
+      "70-80": 1.0,
+      "80-90": 1.25,
+      "90-100": 1.5
+    }
+  },
+
+  "order_parameters": {
+    "default_order_type": "MARKET",
+    "time_in_force": "GTC",
+    "allow_premarket": false,
+    "allow_afterhours": false
+  },
+
+  "exchanges": {
+    "alpaca": {
+      "enabled": true,
+      "api_key": "YOUR_ALPACA_API_KEY",
+      "api_secret": "YOUR_ALPACA_SECRET_KEY",
+      "base_url": "https://paper-api.alpaca.markets",
+      "paper_trading": true,
+      "fees": {
+        "per_trade": 0.01,
+        "per_share": 0.0005
+      },
+      "min_notional": 50,
+      "position_sizing": {
+        "default": 1000,
+        "max_per_stock": 2000
+      }
+    },
+    
+    "binance": {
+      "enabled": true,
+      "api_key": "YOUR_BINANCE_API_KEY",
+      "api_secret": "YOUR_BINANCE_API_SECRET",
+      "testnet": true,
+      "fees": {
+        "maker": 0.001,
+        "taker": 0.001
+      },
+      "min_notional": 10,
+      "position_sizing": {
+        "default": 500,
+        "max_per_pair": 1000
+      }
+    }
+  },
+
+  "data_providers": {
+    "finnhub": {
+      "api_key": "YOUR_FINNHUB_API_KEY",
+      "rate_limit": "60 calls/minute",
+      "endpoint": "https://finnhub.io/api/v1"
+    }
+  },
+
+  "discord": {
+    "enabled": true,
+    "channel_id": "YOUR_DISCORD_CHANNEL_ID",
+    "webhook_url": "YOUR_DISCORD_WEBHOOK_URL",
+    "bot_token": "YOUR_DISCORD_BOT_TOKEN",
+    "client_id": "YOUR_DISCORD_CLIENT_ID",
+    "owner_id": "YOUR_DISCORD_USER_ID",
+    "guild_id": "YOUR_DISCORD_GUILD_ID"
+  },
+
+  "database": {
+    "path": "~/.openclaw/workspace/daytrader/db/trades.db"
+  },
+
+  "file_paths": {
+    "config_dir": "~/.openclaw/workspace/daytrader/config",
+    "state_dir": "~/.openclaw/workspace/daytrader/state",
+    "log_dir": "~/.openclaw/workspace/daytrader/logs",
+    "data_dir": "~/.openclaw/workspace/daytrader/data"
+  },
+
+  "migration_notes": {
+    "sensitive_fields": [
+      "exchanges.alpaca.api_key",
+      "exchanges.alpaca.api_secret", 
+      "exchanges.binance.api_key",
+      "exchanges.binance.api_secret",
+      "data_providers.finnhub.api_key",
+      "discord.webhook_url",
+      "discord.bot_token",
+      "discord.client_id"
+    ],
+    "environment_variables": {
+      "description": "These can be loaded from environment variables if prefixed with DAYTRADER_",
+      "example": "DAYTRADER_ALPACA_API_KEY=your_key"
+    }
+  }
+}

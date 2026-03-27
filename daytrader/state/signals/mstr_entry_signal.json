@@ -1,0 +1,21 @@
+{
+  "symbol": "MSTR",
+  "signal_type": "ENTRY",
+  "direction": "LONG",
+  "confidence": 0.70,
+  "entry_price_target": 2150.00,
+  "stop_loss": 2000.00,
+  "take_profit_1": 2350.00,
+  "take_profit_2": 2500.00,
+  "position_size_pct": 0.03,
+  "rationale": "MicroStrategy as leveraged Bitcoin proxy. BTC strength thesis. Premium to NAV acceptable given strategy execution.",
+  "confluence_factors": [
+    "Bitcoin holding support",
+    "BTC accumulation thesis intact",
+    "Options flow showing interest",
+    "Correlation to COIN high"
+  ],
+  "timestamp": "2025-07-14T10:30:00Z",
+  "status": "ACTIVE",
+  "expires": "2025-07-15T10:30:00Z"
+}

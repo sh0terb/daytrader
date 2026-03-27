@@ -1,0 +1,58 @@
+{
+  "timestamp": "2026-03-23T14:00:00Z",
+  "signals": [
+    {
+      "signal_id": "SIG-SHIB-LONG-20260323140000",
+      "instrument": "SHIBUSD",
+      "direction": "LONG",
+      "confidence": 85,
+      "status": "NEW",
+      "entry_price": 0.00000576,
+      "stop_loss": 0.00000562,
+      "take_profit": 0.00000605,
+      "confluence_factors": [
+        "Strong 1h momentum: +1.05%",
+        "Positive 15m momentum: +0.35%",
+        "Memecoin resilience despite macro fears",
+        "Morning briefing top setup #1"
+      ],
+      "notes": "SHIB showing strongest momentum on watchlist. Memecoin defying geopolitical tensions with sustained upward movement across timeframes. Entry at current price, target +5% gain."
+    },
+    {
+      "signal_id": "SIG-FIL-LONG-20260323140000",
+      "instrument": "FILUSD",
+      "direction": "LONG",
+      "confidence": 75,
+      "status": "NEW",
+      "entry_price": 0.85236,
+      "stop_loss": 0.828,
+      "take_profit": 0.895,
+      "confluence_factors": [
+        "Solid 1h momentum: +0.69%",
+        "Decentralized storage narrative heating up",
+        "Minor 15m pullback (-0.02%) provides entry",
+        "Morning briefing top setup #3"
+      ],
+      "notes": "FIL displaying sustained hourly momentum. Decentralized storage sector showing strength. Risk-managed entry with 2.8% stop loss for 5% target."
+    },
+    {
+      "signal_id": "SIG-PAXG-SHORT-20260323140000",
+      "instrument": "PAXGUSD",
+      "direction": "SHORT",
+      "confidence": 80,
+      "status": "NEW",
+      "entry_price": 4364.48,
+      "stop_loss": 4462,
+      "take_profit": 4180,
+      "confluence_factors": [
+        "Strong bearish 1h momentum: -1.92%",
+        "Gold in bear market (-20% from Jan peaks)",
+        "Negative macro sentiment on precious metals",
+        "Morning briefing identified short opportunity"
+      ],
+      "notes": "PAXG showing significant downward momentum. Gold bear market continues with geopolitical tensions not supporting traditional safe havens. Short with tight risk management."
+    }
+  ],
+  "last_generation": "2026-03-23T14:00:00Z",
+  "source": "stock_signals_agent"
+}

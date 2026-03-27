@@ -1,0 +1,86 @@
+{
+  "timestamp": "2026-03-27T10:30:00.000Z",
+  "signals": [
+    {
+      "symbol": "QQQ",
+      "type": "LONG",
+      "entry": 583.00,
+      "confidence": 73,
+      "rationale": "QQQ holding above support at $575 despite crypto weakness. Tech sector showing relative strength. 1h momentum building with RSI at 52. Awaiting breakout above $585 for confirmation.",
+      "technical": {
+        "rsi_1h": 52,
+        "support": 575,
+        "resistance": 590,
+        "trend": "neutral-bullish",
+        "momentum_15m": 0.3,
+        "momentum_1h": 0.4
+      },
+      "risk_factors": ["crypto_contagion", "nvda_volatility"],
+      "position_size": 0.15
+    },
+    {
+      "symbol": "SPY",
+      "type": "LONG",
+      "entry": 653.68,
+      "confidence": 70,
+      "rationale": "SPY testing support at $648. Broader market showing resilience despite crypto headwinds. RSI neutral at 48. Wait for move above $655 before full position.",
+      "technical": {
+        "rsi_1h": 48,
+        "support": 648,
+        "resistance": 660,
+        "trend": "neutral",
+        "momentum_15m": 0.2,
+        "momentum_1h": 0.1
+      },
+      "risk_factors": ["crypto_contagion", "market_breadth"],
+      "position_size": 0.15
+    },
+    {
+      "symbol": "NVDA",
+      "type": "LONG",
+      "entry": 148.50,
+      "confidence": 75,
+      "rationale": "NVDA showing strength relative to crypto sector. Holding above $145 support. AI sector leadership intact. RSI 1h at 55 with positive divergence. Strong volume profile.",
+      "technical": {
+        "rsi_1h": 55,
+        "support": 145,
+        "resistance": 155,
+        "trend": "bullish",
+        "momentum_15m": 0.5,
+        "momentum_1h": 0.6
+      },
+      "risk_factors": ["high_beta", "semiconductor_cyclical"],
+      "position_size": 0.20
+    },
+    {
+      "symbol": "NFLX",
+      "type": "HOLD",
+      "entry": 93.16,
+      "confidence": 65,
+      "rationale": "NFLX near stop loss at $92.50. Earnings reaction still settling. Wait for stabilization above $94 before adding. Current position at risk.",
+      "technical": {
+        "rsi_1h": 42,
+        "support": 92.50,
+        "resistance": 96,
+        "trend": "bearish",
+        "momentum_15m": -0.3,
+        "momentum_1h": -0.8
+      },
+      "risk_factors": ["earnings_volatility", "stop_loss_near"],
+      "position_size": 0.0
+    }
+  ],
+  "market_context": {
+    "mood": "neutral-cautious",
+    "crypto_weakness": -3.09,
+    "vix_level": "moderate",
+    "breadth": "mixed",
+    "leadership": "tech_relative_strength"
+  },
+  "trading_plan": {
+    "priority": "wait_for_momentum",
+    "max_positions": 3,
+    "position_sizing": "conservative",
+    "notes": "Market showing resilience but crypto contagion risk remains. Focus on relative strength in tech. Wait for QQQ > $585 and SPY > $655 for confirmation. NVDA showing best setup."
+  }
+}

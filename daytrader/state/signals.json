@@ -1,0 +1,74 @@
+{
+  "timestamp": "2026-03-26T15:20:00Z",
+  "signals": [
+    {
+      "action": "BUY",
+      "symbol": "BTC",
+      "quantity": 0.00036,
+      "price": 69500,
+      "position_size_usd": 25.0,
+      "confidence": 0.85,
+      "stop_loss": 66500,
+      "take_profit": 72000,
+      "timeframe": "1-5 days",
+      "reasoning": "Institutional accumulation phase. ETF inflows positive. Break above 70K resistance targets 72K-75K. Weekly MACD bullish. High conviction play.",
+      "priority": 1,
+      "asset_class": "crypto",
+      "status": "PENDING_EXECUTION"
+    },
+    {
+      "action": "BUY",
+      "symbol": "LINK",
+      "quantity": 0.872,
+      "price": 17.2,
+      "position_size_usd": 15.0,
+      "confidence": 0.76,
+      "stop_loss": 16.2,
+      "take_profit": 18.5,
+      "timeframe": "2-4 days",
+      "reasoning": "Oracle demand increasing. Above 17 support. CCIP adoption growing. Defensive alt play with strong fundamentals.",
+      "priority": 1,
+      "asset_class": "crypto",
+      "status": "PENDING_EXECUTION"
+    },
+    {
+      "action": "BUY",
+      "symbol": "IWM",
+      "quantity": 0.108,
+      "price": 232.45,
+      "position_size_usd": 25.0,
+      "confidence": 0.75,
+      "stop_loss": 230.8,
+      "take_profit": 236.2,
+      "timeframe": "intraday",
+      "reasoning": "Russell 2000 showing relative strength in pre-market. Small caps leading with +0.6% move. Breaking above 15min VWAP with volume confirmation.",
+      "priority": 2,
+      "asset_class": "stock",
+      "status": "PENDING_EXECUTION"
+    },
+    {
+      "action": "BUY",
+      "symbol": "ADA",
+      "quantity": 15.38,
+      "price": 0.65,
+      "position_size_usd": 10.0,
+      "confidence": 0.73,
+      "stop_loss": 0.62,
+      "take_profit": 0.72,
+      "timeframe": "3-6 days",
+      "reasoning": "Cardano development activity high. Staking participation strong. Network upgrades ongoing. Mid-cap alt with upside potential.",
+      "priority": 2,
+      "asset_class": "crypto",
+      "status": "PENDING_EXECUTION"
+    }
+  ],
+  "summary": {
+    "total_signals": 4,
+    "total_capital_required": 75.0,
+    "cash_remaining": 60.84,
+    "positions_after_execution": 10,
+    "circuit_breaker_tier": "GREEN",
+    "market_regime": "volatile",
+    "execution_rationale": "GREEN tier - processed 4 highest confidence signals within position limits. Skipped existing positions (ETH, SOL) and borderline signals due to volatile market regime."
+  }
+}

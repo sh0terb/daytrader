@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-03-09T00:38:00Z",
+  "heartbeat_time": "2026-03-08T20:38:00-05:00",
+  "market_status": "CLOSED",
+  "positions_checked": 2,
+  "arb_usd": {
+    "action": "HOLD",
+    "reason": "-1.11% PnL, stop-loss at -3%, 7% gap to stop, no momentum",
+    "next_action": "MONITOR if drops below -3%"
+  },
+  "dotusd": {
+    "action": "HOLD",
+    "reason": "+2.76% PnL, TP1 at +5% ($1.507), needs +2.2% more",
+    "next_action": "SELL 25% at TP1 ($1.507)"
+  },
+  "signals_executed": [],
+  "exits_executed": [],
+  "pending_actions": "None"
+}

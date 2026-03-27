@@ -1,0 +1,15 @@
+{
+  "order_id": "spy_add_20260326_1600",
+  "timestamp": "2026-03-26T16:00:00Z",
+  "symbol": "SPY",
+  "action": "BUY",
+  "order_type": "MARKET",
+  "quantity": 0.10,
+  "price": null,
+  "direction": "LONG",
+  "reason": "MOMENTUM_BUILD: SPY showing strong momentum (6.1/10), broad market strength. Adding to position from 0.047 to 0.147 shares. Market breadth is healthy with 40% of stocks above 20-day MA. Defensive but constructive positioning.",
+  "stop_loss": 520.00,
+  "take_profit": null,
+  "status": "PENDING",
+  "source": "stock_signals"
+}

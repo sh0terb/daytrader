@@ -1,0 +1,83 @@
+{
+  "date": "2026-03-26",
+  "timestamp": "2026-03-26T14:30:00Z",
+  "portfolio_value": 100.00,
+  "cash": 8.39,
+  "positions": [
+    {
+      "ticker": "NVDA",
+      "shares": 98,
+      "entry_price": 152.50,
+      "current_price": 152.50,
+      "position_value": 14.945,
+      "stop_loss": 145.20,
+      "target_1": 162.00,
+      "target_2": 175.00,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0
+    },
+    {
+      "ticker": "TSLA",
+      "shares": 52,
+      "entry_price": 285.40,
+      "current_price": 285.40,
+      "position_value": 14.841,
+      "stop_loss": 272.80,
+      "target_1": 305.00,
+      "target_2": 325.00,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0
+    },
+    {
+      "ticker": "AAPL",
+      "shares": 75,
+      "entry_price": 198.75,
+      "current_price": 198.75,
+      "position_value": 14.906,
+      "stop_loss": 193.40,
+      "target_1": 205.00,
+      "target_2": 212.00,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0
+    },
+    {
+      "ticker": "MSFT",
+      "shares": 35,
+      "entry_price": 425.60,
+      "current_price": 425.60,
+      "position_value": 14.896,
+      "stop_loss": 415.80,
+      "target_1": 440.00,
+      "target_2": 455.00,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0
+    },
+    {
+      "ticker": "GOOGL",
+      "shares": 88,
+      "entry_price": 169.30,
+      "current_price": 169.30,
+      "position_value": 14.898,
+      "stop_loss": 163.50,
+      "target_1": 176.00,
+      "target_2": 182.00,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0
+    },
+    {
+      "ticker": "META",
+      "shares": 22,
+      "entry_price": 675.80,
+      "current_price": 675.80,
+      "position_value": 14.868,
+      "stop_loss": 658.40,
+      "target_1": 695.00,
+      "target_2": 720.00,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0
+    }
+  ],
+  "total_positions": 6,
+  "day_trades_used": 0,
+  "margin_used": 0.0
+}

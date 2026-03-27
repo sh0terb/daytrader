@@ -1,0 +1,98 @@
+# TRADING SIGNALS SUMMARY - June 26, 2025
+
+## 🚨 CRITICAL ALERT: PORTFOLIO OVEREXPOSURE
+**Current Deployment: 82.4% (LIMIT: 50%)**
+**Action Required: IMMEDIATE position reduction**
+
+---
+
+## SELL SIGNALS (Priority Execution)
+
+### 1. TAO - STRONG SELL ✅
+- **Confidence**: HIGH
+- **Reason**: Both 15m (-1.79%) and 1h (-2.78%) momentum negative
+- **Action**: Sell 100% of position immediately
+- **Current Price**: $286.50
+- **Impact**: Frees up ~$95.84
+
+### 2. HYPE - SELL ⚠️
+- **Confidence**: MEDIUM
+- **Reason**: 1h momentum (-1.36%) below -1% threshold
+- **Action**: Sell 100% of position immediately
+- **Current Price**: $6.11
+- **Impact**: Frees up ~$95.84
+
+### 3. HNT - PARTIAL SELL (Profit-Taking)
+- **Confidence**: LOW
+- **Reason**: Reduce overexposure (no momentum sell signal)
+- **Action**: Sell 50% of position
+- **Current Price**: $6.11
+- **Impact**: Frees up ~$47.92
+
+### 4. RENDER - PARTIAL SELL (Profit-Taking)
+- **Confidence**: LOW
+- **Reason**: Reduce overexposure (no momentum sell signal)
+- **Action**: Sell 50% of position
+- **Current Price**: $6.11
+- **Impact**: Frees up ~$47.92
+
+### 5. DOGE - PARTIAL SELL (Profit-Taking)
+- **Confidence**: LOW
+- **Reason**: Reduce overexposure despite positive news
+- **Action**: Sell 50% of position
+- **Current Price**: $0.23
+- **Impact**: Frees up ~$47.92
+
+**Total Capital Freed**: ~$335.44
+**New Deployment Rate**: ~46% (within limits) ✅
+
+---
+
+## BUY SIGNALS (Execute AFTER sells)
+
+### High Confidence
+**BTC** - Target: $97,000 | Stop: $93,000 | Size: 20% of freed capital
+**SOL** - Target: $210 | Stop: $195 | Size: 20% of freed capital
+**ETH** - Target: $3,500 | Stop: $3,350 | Size: 20% of freed capital
+
+### Medium Confidence
+**BONK** - Meme coin momentum | Size: 10%
+**SHIB** - Meme coin momentum | Size: 10%
+**PEPE** - Meme coin momentum | Size: 10%
+**DOGE** - News catalyst (FTX distribution) | Size: 10%
+
+**Total Buy Allocation**: ~$335 (100% of freed capital)
+
+---
+
+## OPTIONS SETUPS
+
+### SPY - Iron Condor (Neutral)
+- Strikes: 540/545/550/555
+- Exp: July 11, 2025
+- Premium: $2.50
+- Reason: Low volatility pre-holiday
+
+### TSLA - Straddle (Volatility)
+- Strike: $250
+- Exp: July 11, 2025
+- Premium: $15.00
+- Reason: Earnings announcement expected
+
+---
+
+## MARKET CONDITIONS
+- **Crypto Volatility**: MEDIUM
+- **Stock Market**: CLOSED
+- **Circuit Breaker**: GREEN ✅
+- **Portfolio Value**: $930.73
+
+## ⚠️ WARNINGS
+1. **CRITICAL OVEREXPOSURE** - Immediate action required
+2. TAO showing strong negative momentum
+3. HYPE breaking 1h momentum threshold
+4. Execute sells BEFORE any buys
+
+---
+
+**Next Update**: Continuous monitoring | **Risk Level**: HIGH (overexposure)

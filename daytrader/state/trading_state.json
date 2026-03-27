@@ -1,0 +1,35 @@
+{
+  "mode": "ACTIVE_TRADING",
+  "timestamp": "2026-03-28T14:30:00Z",
+  "reason": "Market conditions favorable - PCE data in line with expectations, tech sector showing strength",
+  "market_regime": "RISK_ON",
+  "volatility_index": "MODERATE",
+  "target_cash_percentage": 15,
+  "max_position_size_pct": 25,
+  "stop_loss_pct": 3.0,
+  "take_profit_pct": 8.0,
+  "status": "ACTIVE",
+  "last_rebalance": "2026-03-28T09:30:00Z",
+  "active_positions": [],
+  "watchlist": ["NVDA", "MSFT", "GOOGL", "META", "AAPL", "TSLA", "AMD", "SPY", "QQQ"],
+  "sector_allocation": {
+    "technology": 40,
+    "healthcare": 15,
+    "financials": 15,
+    "energy": 10,
+    "consumer_discretionary": 10,
+    "cash": 10
+  },
+  "risk_metrics": {
+    "portfolio_beta": 1.15,
+    "sharpe_ratio": 1.8,
+    "max_drawdown_pct": 5.2,
+    "var_95_pct": 2.1
+  },
+  "trading_signals": {
+    "momentum": "BULLISH",
+    "trend": "UPTREND",
+    "volume": "ABOVE_AVERAGE",
+    "sentiment": "POSITIVE"
+  }
+}

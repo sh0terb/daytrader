@@ -1,0 +1,30 @@
+{
+  "timestamp": "2025-01-09T02:50:00Z",
+  "market_status": "OVERNIGHT",
+  "circuit_breaker": "GREEN",
+  "sell_signals": [],
+  "buy_signals": [
+    {
+      "type": "CRYPTO",
+      "symbol": "HYPEUSD",
+      "rationale": "Strong momentum (15m: 0.38%, 1h: 0.71%) + volume spike catalyst",
+      "entry_price": 38.42,
+      "position_size": 99.89,
+      "stop_loss": 2,
+      "take_profit": 5,
+      "confidence": 55,
+      "status": "PENDING"
+    },
+    {
+      "type": "CRYPTO", 
+      "symbol": "DOGEUSD",
+      "rationale": "Elon Musk tweet catalyst + positive momentum (15m: 0.22%, 1h: 0.31%)",
+      "entry_price": 0.3693,
+      "position_size": 99.89,
+      "stop_loss": 2,
+      "take_profit": 5,
+      "confidence": 50,
+      "status": "PENDING"
+    }
+  ]
+}

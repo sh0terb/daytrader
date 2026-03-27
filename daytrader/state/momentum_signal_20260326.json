@@ -1,0 +1,117 @@
+{
+  "timestamp": "2026-03-26T15:45:00Z",
+  "market_condition": "bullish_momentum",
+  "signals": [
+    {
+      "symbol": "NVDA",
+      "action": "hold",
+      "strength": "strong",
+      "momentum_score": 8.5,
+      "reasoning": "Strong upward momentum with +4.1% gain. Trading above 20-day moving average. RSI at 68 (approaching overbought but still room to run). Semiconductor sector showing strength. Volume 15% above average.",
+      "technical_indicators": {
+        "rsi": 68,
+        "price_vs_sma20": 0.043,
+        "price_vs_sma50": 0.081,
+        "volume_trend": "above_average"
+      },
+      "target_price": 155.00,
+      "stop_loss": 138.00,
+      "confidence": 0.85
+    },
+    {
+      "symbol": "TSLA",
+      "action": "buy_more",
+      "strength": "moderate",
+      "momentum_score": 7.2,
+      "reasoning": "Building momentum with +1.35% gain. Broke above resistance at $197. EV sector gaining traction. RSI at 58 (neutral zone). Increasing volume trend. Good entry point for additional position.",
+      "technical_indicators": {
+        "rsi": 58,
+        "price_vs_sma20": 0.028,
+        "price_vs_sma50": -0.015,
+        "volume_trend": "increasing"
+      },
+      "target_price": 210.00,
+      "stop_loss": 185.00,
+      "confidence": 0.75,
+      "position_size": 0.05
+    },
+    {
+      "symbol": "AAPL",
+      "action": "hold",
+      "strength": "moderate",
+      "momentum_score": 6.8,
+      "reasoning": "Steady momentum with +1.46% gain. Trading near 20-day moving average. RSI at 55 (neutral). Consistent performance with low volatility. Good portfolio stabilizer.",
+      "technical_indicators": {
+        "rsi": 55,
+        "price_vs_sma20": 0.012,
+        "price_vs_sma50": 0.034,
+        "volume_trend": "average"
+      },
+      "target_price": 240.00,
+      "stop_loss": 218.00,
+      "confidence": 0.80
+    },
+    {
+      "symbol": "SPY",
+      "action": "buy",
+      "strength": "strong",
+      "momentum_score": 8.0,
+      "reasoning": "Broad market momentum building. SPY trading above key moving averages. Strong volume support. Good for portfolio diversification. RSI at 62 indicates healthy uptrend.",
+      "technical_indicators": {
+        "rsi": 62,
+        "price_vs_sma20": 0.031,
+        "price_vs_sma50": 0.052,
+        "volume_trend": "strong"
+      },
+      "target_price": 520.00,
+      "stop_loss": 485.00,
+      "confidence": 0.82,
+      "position_size": 0.1
+    },
+    {
+      "symbol": "QQQ",
+      "action": "buy",
+      "strength": "strong",
+      "momentum_score": 8.3,
+      "reasoning": "Tech-heavy QQQ showing exceptional momentum. Leading the market rally. Strong performance in mega-cap tech. RSI at 65. Good complement to individual stock positions.",
+      "technical_indicators": {
+        "rsi": 65,
+        "price_vs_sma20": 0.038,
+        "price_vs_sma50": 0.067,
+        "volume_trend": "above_average"
+      },
+      "target_price": 485.00,
+      "stop_loss": 450.00,
+      "confidence": 0.80,
+      "position_size": 0.1
+    },
+    {
+      "symbol": "IWM",
+      "action": "sell",
+      "strength": "weak",
+      "momentum_score": 3.5,
+      "reasoning": "Small caps lagging the broader market. Underperforming SPY and QQQ. RSI at 45 showing weakness. Better opportunities elsewhere. Consider reallocating to stronger momentum names.",
+      "technical_indicators": {
+        "rsi": 45,
+        "price_vs_sma20": -0.018,
+        "price_vs_sma50": -0.032,
+        "volume_trend": "declining"
+      },
+      "target_price": null,
+      "stop_loss": null,
+      "confidence": 0.70
+    }
+  ],
+  "market_summary": {
+    "overall_sentiment": "bullish",
+    "leading_sectors": ["technology", "semiconductors", "consumer_discretionary"],
+    "lagging_sectors": ["utilities", "real_estate", "small_caps"],
+    "vix_level": 14.2,
+    "vix_trend": "declining"
+  },
+  "risk_alerts": [
+    "NVDA approaching overbought levels (RSI 68) - consider partial profit taking if RSI exceeds 70",
+    "Market breadth improving but still concentrated in large-cap tech",
+    "VIX at low levels - maintain stop losses as volatility could spike"
+  ]
+}

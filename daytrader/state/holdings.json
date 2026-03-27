@@ -1,0 +1,72 @@
+{
+  "timestamp": "2026-03-26T14:44:00.000000+00:00",
+  "account": {
+    "equity": 835.09,
+    "cash": 135.84,
+    "buying_power": 135.84
+  },
+  "positions": [
+    {
+      "symbol": "ETHUSD",
+      "quantity": 0.052,
+      "entry_price": 2171.57,
+      "current_price": 2165.35,
+      "market_value": 112.5982,
+      "unrealized_pnl": -0.32376,
+      "unrealized_pnl_pct": -0.0030
+    },
+    {
+      "symbol": "LTCUSD",
+      "quantity": 2.17,
+      "entry_price": 55.95,
+      "current_price": 56.46,
+      "market_value": 122.5182,
+      "unrealized_pnl": 1.1067,
+      "unrealized_pnl_pct": 0.0092
+    },
+    {
+      "symbol": "NFLX",
+      "quantity": 0.063,
+      "entry_price": 95.07,
+      "current_price": 93.16,
+      "market_value": 5.86908,
+      "unrealized_pnl": -0.12033,
+      "unrealized_pnl_pct": -0.0201
+    },
+    {
+      "symbol": "QQQ",
+      "quantity": 0.288,
+      "entry_price": 589.05,
+      "current_price": 583.00,
+      "market_value": 167.904,
+      "unrealized_pnl": -1.7424,
+      "unrealized_pnl_pct": -0.0103
+    },
+    {
+      "symbol": "SOLUSD",
+      "quantity": 1.48,
+      "entry_price": 90.07,
+      "current_price": 91.66,
+      "market_value": 135.6568,
+      "unrealized_pnl": 2.3532,
+      "unrealized_pnl_pct": 0.0176
+    },
+    {
+      "symbol": "SPY",
+      "quantity": 0.259,
+      "entry_price": 656.65,
+      "current_price": 653.68,
+      "market_value": 169.30312,
+      "unrealized_pnl": -0.76923,
+      "unrealized_pnl_pct": -0.0046
+    }
+  ],
+  "summary": {
+    "total_positions": 6,
+    "total_market_value": 698.8494,
+    "total_unrealized_pnl": 0.50418,
+    "total_unrealized_pnl_pct": 0.0007,
+    "positions_at_warning": 1,
+    "positions_at_stop_loss": 0
+  }
+}

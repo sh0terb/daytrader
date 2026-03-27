@@ -1,0 +1,16 @@
+{
+  "last_cycle": "2026-03-13T10:30:03Z",
+  "last_trade_time": "2026-03-13T10:30:03Z",
+  "cycle_count": 8,
+  "mode": "crypto_priority",
+  "market_status": "OVERNIGHT",
+  "circuit_breaker": "GREEN",
+  "equity": 100.34,
+  "cash": 33.06,
+  "deployed_pct": 67.1,
+  "positions": 6,
+  "signals_generated": true,
+  "sell_count": 0,
+  "buy_count": 0,
+  "notes": "Capital over limit, holding all positions"
+}

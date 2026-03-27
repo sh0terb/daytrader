@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-03-12T04:56:53.000000+00:00",
+  "status": "ANALYZED",
+  "notes": "All pending signals have been analyzed and actioned. See trade_signals.json for current recommendations.",
+  "analyzed_signals": [
+    {
+      "original_signal_id": "SIG-20260312-ETHUSD-BUY-001",
+      "status": "REJECTED",
+      "reason": "Portfolio limit exceeded (ARBUSD > 50% equity)"
+    },
+    {
+      "original_signal_id": "SIG-DOTUSD-ADD-20260311185502",
+      "status": "REJECTED",
+      "reason": "DOTUSD at +5.03% triggers scale-out instead of add"
+    }
+  ]
+}

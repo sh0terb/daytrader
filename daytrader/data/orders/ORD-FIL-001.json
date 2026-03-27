@@ -1,0 +1,22 @@
+{
+  "orderId": "ORD-FIL-001",
+  "symbol": "FIL",
+  "orderType": "BUY",
+  "quantity": 3.099,
+  "price": 3.85,
+  "stopLoss": 3.60,
+  "takeProfit": 4.50,
+  "orderStatus": "PENDING",
+  "timeInForce": "GTC",
+  "createdAt": "2025-01-10T00:15:00Z",
+  "updatedAt": "2025-01-10T00:15:00Z",
+  "signalMetadata": {
+    "confidence": 0.70,
+    "positionSize": "12% of portfolio",
+    "signalTimestamp": "2026-03-23T14:15:00Z",
+    "reasoning": "Double bottom formation at $3.60 support. Breaking resistance at $3.85 with confirmation.",
+    "timeframe": "4H",
+    "marketCondition": "REGULAR",
+    "riskLevel": "MEDIUM"
+  }
+}

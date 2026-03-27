@@ -1,0 +1,9 @@
+{
+  "order_id": "SELL_OPT_001",
+  "symbol": "F260327C00010500",
+  "side": "SELL", 
+  "type": "MARKET",
+  "quantity": "ALL",
+  "reason": "Worst performer at -38.89% PnL, stop further loss",
+  "timestamp": "2026-03-22T09:05:10Z"
+}

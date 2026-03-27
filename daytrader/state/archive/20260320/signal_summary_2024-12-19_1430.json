@@ -1,0 +1,49 @@
+{
+  "timestamp": "2024-12-19T14:30:00Z",
+  "portfolio_value": 99.87,
+  "circuit_breaker": "NORMAL",
+  "max_position_size": 0.10,
+  "total_signals": 14,
+  "crypto_signals": 8,
+  "stock_signals": 6,
+  "news_tickers": ["DOGE", "TSLA", "NVDA", "GME"],
+  "strongest_signals": [
+    {
+      "ticker": "TSLA",
+      "direction": "LONG",
+      "confidence": 85,
+      "type": "stock",
+      "has_news": true
+    },
+    {
+      "ticker": "GME", 
+      "direction": "LONG",
+      "confidence": 85,
+      "type": "stock",
+      "has_news": true
+    },
+    {
+      "ticker": "BTC",
+      "direction": "LONG", 
+      "confidence": 80,
+      "type": "crypto",
+      "has_news": false
+    },
+    {
+      "ticker": "SOL",
+      "direction": "LONG",
+      "confidence": 80,
+      "type": "crypto", 
+      "has_news": false
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "LONG",
+      "confidence": 80,
+      "type": "stock",
+      "has_news": true
+    }
+  ],
+  "status": "SENT_TO_DISCORD",
+  "discord_channel": "1306158597018620016"
+}

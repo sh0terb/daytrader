@@ -1,0 +1,17 @@
+{
+  "last_cycle": "2026-03-12",
+  "skipped": [
+    {
+      "timestamp": "2026-03-12T09:42:01Z",
+      "symbol": "BTCUSD",
+      "action": "BUY",
+      "price": 70240.24,
+      "size": 9.86,
+      "confidence": 55,
+      "type": "CRYPTO",
+      "reason": "Momentum play - 1h: +0.05%",
+      "skip_reason": "Confidence 55% below 60% threshold",
+      "circuit_tier": "GREEN"
+    }
+  ]
+}

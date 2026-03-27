@@ -1,0 +1,70 @@
+{
+  "timestamp": "2024-12-19T16:30:00Z",
+  "signals": [
+    {
+      "symbol": "BTC",
+      "action": "BUY",
+      "price": 98500.0,
+      "position_size": 0.0005,
+      "confidence": "HIGH",
+      "reason": "Strong momentum: 5min=0.3%, 1h=0.4%. News: momentum building"
+    },
+    {
+      "symbol": "ETH",
+      "action": "BUY",
+      "price": 3800.0,
+      "position_size": 0.013,
+      "confidence": "HIGH",
+      "reason": "Strong momentum: 5min=0.2%, 1h=0.3%. News: showing strength"
+    },
+    {
+      "symbol": "SOL",
+      "action": "BUY",
+      "price": 210.0,
+      "position_size": 0.24,
+      "confidence": "HIGH",
+      "reason": "Strong momentum: 5min=0.4%, 1h=0.5%. News: rally continues"
+    },
+    {
+      "symbol": "BONK",
+      "action": "BUY",
+      "price": 0.000035,
+      "position_size": 1428,
+      "confidence": "MEDIUM",
+      "reason": "Strong 1h momentum: 0.3%. News: momentum building"
+    },
+    {
+      "symbol": "PEPE",
+      "action": "BUY",
+      "price": 0.000015,
+      "position_size": 3333,
+      "confidence": "MEDIUM",
+      "reason": "Strong momentum: 5min=0.2%, 1h=0.3%. News: showing strength"
+    },
+    {
+      "symbol": "META",
+      "action": "BUY",
+      "price": 595.0,
+      "position_size": 0.08,
+      "confidence": "MEDIUM",
+      "reason": "Positive momentum: 5min=0.15%, 1h=0.1%. On watchlist"
+    },
+    {
+      "symbol": "PDD",
+      "action": "BUY",
+      "price": 138.0,
+      "position_size": 0.36,
+      "confidence": "MEDIUM",
+      "reason": "Positive momentum: 5min=0.2%, 1h=0.15%. On watchlist"
+    },
+    {
+      "symbol": "XBI",
+      "action": "BUY",
+      "price": 92.0,
+      "position_size": 0.54,
+      "confidence": "MEDIUM",
+      "reason": "Positive momentum: 5min=0.1%, 1h=0.08%. On watchlist"
+    }
+  ],
+  "explanation": "Generated buy signals based on momentum rules. YELLOW circuit breaker active (50% sizing). Total positions: 8 with estimated cost of ~$94."
+}

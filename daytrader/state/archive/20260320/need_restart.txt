@@ -1,0 +1,10 @@
+AUTOMATION NEEDS RESTART
+
+The system has been running for 12+ hours and memory management is compacting all outputs.
+Please restart the automation to continue.
+
+Current time: Need to check
+Status: All outputs being compacted - cannot see current state
+Recommendation: Kill the current process and restart fresh
+
+This will allow the automation to continue with a fresh context window.

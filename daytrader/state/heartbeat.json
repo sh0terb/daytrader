@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-03-23T12:55:00.000000+00:00",
+  "status": "online",
+  "trading_enabled": true,
+  "circuit_breaker": "GREEN",
+  "last_cycle": "2026-03-23T12:55:00+00:00",
+  "next_cycle": "2026-03-23T13:55:00+00:00",
+  "cycles_today": 13,
+  "positions": 10,
+  "daily_pnl": -31.24,
+  "daily_pnl_pct": -3.68,
+  "portfolio_health": "STABLE",
+  "signals_pending": 0,
+  "signals_executed": 5,
+  "notes": "Market open session complete. Executed 4 stop-loss exits and 1 portfolio rebalance. Portfolio now compliant. No new signals generated."
+}

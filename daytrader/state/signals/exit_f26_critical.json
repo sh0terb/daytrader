@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-03-23T12:25:00Z",
+  "signals": [
+    {
+      "symbol": "F260327C00010500",
+      "action": "EXIT",
+      "type": "MARKET",
+      "quantity": 1,
+      "reason": "CRITICAL: -38.89% loss ($49), immediate exit required",
+      "priority": 1,
+      "status": "PENDING"
+    }
+  ]
+}

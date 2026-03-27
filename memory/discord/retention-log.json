@@ -1,0 +1,23 @@
+[
+  {
+    "timestamp": "2026-03-01T10:00:00Z",
+    "action": "check",
+    "filesScanned": 50,
+    "filesDeleted": 0,
+    "legalChannels": {
+      "filesChecked": 16,
+      "oldestFile": "2026-02-19",
+      "oldestAgeDays": 10,
+      "retentionDays": 1095,
+      "deleted": 0
+    },
+    "generalChannels": {
+      "filesChecked": 34,
+      "oldestFile": "2026-02-17",
+      "oldestAgeDays": 12,
+      "retentionDays": 365,
+      "deleted": 0
+    },
+    "summary": "No files exceeded retention period"
+  }
+]

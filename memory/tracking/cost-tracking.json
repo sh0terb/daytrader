@@ -1,0 +1,78 @@
+{
+  "schema": "cost-tracking-v1",
+  "description": "Track costs per agent, task, and project for attribution and budgeting",
+  "agents": {
+    "geoffrey": {
+      "model": "glm-5:cloud",
+      "totalTokens": 0,
+      "totalCost": 0.0,
+      "tasksCompleted": 0,
+      "avgCostPerTask": 0.0
+    },
+    "tech-agent": {
+      "model": "kimi-k2.5:cloud",
+      "totalTokens": 0,
+      "totalCost": 0.0,
+      "tasksCompleted": 0,
+      "avgCostPerTask": 0.0
+    },
+    "ops-agent": {
+      "model": "glm-5:cloud",
+      "totalTokens": 0,
+      "totalCost": 0.0,
+      "tasksCompleted": 0,
+      "avgCostPerTask": 0.0
+    },
+    "legal-agent": {
+      "model": "glm-5:cloud",
+      "totalTokens": 0,
+      "totalCost": 0.0,
+      "tasksCompleted": 0,
+      "avgCostPerTask": 0.0
+    },
+    "focus-agent": {
+      "model": "glm-5:cloud",
+      "totalTokens": 0,
+      "totalCost": 0.0,
+      "tasksCompleted": 0,
+      "avgCostPerTask": 0.0
+    }
+  },
+  "tasks": {},
+  "projects": {
+    "PRJ-001": {
+      "name": "Janus Dashboard",
+      "totalCost": 0.0,
+      "taskCount": 0
+    },
+    "PRJ-002": {
+      "name": "Legal Case Management",
+      "totalCost": 0.0,
+      "taskCount": 0
+    },
+    "PRJ-003": {
+      "name": "Inter-Agent System",
+      "totalCost": 0.0,
+      "taskCount": 0
+    }
+  },
+  "pricing": {
+    "glm-5:cloud": {
+      "inputPer1k": 0.0005,
+      "outputPer1k": 0.0015,
+      "currency": "USD"
+    },
+    "kimi-k2.5:cloud": {
+      "inputPer1k": 0.001,
+      "outputPer1k": 0.003,
+      "currency": "USD"
+    }
+  },
+  "dailyLogs": [],
+  "lastUpdated": "2026-02-25T23:00:00Z",
+  "metadata": {
+    "currency": "USD",
+    "costThreshold": null,
+    "alertThreshold": null
+  }
+}

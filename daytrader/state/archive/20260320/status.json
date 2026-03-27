@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-03-20T01:10:11Z",
+  "market_session": "OVERNIGHT",
+  "circuit_breaker": "GREEN",
+  "equity": 922.06,
+  "cash": 228.97,
+  "total_deployed_pct": 75.2,
+  "positions_count": 7,
+  "signals_generated": 4,
+  "sell_signals": 0,
+  "last_signal_run": "2026-03-20T01:10:11Z",
+  "next_scheduled_run": "2026-03-20T01:40:11Z",
+  "status": "ACTIVE",
+  "notes": "Generated 4 crypto scalp signals (HYPE, SHIB, POL, RENDER). No sell signals triggered. Stock positions in moderate loss but below -5% threshold. Market opens 9:30 AM EST."
+}

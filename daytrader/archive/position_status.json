@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-03-12T14:00:00Z",
+  "portfolio_summary": {
+    "equity": "$102.39",
+    "deployed": "$9.33 (9.1%)",
+    "available": "$93.06",
+    "positions_count": 3
+  },
+  "positions": [
+    {
+      "asset": "SOL",
+      "entry_price": "$140.32",
+      "quantity": "0.02",
+      "current_value": "$2.79",
+      "pnl": "-$0.02",
+      "momentum_15m": "+0.15%",
+      "momentum_1h": "+0.32%",
+      "status": "HOLD - Positive momentum"
+    },
+    {
+      "asset": "BTC",
+      "entry_price": "$82,834.54",
+      "quantity": "0.0005",
+      "current_value": "$4.14",
+      "pnl": "+$0.01",
+      "momentum_15m": "+0.12%",
+      "momentum_1h": "+0.21%",
+      "status": "HOLD - Positive momentum"
+    },
+    {
+      "asset": "XRP",
+      "entry_price": "$2.4189",
+      "quantity": "10",
+      "current_value": "$2.40",
+      "pnl": "-$0.02",
+      "momentum_15m": "-0.18%",
+      "momentum_1h": "-0.45%",
+      "status": "HOLD - Momentum weakening but not below exit threshold"
+    }
+  ],
+  "risk_status": {
+    "circuit_breaker": "GREEN",
+    "equity_above_minimum": true,
+    "deploy_pct_within_limits": true
+  }
+}

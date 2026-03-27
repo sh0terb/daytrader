@@ -1,0 +1,202 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                  MINECRAFT RECIPE GENERATOR - QUICK START                     ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+QUICK REFERENCE COMMANDS
+═══════════════════════════════════════════════════════════════════════════════
+
+1. SHAPED CRAFTING (items must be in specific pattern)
+   ═══════════════════════════════════════════════════════════════════════════
+   python recipe_generator.py shaped \
+     --result <item> \
+     --pattern "ABC|DEF|GHI" \
+     --key A=item1 B=item2 C=item3 ...
+   
+   Example (Diamond Sword):
+     python recipe_generator.py shaped \
+       --result diamond_sword \
+       --pattern " D | D | S " \
+       --key D=diamond S=stick
+   
+   Example with tags (Torch):
+     python recipe_generator.py shaped \
+       --result torch --count 4 \
+       --pattern "C|S" \
+       --key C=#coals S=stick
+
+
+2. SHAPELESS CRAFTING (items can be in any order)
+   ═══════════════════════════════════════════════════════════════════════════
+   python recipe_generator.py shapeless \
+     --result <item> \
+     --count <number> \
+     --ingredients item1 item2 item3 ...
+   
+   Example (Paper):
+     python recipe_generator.py shapeless \
+       --result paper --count 3 \
+       --ingredients sugar_cane sugar_cane sugar_cane
+
+
+3. SMELTING (Furnace recipes)
+   ═══════════════════════════════════════════════════════════════════════════
+   python recipe_generator.py smelting \
+     --result <item> \
+     --ingredient <item> \
+     --experience <0.0-1.0>
+   
+   Example (Iron Ingot):
+     python recipe_generator.py smelting \
+       --result iron_ingot \
+       --ingredient iron_ore \
+       --experience 0.7
+
+
+4. BLASTING (Blast Furnace - faster smelting)
+   ═══════════════════════════════════════════════════════════════════════════
+   python recipe_generator.py blasting \
+     --result <item> \
+     --ingredient <item> \
+     --experience <0.0-1.0>
+   
+   Example (Gold Ingot):
+     python recipe_generator.py blasting \
+       --result gold_ingot \
+       --ingredient gold_ore \
+       --experience 1.0
+
+
+5. SMOKING (Smoker - faster food cooking)
+   ═══════════════════════════════════════════════════════════════════════════
+   python recipe_generator.py smoking \
+     --result <item> \
+     --ingredient <item> \
+     --experience <0.0-1.0>
+   
+   Example (Cooked Porkchop):
+     python recipe_generator.py smoking \
+       --result cooked_porkchop \
+       --ingredient porkchop \
+       --experience 0.35
+
+
+6. CAMPFIRE COOKING
+   ═══════════════════════════════════════════════════════════════════════════
+   python recipe_generator.py campfire \
+     --result <item> \
+     --ingredient <item> \
+     --experience <0.0-1.0>
+   
+   Example (Cooked Salmon):
+     python recipe_generator.py campfire \
+       --result cooked_salmon \
+       --ingredient salmon \
+       --experience 0.35
+
+
+7. STONECUTTING
+   ═══════════════════════════════════════════════════════════════════════════
+   python recipe_generator.py stonecutting \
+     --result <item> \
+     --count <number> \
+     --ingredient <item>
+   
+   Example (Stone Bricks):
+     python recipe_generator.py stonecutting \
+       --result stone_bricks --count 4 \
+       --ingredient stone
+
+
+COMMON PARAMETERS
+═══════════════════════════════��═══════════════════════════════════════════════
+
+--namespace <name>    Custom namespace (default: minecraft)
+--output-dir <path>   Output directory (default: recipes)
+--filename <name>     Custom filename (default: result name)
+--group <name>        Recipe group for organization
+
+
+ITEM SYNTAX
+═══════════════════════════════════════════════════════════════════════════════
+
+Regular items:      stone, diamond, stick, etc.
+Tags (item groups): #coals, #planks, #logs, etc.
+Custom items:       Use --namespace custom
+
+
+EXAMPLES
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Wooden Pickaxe:
+   python recipe_generator.py shaped \
+     --result wooden_pickaxe \
+     --pattern "WWW|S S|S S" \
+     --key W=#planks S=stick \
+     --group pickaxes
+
+2. Mushroom Stew (shapeless):
+   python recipe_generator.py shapeless \
+     --result mushroom_stew \
+     --ingredients red_mushroom brown_mushroom bowl
+
+3. Cooked Beef (campfire):
+   python recipe_generator.py campfire \
+     --result cooked_beef \
+     --ingredient beef \
+     --experience 0.35
+
+4. Custom Item (modded):
+   python recipe_generator.py shaped \
+     --namespace custom \
+     --result ruby_block \
+     --pattern "RRR|RRR|RRR" \
+     --key R=ruby
+
+
+TESTING
+═══════════════════════════════════════════════════════════════════════════════
+
+Run the test suite:
+  python test_generator.py
+
+Generate example recipes:
+  python example_recipes.py
+
+View CLI examples:
+  python example_recipes.py --demo
+
+
+OUTPUT LOCATION
+═══════════════════════════════════════════════════════════════════════════════
+
+Recipes are saved as .json files in the output directory (default: recipes/)
+
+Example structure:
+  recipes/
+    shaped/
+      diamond_sword.json
+    smelting/
+      iron_ingot.json
+
+
+TIPS
+═══════════════════════════════════════���═══════════════════════════════════════
+
+• Use tags (#coals, #planks) for flexible recipes that accept multiple items
+• Add recipe groups to organize similar items together
+• Test recipes in-game before distributing
+• Use custom namespace for modded content
+• Check example_recipes.py for more complex examples
+
+
+NEED HELP?
+═══════════════════════════════════════════════════════════════════════════════
+
+• Read the full README.md for detailed documentation
+• Run: python recipe_generator.py --help
+• Check example_recipes.py for working examples
+• Run tests: python test_generator.py
+
+═══════════════════════════════════════════════════════════════════════════════
+                    Happy Crafting! 🎮⛏️
+═════════════════════════════════════════════════════════════════════════════���═

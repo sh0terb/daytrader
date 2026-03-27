@@ -1,0 +1,87 @@
+{
+  "timestamp": "2026-03-24T18:45:00Z",
+  "pending_orders": [],
+  "awaiting_signals": [
+    {
+      "symbol": "LINK",
+      "type": "crypto",
+      "side": "long",
+      "signal_id": "crypto_LINK_20260324_184500",
+      "signal_strength": 0.87,
+      "allocated_capital": 100.0,
+      "reason": "insufficient_capital"
+    },
+    {
+      "symbol": "SOL",
+      "type": "crypto",
+      "side": "long",
+      "signal_id": "crypto_SOL_20260324_184500",
+      "signal_strength": 0.82,
+      "allocated_capital": 100.0,
+      "reason": "insufficient_capital"
+    },
+    {
+      "symbol": "ADA",
+      "type": "crypto",
+      "side": "long",
+      "signal_id": "crypto_ADA_20260324_184500",
+      "signal_strength": 0.79,
+      "allocated_capital": 100.0,
+      "reason": "insufficient_capital"
+    },
+    {
+      "symbol": "UNI",
+      "type": "crypto",
+      "side": "long",
+      "signal_id": "crypto_UNI_20260324_184500",
+      "signal_strength": 0.76,
+      "allocated_capital": 100.0,
+      "reason": "insufficient_capital"
+    },
+    {
+      "symbol": "AVAX",
+      "type": "crypto",
+      "side": "long",
+      "signal_id": "crypto_AVAX_20260324_184500",
+      "signal_strength": 0.71,
+      "allocated_capital": 100.0,
+      "reason": "insufficient_capital"
+    },
+    {
+      "symbol": "AAPL",
+      "type": "stock",
+      "side": "long",
+      "signal_id": "stock_AAPL_20260324_184500",
+      "signal_strength": 0.91,
+      "allocated_capital": 200.0,
+      "reason": "insufficient_capital"
+    },
+    {
+      "symbol": "TSLA",
+      "type": "stock",
+      "side": "long",
+      "signal_id": "stock_TSLA_20260324_184500",
+      "signal_strength": 0.88,
+      "allocated_capital": 200.0,
+      "reason": "insufficient_capital"
+    },
+    {
+      "symbol": "AMZN",
+      "type": "stock",
+      "side": "long",
+      "signal_id": "stock_AMZN_20260324_184500",
+      "signal_strength": 0.85,
+      "allocated_capital": 200.0,
+      "reason": "insufficient_capital"
+    },
+    {
+      "symbol": "NFLX",
+      "type": "stock",
+      "side": "long",
+      "signal_id": "stock_NFLX_20260324_184500",
+      "signal_strength": 0.83,
+      "allocated_capital": 200.0,
+      "reason": "insufficient_capital"
+    }
+  ]
+}

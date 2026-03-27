@@ -1,0 +1,21 @@
+{
+  "symbol": "META",
+  "signal_type": "ENTRY",
+  "direction": "LONG",
+  "confidence": 0.80,
+  "entry_price_target": 510.00,
+  "stop_loss": 495.00,
+  "take_profit_1": 535.00,
+  "take_profit_2": 550.00,
+  "position_size_pct": 0.04,
+  "rationale": "Meta strength in AI ad targeting. Llama open source strategy paying off. Reels monetization improving.",
+  "confluence_factors": [
+    "AI ad targeting driving ROAS",
+    "Reality Labs losses narrowing",
+    "Strong free cash flow",
+    "Metaverse pivot to efficiency"
+  ],
+  "timestamp": "2025-07-14T10:30:00Z",
+  "status": "ACTIVE",
+  "expires": "2025-07-15T10:30:00Z"
+}

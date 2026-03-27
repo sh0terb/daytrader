@@ -1,0 +1,43 @@
+{
+  "notification_type": "ENTRY_SIGNALS_GENERATED",
+  "timestamp": "2025-03-21T14:30:00Z",
+  "priority": "HIGH",
+  "signals_count": 3,
+  "signals": [
+    {
+      "ticker": "SHIB",
+      "signal": "LONG",
+      "confidence": 85,
+      "entry_price": 0.00001420,
+      "stop_loss": 0.00001380,
+      "take_profit": 0.00001480,
+      "priority": 1
+    },
+    {
+      "ticker": "FIL",
+      "signal": "LONG",
+      "confidence": 75,
+      "entry_price": 3.85,
+      "stop_loss": 3.72,
+      "take_profit": 4.15,
+      "priority": 2
+    },
+    {
+      "ticker": "PAXG",
+      "signal": "SHORT",
+      "confidence": 80,
+      "entry_price": 3600.00,
+      "stop_loss": 3675.00,
+      "take_profit": 3450.00,
+      "priority": 3
+    }
+  ],
+  "market_context": {
+    "account_equity": 854.75,
+    "cash_available": 64.31,
+    "buying_power": 64.31
+  },
+  "message_preview": "🚀 3 ENTRY SIGNALS GENERATED | SHIB: LONG 85% confidence | FIL: LONG 75% confidence | PAXG: SHORT 80% confidence | Buying power: $64.31",
+  "action_required": true,
+  "expires_at": "2025-03-21T15:00:00Z"
+}

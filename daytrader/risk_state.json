@@ -1,0 +1,73 @@
+{
+  "timestamp": "2026-03-27T03:47:41.405223Z",
+  "risk_metrics": {
+    "portfolio_var_95": 1250.0,
+    "portfolio_var_99": 1850.0,
+    "max_drawdown": 0.15,
+    "current_drawdown": 0.032,
+    "sharpe_ratio": 1.85,
+    "sortino_ratio": 2.34
+  },
+  "risk_limits": {
+    "max_daily_loss": 500.0,
+    "max_position_concentration": 0.35,
+    "max_sector_exposure": 0.6,
+    "max_beta_exposure": 1.2,
+    "min_portfolio_diversification": 0.7
+  },
+  "position_risk": [
+    {
+      "symbol": "AAPL",
+      "position_size": 9790.0,
+      "portfolio_weight": 0.343,
+      "volatility": 0.025,
+      "beta": 1.15,
+      "var_95": 245.0,
+      "risk_contribution": 0.285
+    },
+    {
+      "symbol": "TSLA",
+      "position_size": 6212.5,
+      "portfolio_weight": 0.11059038415481076,
+      "volatility": 0.042,
+      "beta": 1.85,
+      "var_95": 422.11489414771273,
+      "risk_contribution": 0.325
+    },
+    {
+      "symbol": "NVDA",
+      "position_size": 14367.0,
+      "portfolio_weight": 0.2685458204104588,
+      "volatility": 0.031,
+      "beta": 1.42,
+      "var_95": 756.5612796532877,
+      "risk_contribution": 0.39
+    }
+  ],
+  "sector_exposure": {
+    "technology": 0.865,
+    "healthcare": 0.0,
+    "finance": 0.0,
+    "energy": 0.0,
+    "consumer_discretionary": 0.0,
+    "other": 0.135
+  },
+  "correlation_risk": {
+    "avg_correlation": 0.65,
+    "highest_correlation_pair": [
+      "AAPL",
+      "NVDA"
+    ],
+    "correlation_value": 0.78
+  },
+  "liquidity_risk": {
+    "days_to_liquidate": 0.5,
+    "avg_daily_volume_ratio": 0.15,
+    "lowest_liquidity_position": "TSLA"
+  },
+  "margin_risk": {
+    "margin_usage": 0.25,
+    "maintenance_margin_ratio": 0.8,
+    "margin_call_risk": "low"
+  }
+}

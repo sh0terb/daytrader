@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-03-23T12:25:00Z",
+  "signals": [
+    {
+      "symbol": "NFLX",
+      "action": "EXIT",
+      "type": "MARKET",
+      "quantity": 1,
+      "reason": "Stop loss approaching: -3.42% loss, exit before further decline",
+      "priority": 2,
+      "status": "PENDING"
+    }
+  ]
+}

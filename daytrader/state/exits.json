@@ -1,0 +1,13 @@
+[
+  {
+    "symbol": "ETHUSD",
+    "action": "SELL",
+    "status": "WATCH",
+    "timestamp": "2026-03-26T06:56:00-04:00",
+    "rationale": "Momentum has turned negative. Monitoring for exit to protect capital and free up buying power.",
+    "position_pnl": -0.30,
+    "momentum": "negative",
+    "watch_reason": "Awaiting confirmation of continued negative momentum before exit execution.",
+    "watch_set_at": "2026-03-26T06:56:00-04:00"
+  }
+]

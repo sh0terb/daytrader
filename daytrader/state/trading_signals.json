@@ -1,0 +1,76 @@
+{
+  "timestamp": "2026-03-28T00:00:00.000000+00:00",
+  "version": "2.0",
+  "signals": [
+    {
+      "signal_id": "exit_f26_001",
+      "symbol": "F260327C00010500",
+      "action": "SELL",
+      "quantity": 1,
+      "order_type": "MARKET",
+      "reason": "MASSIVE_LOSS_EXIT",
+      "confidence": 95,
+      "timestamp": "2026-03-28T00:00:00Z",
+      "status": "NEW",
+      "notes": "Option position at -38.89% loss ($49). Exit immediately to prevent further decay."
+    },
+    {
+      "signal_id": "trim_arbusd_001",
+      "symbol": "ARBUSD",
+      "action": "SELL",
+      "quantity": 354.3428826,
+      "order_type": "LIMIT",
+      "limit_price": 0.0965,
+      "reason": "POSITION_OVERWEIGHT",
+      "confidence": 85,
+      "timestamp": "2026-03-28T00:00:00Z",
+      "status": "NEW",
+      "notes": "Position at 13.1% of equity (exceeds 10% limit). Trim 30% to reduce risk."
+    },
+    {
+      "signal_id": "exit_nflx_001",
+      "symbol": "NFLX",
+      "action": "SELL",
+      "quantity": 0.062644,
+      "order_type": "MARKET",
+      "reason": "STOP_LOSS",
+      "confidence": 80,
+      "timestamp": "2026-03-28T00:00:00Z",
+      "status": "NEW",
+      "notes": "Position at -3.42%, approaching -5% SL. Exit on weakness."
+    },
+    {
+      "signal_id": "exit_smci_001",
+      "symbol": "SMCI",
+      "action": "SELL",
+      "quantity": 3.649704,
+      "order_type": "LIMIT",
+      "limit_price": 20.80,
+      "reason": "STOP_LOSS",
+      "confidence": 75,
+      "timestamp": "2026-03-28T00:00:00Z",
+      "status": "NEW",
+      "notes": "Position at -8.64% loss. Set limit at 20.80 (1.3% above current) for better exit."
+    },
+    {
+      "signal_id": "exit_msft_001",
+      "symbol": "MSFT",
+      "action": "SELL",
+      "quantity": 0.25,
+      "order_type": "LIMIT",
+      "limit_price": 384.50,
+      "reason": "STOP_LOSS",
+      "confidence": 70,
+      "timestamp": "2026-03-28T00:00:00Z",
+      "status": "NEW",
+      "notes": "Position at -4.19% loss. Set limit at 384.50 (0.7% above current) for better exit."
+    }
+  ],
+  "metadata": {
+    "total_signals": 5,
+    "new_signals": 5,
+    "pending_execution": 5,
+    "portfolio_reduction_target": 6,
+    "notes": "Portfolio cleanup: exit massive loser (F26), trim overweight (ARBUSD), exit weak positions (NFLX, SMCI, MSFT). No new entries until portfolio <= 10 positions."
+  }
+}

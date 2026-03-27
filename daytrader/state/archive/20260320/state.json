@@ -1,0 +1,25 @@
+{
+  "lastUpdate": "2025-01-26T00:00:00Z",
+  "lastUpdateAttempt": "2025-01-26T00:00:00Z",
+  "regions": {
+    "Middle East": {
+      "status": "active",
+      "priority": 1,
+      "lastScan": "2025-01-26T00:00:00Z",
+      "trends": ["Israel-Gaza ceasefire phase 2", "Lebanon reconstruction", "Houthi attacks on shipping"]
+    },
+    "Ukraine": {
+      "status": "active",
+      "priority": 2,
+      "lastScan": "2025-01-26T00:00:00Z",
+      "trends": ["Frontline stalemate", "Western aid discussions", "Drone warfare escalation"]
+    },
+    "Taiwan": {
+      "status": "monitor",
+      "priority": 3,
+      "lastScan": "2025-01-26T00:00:00Z",
+      "trends": ["PLA exercises", "US arms sales", "Political tensions"]
+    }
+  },
+  "version": "2025.01.26"
+}

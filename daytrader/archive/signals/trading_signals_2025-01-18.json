@@ -1,0 +1,92 @@
+{
+  "generated_at": "2025-01-18T12:00:00Z",
+  "status": "AWAITING_VERIFICATION",
+  "disclaimer": "Signals generated without current state verification due to context overflow. Manual verification required.",
+  "trading_parameters": {
+    "circuit_breaker_halt_equity": 90,
+    "conservative_mode_equity_min": 90,
+    "conservative_mode_equity_max": 95,
+    "normal_mode_equity_min": 95,
+    "max_position_size_pct": 10,
+    "max_total_deployed_pct": 50,
+    "stop_loss_pct": -5
+  },
+  "current_mode": "CONSERVATIVE_ASSUMED",
+  "position_sizing": {
+    "normal": "10% of equity per position",
+    "conservative": "5% of equity per position"
+  },
+  "signals": {
+    "crypto": {
+      "watchlist": ["BTC", "ETH", "SOL", "AVAX", "MATIC", "DOT", "LINK", "UNI", "ATOM", "FTM", "NEAR", "AAVE"],
+      "buy_conditions": {
+        "high_confidence": {
+          "momentum_15m": "> +0.5%",
+          "momentum_1h": "> +1%",
+          "momentum_4h": "> +2%",
+          "position_size": "10%"
+        },
+        "medium_confidence": {
+          "momentum_15m": "> +0.25%",
+          "momentum_1h": "> +0.5%",
+          "momentum_4h": "positive",
+          "position_size": "5%"
+        },
+        "low_confidence": {
+          "momentum_15m": "> 0%",
+          "momentum_1h": "> 0%",
+          "position_size": "2%"
+        }
+      },
+      "sell_conditions": {
+        "stop_loss": "-5% from entry",
+        "take_profit": "varies by confidence",
+        "momentum_reversal": "momentum_15m < -0.5%"
+      },
+      "current_recommendations": [
+        {
+          "symbol": "BTC",
+          "action": "CHECK_MOMENTUM",
+          "reason": "Need current momentum data for signal",
+          "suggested_action": "If momentum_15m > +0.5% and momentum_1h > +1%, consider BUY with 5-10% position"
+        },
+        {
+          "symbol": "ETH",
+          "action": "CHECK_MOMENTUM",
+          "reason": "Need current momentum data for signal",
+          "suggested_action": "If momentum_15m > +0.5% and momentum_1h > +1%, consider BUY with 5-10% position"
+        }
+      ]
+    },
+    "stocks": {
+      "watchlist": ["TSLA", "NVDA", "AAPL", "MSFT", "GOOGL", "AMZN", "META", "AMD", "NFLX", "DIS", "BA", "NKE", "JPM", "V", "MA"],
+      "trading_hours": "09:30-16:00 ET (Mon-Fri)",
+      "current_recommendations": [
+        {
+          "symbol": "TSLA",
+          "action": "CHECK_MOMENTUM",
+          "reason": "Need current momentum data for signal"
+        },
+        {
+          "symbol": "NVDA",
+          "action": "CHECK_MOMENTUM",
+          "reason": "Need current momentum data for signal"
+        }
+      ]
+    }
+  },
+  "risk_management": {
+    "current_recommendation": "Assume conservative mode (5% positions) until state verified",
+    "max_positions": 5,
+    "max_deployed_pct": 25,
+    "priority": "CAPITAL_PRESERVATION"
+  },
+  "required_actions": [
+    "1. Verify current equity > $90 (circuit breaker check)",
+    "2. Check if equity > $95 (normal mode) or $90-95 (conservative mode)",
+    "3. Review active positions and PnL",
+    "4. Check momentum for each watchlist asset",
+    "5. Apply signals based on momentum thresholds"
+  ],
+  "manual_override": "If equity < $90, HALT ALL TRADING immediately"
+}

@@ -1,0 +1,129 @@
+{
+  "timestamp": "2026-03-27T03:47:41.401899Z",
+  "market_status": "open",
+  "market_session": "regular",
+  "volatility_index": 18.5,
+  "market_trend": "bullish",
+  "sector_performance": {
+    "technology": 1.25,
+    "healthcare": 0.85,
+    "finance": -0.32,
+    "energy": 2.15,
+    "consumer_discretionary": 0.95
+  },
+  "watchlist": [
+    {
+      "symbol": "AAPL",
+      "current_price": 195.3978488154659,
+      "prev_close": 193.42,
+      "day_change": 1.9778488154659044,
+      "day_change_percent": 1.022566857339419,
+      "volume": 45230000,
+      "avg_volume": 52300000,
+      "volatility": 0.025,
+      "trend": "uptrend",
+      "support_levels": [
+        190.0,
+        185.5,
+        180.0
+      ],
+      "resistance_levels": [
+        200.0,
+        205.0,
+        210.0
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "current_price": 243.64496054702033,
+      "prev_close": 245.2,
+      "day_change": -1.5550394529796563,
+      "day_change_percent": -0.6341922728302024,
+      "volume": 89200000,
+      "avg_volume": 105000000,
+      "volatility": 0.042,
+      "trend": "sideways",
+      "support_levels": [
+        240.0,
+        235.0,
+        230.0
+      ],
+      "resistance_levels": [
+        255.0,
+        260.0,
+        265.0
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "current_price": 477.13006000901066,
+      "prev_close": 472.8,
+      "day_change": 4.330060009010651,
+      "day_change_percent": 0.9158333352391395,
+      "volume": 38500000,
+      "avg_volume": 42000000,
+      "volatility": 0.031,
+      "trend": "uptrend",
+      "support_levels": [
+        465.0,
+        455.0,
+        445.0
+      ],
+      "resistance_levels": [
+        485.0,
+        495.0,
+        500.0
+      ]
+    },
+    {
+      "symbol": "MSFT",
+      "current_price": 377.4885258361135,
+      "prev_close": 375.5,
+      "day_change": 1.9885258361135243,
+      "day_change_percent": 0.5295674663418174,
+      "volume": 22100000,
+      "avg_volume": 25000000,
+      "volatility": 0.022,
+      "trend": "uptrend",
+      "support_levels": [
+        370.0,
+        365.0,
+        360.0
+      ],
+      "resistance_levels": [
+        385.0,
+        390.0,
+        395.0
+      ]
+    }
+  ],
+  "market_indicators": {
+    "sp500": {
+      "value": 4783.45,
+      "change": 28.35,
+      "change_percent": 0.6
+    },
+    "nasdaq": {
+      "value": 15075.32,
+      "change": 125.67,
+      "change_percent": 0.84
+    },
+    "dow": {
+      "value": 37545.33,
+      "change": 123.45,
+      "change_percent": 0.33
+    }
+  },
+  "economic_events": [
+    {
+      "time": "2025-01-09T13:30:00Z",
+      "event": "Fed Chair Powell Speech",
+      "impact": "high"
+    },
+    {
+      "time": "2025-01-10T08:30:00Z",
+      "event": "CPI Data Release",
+      "impact": "high"
+    }
+  ]
+}

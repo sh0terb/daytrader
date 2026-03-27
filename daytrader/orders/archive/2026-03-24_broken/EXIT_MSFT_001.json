@@ -1,0 +1,10 @@
+{
+  "order_id": "EXIT_MSFT_001",
+  "symbol": "MSFT",
+  "side": "SELL",
+  "type": "LIMIT",
+  "price": "384.50",
+  "quantity": "ALL",
+  "reason": "Target achieved, taking profits at 3.36% gain",
+  "timestamp": "2026-03-23T14:45:00Z"
+}

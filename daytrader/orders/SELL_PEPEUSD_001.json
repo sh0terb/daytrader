@@ -1,0 +1,9 @@
+{
+  "order_id": "SELL_PEPE_001",
+  "symbol": "PEPEUSD", 
+  "side": "SELL",
+  "type": "MARKET",
+  "quantity": "50%",
+  "reason": "Position limit reduction - partial close of largest meme position",
+  "timestamp": "2026-03-22T09:05:10Z"
+}

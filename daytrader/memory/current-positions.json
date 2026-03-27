@@ -1,0 +1,117 @@
+{
+  "timestamp": "2026-03-23T08:00:00Z",
+  "account_equity": 849.52,
+  "buying_power": 327.03,
+  "circuit_breaker": "GREEN",
+  "positions": [
+    {
+      "symbol": "ARBUSD",
+      "type": "crypto",
+      "quantity": 1582,
+      "avg_cost": null,
+      "current_price": 0.0000,
+      "market_value": 0.0,
+      "unrealized_pl": -0.22,
+      "unrealized_pl_percent": -0.22,
+      "action": "HOLD",
+      "notes": "Neutral momentum, no immediate action needed"
+    },
+    {
+      "symbol": "DOTUSD",
+      "type": "crypto",
+      "quantity": 23.4,
+      "avg_cost": null,
+      "current_price": 0.0,
+      "market_value": 0.0,
+      "unrealized_pl": -1.34,
+      "unrealized_pl_percent": -1.34,
+      "action": "HOLD",
+      "notes": "Recovering momentum, wait for confirmation"
+    },
+    {
+      "symbol": "ETHUSD",
+      "type": "crypto",
+      "quantity": 0.005,
+      "avg_cost": null,
+      "current_price": 0.0,
+      "market_value": 0.0,
+      "unrealized_pl": -1.72,
+      "unrealized_pl_percent": -1.72,
+      "action": "WATCH",
+      "notes": "Weak hourly momentum, consider exit if breaks $2,000"
+    },
+    {
+      "symbol": "LTCUSD",
+      "type": "crypto",
+      "quantity": 1.26,
+      "avg_cost": null,
+      "current_price": 0.0,
+      "market_value": 0.0,
+      "unrealized_pl": -3.56,
+      "unrealized_pl_percent": -3.56,
+      "action": "HOLD",
+      "notes": "Slight recovery, wait for market open"
+    },
+    {
+      "symbol": "MSFT",
+      "type": "stock",
+      "quantity": 0.25,
+      "avg_cost": null,
+      "current_price": 0.0,
+      "market_value": 0.0,
+      "unrealized_pl": -3.41,
+      "unrealized_pl_percent": -3.41,
+      "action": "WATCH",
+      "notes": "Wait for market open reaction, watch for bounce at $400"
+    },
+    {
+      "symbol": "NFLX",
+      "type": "stock",
+      "quantity": 0.063,
+      "avg_cost": null,
+      "current_price": 0.0,
+      "market_value": 0.0,
+      "unrealized_pl": -4.76,
+      "unrealized_pl_percent": -4.76,
+      "action": "WATCH",
+      "notes": "Earnings beat support, watch for reversal at $700"
+    },
+    {
+      "symbol": "SOLUSD",
+      "type": "crypto",
+      "quantity": 0.92,
+      "avg_cost": null,
+      "current_price": 0.0,
+      "market_value": 0.0,
+      "unrealized_pl": -3.14,
+      "unrealized_pl_percent": -3.14,
+      "action": "HOLD",
+      "notes": "Weak but stable, watch BTC correlation"
+    },
+    {
+      "symbol": "F260327C00010500",
+      "type": "option",
+      "quantity": 1,
+      "avg_cost": 1.26,
+      "current_price": 0.77,
+      "market_value": 77.0,
+      "unrealized_pl": -49.0,
+      "unrealized_pl_percent": -38.9,
+      "action": "CONSIDER CUTTING",
+      "notes": "Deep underwater, cut losses if no bounce by 10:00 AM"
+    }
+  ],
+  "watchlist_top_movers": [
+    {"symbol": "SHIB", "change_percent": 5.53, "momentum_1h": 1.05, "direction": "LONG"},
+    {"symbol": "SUSHI", "change_percent": 4.34, "momentum_1h": 0.41, "direction": "LONG"},
+    {"symbol": "FIL", "change_percent": 4.26, "momentum_1h": 0.69, "direction": "LONG"},
+    {"symbol": "BAT", "change_percent": 4.18, "momentum_1h": 1.15, "direction": "LONG"},
+    {"symbol": "AVAX", "change_percent": 4.03, "momentum_1h": 0.11, "direction": "LONG"}
+  ],
+  "market_status": {
+    "status": "OVERNIGHT",
+    "next_open": "09:30 EDT",
+    "circuit_breaker": "GREEN",
+    "primary_risk": "Geopolitical tensions - Iran conflict"
+  }
+}
